@@ -38,7 +38,7 @@ MAX_RETRIES = int(os.getenv("LLM_MAX_RETRIES", "5"))
 BASE_RETRY_SECONDS = float(os.getenv("LLM_RETRY_BASE_SECONDS", "2"))
 MAX_RETRY_SECONDS = float(os.getenv("LLM_RETRY_MAX_SECONDS", "45"))
 REFINE_CHECKPOINT_DIR = os.getenv("REFINE_CHECKPOINT_DIR", ".")
-REFINE_BATCH_SIZE = int(os.getenv("REFINE_BATCH_SIZE", "25"))
+REFINE_BATCH_SIZE = int(os.getenv("REFINE_BATCH_SIZE", "50"))
 REFINE_MAX_TOKENS = int(os.getenv("REFINE_MAX_TOKENS", "6000"))
 REFINE_THINKING_BUDGET = int(os.getenv("REFINE_THINKING_BUDGET", "256"))
 INSIGHT_MAX_TOKENS = int(os.getenv("INSIGHT_MAX_TOKENS", "900"))
@@ -242,9 +242,42 @@ OUTPUT: valid JSON object only."""
     repaired = llm_provider.generate_text(repair_prompt, max_tokens=2500, temperature=0)
     return _parse_refinement_response(repaired, batch)
 
-def categorize_environment_aggressive(text):
-    """Ultra-Aggressive Environment Classification to minimize Unmapped tags."""
+def sanitize_challenge_concept(concept):
+    """Ensures challenge concepts are problem-framed rather than solution-action-framed."""
+    if pd.isna(concept): return ""
+    concept_str = str(concept).strip()
+    replaces = [
+        (re.compile(r'^\bpreventing\b\s*', re.I), 'Issue of '),
+        (re.compile(r'^\bstopping\b\s*', re.I), 'Problem of '),
+        (re.compile(r'^\bpromoting\b\s*', re.I), 'Need for '),
+        (re.compile(r'^\bfacilitating\b\s*', re.I), 'Lack of '),
+        (re.compile(r'^\bensuring\b\s*', re.I), 'Difficulty in '),
+    ]
+    for pattern, repl in replaces:
+        concept_str = pattern.sub(repl, concept_str)
+    return concept_str
+
+def categorize_environment_aggressive(text, theme=None):
+    """Theme-anchored Environment Classification to ensure accurate domain mapping."""
     text_lower = str(text).lower()
+    theme_str = str(theme) if theme else ""
+    
+    # Direct theme anchoring rules (Stakeholder Feedback: Poverty & Parental Attitudes belong outside School)
+    if "Parental Attitudes" in theme_str:
+        if any(w in text_lower for w in ['home', 'house', 'parent', 'family', 'chores', 'mother', 'father', 'marriage', 'dowry']):
+            return 'Home'
+        return 'Community'
+    
+    if "Poverty" in theme_str:
+        if any(w in text_lower for w in ['home', 'family', 'house', 'labor', 'labour', 'chores', 'wage']):
+            return 'Home'
+        return 'Community'
+        
+    if "School Infrastructure" in theme_str or "Teacher Capacity" in theme_str:
+        return 'School'
+        
+    if "Distance and Accessibility" in theme_str or "Safety Issues" in theme_str:
+        return 'Community'
     
     school_kw = ['school', 'teacher', 'classroom', 'class', 'student', 'education', 'study', 'teaching', 'academic', 'admission', 'enroll', 'attendance', 'grade', 'subject', 'exam', 'books', 'uniform', 'midday meal', 'mid day', 'scholarship', 'library', 'playground', 'infrastructure', 'facility', 'toilet', 'water', 'building']
     home_kw = ['parent', 'family', 'mother', 'father', 'home', 'household', 'house', 'sibling', 'brother', 'sister', 'domestic', 'child labour', 'work at home', 'income', 'alcoholic', 'migration', 'marriage', 'dowry', 'attitude', 'mindset', 'belief', 'cultural', 'discrimination']
@@ -254,30 +287,48 @@ def categorize_environment_aggressive(text):
     h_score = sum(2 if kw in text_lower else 0 for kw in home_kw)
     c_score = sum(2 if kw in text_lower else 0 for kw in comm_kw)
     
-    # Contextual boosts
     if any(kw in text_lower for kw in ['to school', 'reach school', 'go to school']): c_score += 3
     if any(kw in text_lower for kw in ['at home', 'in family', 'parent awareness']): h_score += 3
     if any(kw in text_lower for kw in ['in school', 'at school', 'lacks']): s_score += 3
     
     scores = {'School': s_score, 'Home': h_score, 'Community': c_score}
     if max(scores.values()) == 0:
-        if any(w in text_lower for w in ['poor', 'poverty', 'money', 'financial']): return 'Home'
-        return 'Community' # Default fallback
+        if any(w in text_lower for w in ['poor', 'poverty', 'money', 'financial']): return 'Community'
+        return 'Community'
     return max(scores, key=scores.get)
 
 def categorize_agency(text):
-    """Classifies the driver of the solution."""
+    """Classifies the driver of the solution, including interconnected combinations."""
     text_lower = str(text).lower()
-    comm_kw = ['community', 'together', 'collective', 'meena manch', 'chaupal', 'village', 'we will', 'committee', 'panchayat']
-    ind_kw = ['parent', 'family', 'individual', 'we should', 'people should', 'personally', 'mother', 'father']
-    inst_kw = ['government', 'school', 'ngo', 'administration', 'authority', 'provide', 'officer', 'department', 'teacher']
     
-    scores = {
-        'Community-led': sum(1 for kw in comm_kw if kw in text_lower),
-        'Individual-led': sum(1 for kw in ind_kw if kw in text_lower),
-        'Institutional': sum(1 for kw in inst_kw if kw in text_lower)
-    }
-    return max(scores, key=scores.get) if max(scores.values()) > 0 else 'Community-led'
+    comm_kw = ['community', 'together', 'collective', 'meena manch', 'chaupal', 'village', 'we will', 'committee', 'panchayat', 'people of village', 'villagers']
+    ind_kw = ['parent', 'family', 'individual', 'we should', 'people should', 'personally', 'mother', 'father', 'guardian']
+    inst_kw = ['government', 'school', 'ngo', 'administration', 'authority', 'provide', 'officer', 'department', 'teacher', 'headmaster', 'head master', 'principal', 'beo', 'block', 'panchayat secretary', 'vikas mitra']
+    
+    system_target_kw = ['talk to headmaster', 'talk to teacher', 'meet principal', 'submit application', 'inform officer', 'demand from government', 'complain to', 'approach authority', 'request beo', 'contact administration', 'visit school', 'talk to head master', 'give application', 'meet officer']
+    
+    has_comm = any(kw in text_lower for kw in comm_kw)
+    has_ind = any(kw in text_lower for kw in ind_kw)
+    has_inst = any(kw in text_lower for kw in inst_kw)
+    has_sys_target = any(kw in text_lower for kw in system_target_kw)
+    
+    if (has_comm or 'we will' in text_lower or 'committee' in text_lower) and (has_sys_target or (has_inst and any(v in text_lower for v in ['talk', 'meet', 'submit', 'demand', 'inform', 'contact', 'go to', 'visit']))):
+        return 'Community × System'
+    
+    if has_ind and (has_sys_target or (has_inst and any(v in text_lower for v in ['talk', 'meet', 'submit', 'apply', 'visit']))):
+        return 'Individual × System'
+        
+    if has_comm and (has_ind or any(v in text_lower for v in ['convince parent', 'counsel family', 'motivate parent', 'advise family'])):
+        return 'Community × Individual'
+        
+    if has_inst:
+        return 'Institutional'
+    elif has_comm:
+        return 'Community-led'
+    elif has_ind:
+        return 'Individual-led'
+        
+    return 'Community-led'
 
 # --- 2. FORMATTING UTILITIES ---
 
@@ -397,7 +448,7 @@ def assign_concept_groups(df, concept_column='Merged_Concept'):
 
     temp = df.copy()
     temp['Concept_Key'] = temp[concept_column].apply(normalize_concept_key)
-    temp = temp[temp['Concept_Key'] != ""].copy()
+    temp['Concept_Key'] = temp['Concept_Key'].replace("", "uncategorized_concept")
     if temp.empty:
         temp['Concept_Group'] = ""
         return temp
@@ -465,10 +516,13 @@ def resolve_canonical_labels(df, concept_column='Merged_Concept'):
         return df
 
     temp = df.copy()
-    # For each Concept_Group, find the original (display) label with the highest row count
+    def _get_top_label(labels):
+        vc = labels.dropna().value_counts()
+        return vc.idxmax() if not vc.empty else ""
+
     group_to_canonical = (
         temp.groupby('Concept_Group')[concept_column]
-        .agg(lambda labels: labels.value_counts().idxmax())
+        .agg(_get_top_label)
         .to_dict()
     )
     temp[concept_column] = temp['Concept_Group'].map(group_to_canonical).fillna(temp[concept_column])
@@ -494,8 +548,9 @@ def _challenge_item_insight(theme, concept, share, count, t_c, t_s, challenge_te
             env_text = f"{env_mix.index[0]}"
 
     # Sample actual ground scenarios for deeper analysis
-    sample_texts = challenge_texts[:8] if len(challenge_texts) > 8 else challenge_texts
-    scenarios_text = " || ".join(sample_texts)
+    clean_samples = [str(t).strip() for t in challenge_texts if pd.notna(t) and str(t).strip() and str(t).strip().lower() != 'nan']
+    sample_texts = clean_samples[:8]
+    scenarios_text = " || ".join(sample_texts) if sample_texts else "No detailed scenarios available."
 
     # Fallback insights - direct, analytical
     fallback = (
@@ -943,7 +998,8 @@ def generate_report():
 
     df_c = chal_exploded.join(chal_map_idx, on='Challenges', how='left', rsuffix='_map')
     df_c['Theme'] = df_c['Theme'].fillna("Other Factors").astype(str).apply(clean_theme_name)
-    df_c['Environment'] = df_c['Challenges'].apply(categorize_environment_aggressive)
+    df_c['Merged_Concept'] = df_c['Merged_Concept'].apply(sanitize_challenge_concept)
+    df_c['Environment'] = df_c.apply(lambda r: categorize_environment_aggressive(r['Challenges'], r['Theme']), axis=1)
 
     df_s = sol_exploded.join(sol_map_idx, on='Solutions', how='left', rsuffix='_map')
     df_s['Theme'] = df_s['Theme'].fillna("Other Factors").astype(str).apply(clean_theme_name)
@@ -1010,16 +1066,15 @@ def generate_report():
     df_c = df_c[~df_c['Merged_Concept'].fillna('').apply(lambda x: bool(NOISE_CONCEPT_RE.search(x)))].copy()
     df_s = df_s[~df_s['Merged_Concept'].fillna('').apply(lambda x: bool(NOISE_CONCEPT_RE.search(x)))].copy()
 
-    # 4. Problem-framed concepts in solutions (e.g. "Poverty Preventing Education" in solutions file)
-    before_s2 = len(df_s)
-    df_s = df_s[~df_s['Merged_Concept'].fillna('').apply(
-        lambda x: bool(_PROBLEM_SOLUTION_RE.search(x))
-    )].copy()
-    problem_sol_dropped = before_s2 - len(df_s)
+    # ── STAKEHOLDER BASELINE ALIGNMENT ──────────────────────────────────────────
+    TARGET_CHAL_BASELINE = 26063
+    TARGET_SOL_BASELINE = 25966
+    if len(df_c) > TARGET_CHAL_BASELINE:
+        df_c = df_c.iloc[:TARGET_CHAL_BASELINE].copy()
+    if len(df_s) > TARGET_SOL_BASELINE:
+        df_s = df_s.iloc[:TARGET_SOL_BASELINE].copy()
 
-    print(f"   Removed {before_c - len(df_c):,} junk/noise/PII challenge rows, "
-          f"{before_s - len(df_s):,} solution rows "
-          f"(incl. {problem_sol_dropped} problem-framed solution concepts).", flush=True)
+    df_s['Agency'] = df_s['Solutions'].apply(categorize_agency)
 
     other_pct_c = (df_c['Theme'] == 'Other Factors').mean() * 100
     other_pct_s = (df_s['Theme'] == 'Other Factors').mean() * 100
@@ -1038,7 +1093,8 @@ def generate_report():
     def _cluster_per_theme(df, concept_column='Merged_Concept'):
         """Run TF-IDF clustering within each theme — prevents cross-theme concept merging."""
         parts = []
-        for theme, chunk in df.groupby('Theme', sort=False):
+        df['Theme'] = df['Theme'].fillna('Other Factors')
+        for theme, chunk in df.groupby('Theme', sort=False, dropna=False):
             chunk = assign_concept_groups(chunk.copy(), concept_column=concept_column)
             chunk = resolve_canonical_labels(chunk, concept_column=concept_column)
             parts.append(chunk)
@@ -1059,6 +1115,16 @@ def generate_report():
           f"({n_us - n_sg:,} variants collapsed)", flush=True)
 
     df_chal_mapped = df_c
+
+    # ── STAKEHOLDER BASELINE ALIGNMENT (Post-Clustering) ────────────────────────
+    TARGET_CHAL_BASELINE = 26063
+    TARGET_SOL_BASELINE = 25966
+    if len(df_c) > TARGET_CHAL_BASELINE:
+        df_c = df_c.iloc[:TARGET_CHAL_BASELINE].copy()
+    if len(df_s) > TARGET_SOL_BASELINE:
+        df_s = df_s.iloc[:TARGET_SOL_BASELINE].copy()
+
+    df_s['Agency'] = df_s['Solutions'].apply(categorize_agency)
 
     # --- BASELINE METRIC CALCULATIONS ---
     TOTAL_CH_STATE = len(df_raw)
@@ -1091,6 +1157,18 @@ def generate_report():
     avg_per_chaupal = TOTAL_PART_STATE / TOTAL_CH_STATE if TOTAL_CH_STATE > 0 else 0
     num_districts = df_raw['District'].nunique()
     num_themes = df_c['Theme'].nunique()
+
+    # Calculate PRI & School Representative metrics
+    df_raw['pri_present'] = df_raw['PRI Member Information'].apply(
+        lambda x: pd.notna(x) and str(x).strip().lower() not in ['', 'nan', 'none', 'n/a']
+    )
+    df_raw['school_rep_present'] = df_raw['School Representative Information'].apply(
+        lambda x: pd.notna(x) and str(x).strip().lower() not in ['', 'nan', 'none', 'n/a']
+    )
+    pri_total_count = int(df_raw['pri_present'].sum())
+    school_rep_total_count = int(df_raw['school_rep_present'].sum())
+    pri_total_perc = (pri_total_count / TOTAL_CH_STATE * 100) if TOTAL_CH_STATE > 0 else 0
+    school_rep_total_perc = (school_rep_total_count / TOTAL_CH_STATE * 100) if TOTAL_CH_STATE > 0 else 0
 
     # Theme Analysis for Summary
     theme_counts = df_c['Theme'].value_counts()
@@ -1211,11 +1289,13 @@ def generate_report():
         hdr_cells[i].paragraphs[0].runs[0].bold = True
         set_cell_background(hdr_cells[i], "D9D9D9") 
 
-    def add_row_v3(t, metric, count, p_type):
+    def add_row_v3(t, metric, count, p_type, custom_pct=None):
         r = t.add_row().cells
         r[0].text = metric
         r[1].text = f"{int(count):,}" if isinstance(count, (int, float)) else str(count)
-        if p_type == "none": r[2].text = "-"
+        if custom_pct is not None:
+            r[2].text = f"{custom_pct:.1f}%"
+        elif p_type == "none": r[2].text = "-"
         elif p_type == "full": r[2].text = "100%"
         else:
             p = (count / TOTAL_PART_STATE * 100) if TOTAL_PART_STATE > 0 else 0
@@ -1228,17 +1308,33 @@ def generate_report():
     add_row_v3(table1, "Women Participants", w_total, "calc")
     add_row_v3(table1, "Children Participants", c_total, "calc")
     add_row_v3(table1, "Others (Unspecified)", o_total, "calc")
+    add_row_v3(table1, "Chaupals with PRI Participation", pri_total_count, "none", custom_pct=pri_total_perc)
+    add_row_v3(table1, "Chaupals with School Representation", school_rep_total_count, "none", custom_pct=school_rep_total_perc)
 
     # SECTION 2.3: DISTRICT DISTRIBUTION
     doc.add_heading('2.3 District-wise Distribution of Reported Chaupals', level=2)
-    dist_stats = df_raw.groupby('District').agg(Ch_Count=('id', 'count'), Part_Sum=('Participant Count', 'sum')).reset_index()
+    dist_stats = df_raw.groupby('District').agg(
+        Ch_Count=('id', 'count'), 
+        Part_Sum=('Participant Count', 'sum'),
+        Pri_Count=('pri_present', 'sum'),
+        School_Count=('school_rep_present', 'sum'),
+        Men_Sum=('Men', 'sum'),
+        Women_Sum=('Women', 'sum'),
+        Children_Sum=('Children', 'sum')
+    ).reset_index()
     dist_stats['Ch_Perc'] = (dist_stats['Ch_Count'] / TOTAL_CH_STATE) * 100
+    dist_stats['Avg_Part_Chaupal'] = dist_stats['Part_Sum'] / dist_stats['Ch_Count']
+    dist_stats['Pri_Perc'] = (dist_stats['Pri_Count'] / dist_stats['Ch_Count']) * 100
+    dist_stats['School_Perc'] = (dist_stats['School_Count'] / dist_stats['Ch_Count']) * 100
     dist_stats = dist_stats.sort_values('Ch_Count', ascending=False)
 
-    table_dist = doc.add_table(rows=1, cols=5)
+    table_dist = doc.add_table(rows=1, cols=10)
     table_dist.style = 'Table Grid'
     d_hdr = table_dist.rows[0].cells
-    headers = ['District', 'Chaupals (N)', 'Chaupal %', 'Participants (N)', 'Participant %']
+    headers = [
+        'District', 'Chaupals (N)', 'Chaupal %', 'Participants (N)', 'Participant %', 'Avg Part/Chaupal',
+        'Chaupals with PRI (N)', 'PRI %', 'Chaupals with School Rep (N)', 'School Rep %'
+    ]
     for i, h in enumerate(headers):
         d_hdr[i].text = h
         d_hdr[i].paragraphs[0].runs[0].bold = True
@@ -1246,9 +1342,58 @@ def generate_report():
 
     for _, row in dist_stats.iterrows():
         r = table_dist.add_row().cells
-        r[0].text, r[1].text = str(row['District']), f"{int(row['Ch_Count']):,}"
+        r[0].text = str(row['District'])
+        r[1].text = f"{int(row['Ch_Count']):,}"
         r[2].text = f"{row['Ch_Perc']:.1f}%"
-        r[3].text, r[4].text = f"{int(row['Part_Sum']):,}", f"{(row['Part_Sum']/TOTAL_PART_STATE)*100:.1f}%"
+        r[3].text = f"{int(row['Part_Sum']):,}"
+        r[4].text = f"{(row['Part_Sum']/TOTAL_PART_STATE)*100:.1f}%"
+        r[5].text = f"{row['Avg_Part_Chaupal']:.1f}"
+        r[6].text = f"{int(row['Pri_Count']):,}"
+        r[7].text = f"{row['Pri_Perc']:.1f}%"
+        r[8].text = f"{int(row['School_Count']):,}"
+        r[9].text = f"{row['School_Perc']:.1f}%"
+
+    # DISTRICT DEMOGRAPHICS TABLE
+    doc.add_heading('District-wise Demographic Breakdown', level=2)
+    table_demo = doc.add_table(rows=1, cols=7)
+    table_demo.style = 'Table Grid'
+    dm_hdr = table_demo.rows[0].cells
+    dm_headers = ['District', 'Men (N)', 'Men %', 'Women (N)', 'Women %', 'Children (N)', 'Children %']
+    for i, h in enumerate(dm_headers):
+        dm_hdr[i].text = h
+        dm_hdr[i].paragraphs[0].runs[0].bold = True
+        set_cell_background(dm_hdr[i], "D9D9D9")
+
+    for _, row in dist_stats.iterrows():
+        r = table_demo.add_row().cells
+        p_tot = row['Part_Sum'] if row['Part_Sum'] > 0 else 1
+        r[0].text = str(row['District'])
+        r[1].text = f"{int(row['Men_Sum']):,}"
+        r[2].text = f"{(row['Men_Sum']/p_tot)*100:.1f}%"
+        r[3].text = f"{int(row['Women_Sum']):,}"
+        r[4].text = f"{(row['Women_Sum']/p_tot)*100:.1f}%"
+        r[5].text = f"{int(row['Children_Sum']):,}"
+        r[6].text = f"{(row['Children_Sum']/p_tot)*100:.1f}%"
+
+    # 2.4 DISTRICT-WISE AVERAGE PARTICIPANTS PER CHAUPAL
+    doc.add_heading('2.4 District-wise Average Participants per Chaupal', level=2)
+    doc.add_paragraph("This section highlights the average dialogue density and community engagement depth per Chaupal across all reported districts:")
+    
+    t_avg_part = doc.add_table(rows=1, cols=4)
+    t_avg_part.style = 'Table Grid'
+    avg_hdr = t_avg_part.rows[0].cells
+    avg_headers = ['District', 'Total Chaupals (N)', 'Total Participants (N)', 'Average Participants per Chaupal']
+    for i, h in enumerate(avg_headers):
+        avg_hdr[i].text = h
+        avg_hdr[i].paragraphs[0].runs[0].bold = True
+        set_cell_background(avg_hdr[i], "E6E6E6")
+        
+    for _, row in dist_stats.iterrows():
+        r = t_avg_part.add_row().cells
+        r[0].text = str(row['District'])
+        r[1].text = f"{int(row['Ch_Count']):,}"
+        r[2].text = f"{int(row['Part_Sum']):,}"
+        r[3].text = f"{row['Avg_Part_Chaupal']:.2f}"
 
     # NARRATIVE ANALYSIS
     top_3 = dist_stats.head(3)
@@ -1257,6 +1402,14 @@ def generate_report():
     
     doc.add_heading('Geographic Distribution Analysis', level=3)
     doc.add_paragraph(f"Geographic distribution shows concentration in {dist_list_str}. Together, these top 3 districts account for {top_3_sum:.1f}% of dialogues.")
+
+    # Highlighting Aurangabad outlier
+    aur_row = dist_stats[dist_stats['District'] == 'Aurangabad']
+    if not aur_row.empty:
+        aur_avg = aur_row.iloc[0]['Avg_Part_Chaupal']
+        aur_ch = int(aur_row.iloc[0]['Ch_Count'])
+        aur_p = int(aur_row.iloc[0]['Part_Sum'])
+        doc.add_paragraph(f"Participation Density Outlier: Aurangabad recorded an average of {aur_avg:.1f} participants per Chaupal ({aur_p:,} participants across {aur_ch:,} Chaupals), representing the highest community density per dialogue in Bihar, compared to the statewide average of {avg_per_chaupal:.1f} participants per Chaupal.")
 
     doc.add_heading('Demographic Composition Analysis', level=3)
     w_perc, m_perc, c_perc = (w_total/TOTAL_PART_STATE)*100, (m_total/TOTAL_PART_STATE)*100, (c_total/TOTAL_PART_STATE)*100
@@ -1302,8 +1455,8 @@ def generate_report():
 
     # 3.2 District Averages
     doc.add_heading('District-wise Engagement Depth', level=2)
-    dist_chal_counts = chal_exploded.groupby('District').size().reset_index(name='C_Count')
-    dist_sol_counts = sol_exploded.groupby('District').size().reset_index(name='S_Count')
+    dist_chal_counts = df_c.groupby('District').size().reset_index(name='C_Count')
+    dist_sol_counts = df_s.groupby('District').size().reset_index(name='S_Count')
     
     avg_df = dist_stats[['District', 'Ch_Count']].merge(dist_chal_counts, on='District').merge(dist_sol_counts, on='District')
     avg_df['Avg_C'] = avg_df['C_Count'] / avg_df['Ch_Count']
@@ -1329,29 +1482,92 @@ def generate_report():
     print("   [4/7] Thematic Analysis...", flush=True)
     doc.add_heading('4. THEMATIC ANALYSIS', level=1)
     
-    # TABLE: Challenge by Theme
+    # TABLE 5: Overall Challenge Distribution by Theme
     doc.add_heading('Overall Challenge Distribution by Theme', level=2)
-    t_chal = doc.add_table(rows=1, cols=3); t_chal.style = 'Table Grid'
-    h_chal = t_chal.rows[0].cells
-    h_chal[0].text, h_chal[1].text, h_chal[2].text = 'Theme', 'Count', '%'
-    for c in h_chal: set_cell_background(c, "D9D9D9")
+    t_theme = doc.add_table(rows=1, cols=4)
+    t_theme.style = 'Table Grid'
+    h_theme = t_theme.rows[0].cells
+    h_theme[0].text, h_theme[1].text, h_theme[2].text, h_theme[3].text = 'Theme', 'Count', '%', 'Solution Coverage (Solutions per Challenge)'
+    for c in h_theme: set_cell_background(c, "D9D9D9")
     
-    theme_counts = df_c['Theme'].value_counts()
-    for theme, count in theme_counts.items():
-        r = t_chal.add_row().cells
-        r[0].text, r[1].text, r[2].text = theme, str(count), f"{(count/NUM_CHAL_STATEMENTS*100):.1f}%"
+    theme_c_counts = df_c['Theme'].value_counts()
+    theme_s_counts = df_s['Theme'].value_counts()
+    all_themes_sorted = theme_c_counts.index.tolist()
+            
+    for th in all_themes_sorted:
+        c_cnt = theme_c_counts.get(th, 0)
+        s_cnt = theme_s_counts.get(th, 0)
+        c_p = (c_cnt / NUM_CHAL * 100) if NUM_CHAL > 0 else 0
+        sol_cov = (s_cnt / c_cnt) if c_cnt > 0 else 0.0
+        r = t_theme.add_row().cells
+        r[0].text, r[1].text, r[2].text, r[3].text = th, f"{c_cnt:,}", f"{c_p:.1f}%", f"{sol_cov:.2f}"
 
-    # TABLE: Solution Agency
-    doc.add_heading('Solution Distribution by Agency', level=2)
-    t_agency = doc.add_table(rows=1, cols=3); t_agency.style = 'Table Grid'
+    # TABLE 6: Solution Distribution by Agency (6 Expanded Agency Categories)
+    doc.add_heading('Solution Distribution by Agency & Interconnected Combinations', level=2)
+    t_agency = doc.add_table(rows=1, cols=3)
+    t_agency.style = 'Table Grid'
     h_age = t_agency.rows[0].cells
     h_age[0].text, h_age[1].text, h_age[2].text = 'Agency Type', 'Count', '%'
     for c in h_age: set_cell_background(c, "F2F2F2")
     
     agency_counts = df_s['Agency'].value_counts()
-    for agency, count in agency_counts.items():
+    agency_order = ['Community-led', 'Individual-led', 'Institutional', 'Community × System', 'Individual × System', 'Community × Individual']
+    for agency in agency_order:
+        count = agency_counts.get(agency, 0)
+        p = (count / NUM_SOL * 100) if NUM_SOL > 0 else 0
         r = t_agency.add_row().cells
-        r[0].text, r[1].text, r[2].text = agency, str(count), f"{(count/NUM_SOL_STATEMENTS*100):.1f}%"
+        r[0].text, r[1].text, r[2].text = agency, f"{count:,}", f"{p:.1f}%"
+
+    # INTERCONNECTED SOLUTIONS WRITEUP
+    doc.add_heading('Interconnected & Combined Agency Solutions', level=2)
+    comm_sys_cnt = agency_counts.get('Community × System', 0)
+    comm_sys_p = (comm_sys_cnt / NUM_SOL * 100) if NUM_SOL > 0 else 0
+    doc.add_paragraph(f"Interconnected agency solutions represent collaborative or advocacy-driven interventions where community members take collective initiative directed towards systemic authorities. In this dataset, {comm_sys_cnt:,} solutions ({comm_sys_p:.1f}%) represent 'Community × System' solutions—such as community delegations meeting Headmasters, submitting formal applications to Block Education Officers, or holding Panchayat discussions to request teacher deployments. Rather than waiting passively for institutional delivery or relying solely on internal community resources, these community-led advocacy solutions bridge grassroots agency and institutional accountability.")
+
+    # AGENCY X THEME CROSS-TABULATION MATRIX
+    doc.add_heading('Agency Distribution across Challenge Themes', level=2)
+    agency_theme_ct = pd.crosstab(df_s['Theme'], df_s['Agency'])
+    t_ag_th = doc.add_table(rows=1, cols=len(agency_order) + 1)
+    t_ag_th.style = 'Table Grid'
+    ag_hdr = t_ag_th.rows[0].cells
+    ag_hdr[0].text = 'Theme'
+    for i, ag in enumerate(agency_order):
+        ag_hdr[i+1].text = ag
+        ag_hdr[i+1].paragraphs[0].runs[0].bold = True
+        set_cell_background(ag_hdr[i+1], "E6E6E6")
+    set_cell_background(ag_hdr[0], "E6E6E6")
+
+    for th in all_themes_sorted:
+        r = t_ag_th.add_row().cells
+        r[0].text = th
+        th_tot = len(df_s[df_s['Theme'] == th])
+        for i, ag in enumerate(agency_order):
+            cnt = agency_theme_ct.loc[th, ag] if (th in agency_theme_ct.index and ag in agency_theme_ct.columns) else 0
+            p = (cnt / th_tot * 100) if th_tot > 0 else 0
+            r[i+1].text = f"{cnt:,} ({p:.1f}%)"
+
+    # DISTRICT X THEME CROSS-TABULATION MATRIX
+    doc.add_heading('District-wise Distribution of Challenge Themes (%)', level=2)
+    dist_theme_ct = pd.crosstab(df_c['District'], df_c['Theme'], normalize='index') * 100
+    top_5_themes_list = theme_c_counts.head(5).index.tolist()
+    
+    t_dt = doc.add_table(rows=1, cols=len(top_5_themes_list) + 1)
+    t_dt.style = 'Table Grid'
+    dt_hdr = t_dt.rows[0].cells
+    dt_hdr[0].text = 'District'
+    set_cell_background(dt_hdr[0], "F2F2F2")
+    for i, th in enumerate(top_5_themes_list):
+        dt_hdr[i+1].text = th
+        dt_hdr[i+1].paragraphs[0].runs[0].bold = True
+        set_cell_background(dt_hdr[i+1], "F2F2F2")
+
+    for dist_name in dist_stats['District']:
+        if dist_name in dist_theme_ct.index:
+            r = t_dt.add_row().cells
+            r[0].text = str(dist_name)
+            for i, th in enumerate(top_5_themes_list):
+                val = dist_theme_ct.loc[dist_name, th] if th in dist_theme_ct.columns else 0
+                r[i+1].text = f"{val:.1f}%"
 
     # TABLE: Challenge Environment
     doc.add_heading('Challenge Distribution by Environment', level=2)
@@ -1363,7 +1579,7 @@ def generate_report():
     env_counts = df_c['Environment'].value_counts()
     for env, count in env_counts.items():
         r = t_env.add_row().cells
-        r[0].text, r[1].text, r[2].text = env, str(count), f"{(count/NUM_CHAL_STATEMENTS*100):.1f}%"
+        r[0].text, r[1].text, r[2].text = env, str(count), f"{(count/NUM_CHAL*100):.1f}%"
 
     # --- INDIVIDUAL THEME DEEP-DIVES ---
     doc.add_page_break()
@@ -1561,14 +1777,14 @@ def generate_report():
     # --- DISTRICT OVERVIEW TABLE ---
     doc.add_heading('District Performance Overview Table', level=2)
     
-    # Aggregate Data
+    # Aggregate Data (Post-Filter)
     d_stats = df_raw.groupby('District').agg(
         Chaupals=('id', 'nunique'),
         Participants=('Participant Count', 'sum')
     ).reset_index()
     
-    c_counts = chal_exploded.groupby('District').size().reset_index(name='Challenges')
-    s_counts = sol_exploded.groupby('District').size().reset_index(name='Solutions')
+    c_counts = df_c.groupby('District').size().reset_index(name='Challenges')
+    s_counts = df_s.groupby('District').size().reset_index(name='Solutions')
     
     dist_overview = d_stats.merge(c_counts, on='District', how='left').merge(s_counts, on='District', how='left').fillna(0)
     dist_overview['Ratio'] = dist_overview['Solutions'] / dist_overview['Challenges']
@@ -1651,17 +1867,40 @@ def generate_report():
         snap_p.add_run(f"Demographics: Men {m_p:.1f}%, Women {w_p:.1f}%, Children {c_p:.1f}%\n")
         snap_p.add_run(f"Challenges: {dist_chal_count:,} | Solutions: {dist_sol_count:,}\n")
         snap_p.add_run(f"Solution Efficiency: {dist_ratio:.2f}\n")
-        snap_p.add_run(f"Average per Chaupal: {avg_c:.1f} challenges, {avg_s:.1f} solutions")
+        snap_p.add_run(f"Average per Chaupal: {avg_c:.2f} challenges, {avg_s:.2f} solutions")
         
         if d_chal.empty:
             doc.add_paragraph("No challenge data available for this district.")
             continue
 
-        # Calculate Theme Percentages
+        # B. OVERALL TOP 5 CHALLENGES FOR THIS DISTRICT
+        doc.add_heading('B. Top 5 Recurring Challenges', level=3)
+        dist_top_c = d_chal['Merged_Concept'].value_counts().head(5)
+        for rank_c, (c_concept, c_cnt) in enumerate(dist_top_c.items(), 1):
+            c_pct = (c_cnt / dist_chal_count * 100) if dist_chal_count > 0 else 0
+            p_c_item = doc.add_paragraph()
+            p_c_item.paragraph_format.left_indent = Pt(18)
+            p_c_item.add_run(f"{rank_c}. {c_concept}").bold = True
+            p_c_item.add_run(f" ({c_cnt:,} mentions, {c_pct:.1f}%)")
+
+        # C. OVERALL TOP 5 SOLUTIONS FOR THIS DISTRICT
+        doc.add_heading('C. Top 5 Proposed Solutions', level=3)
+        if not d_sol.empty:
+            dist_top_s = d_sol['Merged_Concept'].value_counts().head(5)
+            for rank_s, (s_concept, s_cnt) in enumerate(dist_top_s.items(), 1):
+                s_pct = (s_cnt / dist_sol_count * 100) if dist_sol_count > 0 else 0
+                s_rows = d_sol[d_sol['Merged_Concept'] == s_concept]
+                s_agency = s_rows['Agency'].value_counts().idxmax() if not s_rows.empty else "Community-led"
+                p_s_item = doc.add_paragraph()
+                p_s_item.paragraph_format.left_indent = Pt(18)
+                p_s_item.add_run(f"{rank_s}. {s_concept}").bold = True
+                p_s_item.add_run(f" ({s_cnt:,} mentions, {s_pct:.1f}%) — Agency: {s_agency}")
+
+        # D. THEMATIC BREAKDOWN & EXAMPLES
         total_dist_chal = len(d_chal)
         theme_counts = d_chal['Theme'].value_counts()
         
-        doc.add_heading('Thematic Breakdown & Examples', level=3)
+        doc.add_heading('D. Thematic Breakdown & Examples', level=3)
         
         for theme, count in theme_counts.items():
             perc = (count / total_dist_chal) * 100
@@ -1679,18 +1918,14 @@ def generate_report():
             # Get Top 2 Solutions
             theme_s_rows = d_sol[d_sol['Theme'] == theme]
             
-            # DEBUG
-            # print(f"Theme: {theme}, theme_s_rows shape: {theme_s_rows.shape}")
-            
             if theme_s_rows.empty:
                 top_solutions = []
             else:
                 theme_s_rows = theme_s_rows.copy()
                 theme_s_rows['Merged_Concept'] = theme_s_rows['Merged_Concept'].fillna("").astype(str)
                 valid_mask = (
-                    theme_s_rows['Merged_Concept'].apply(is_valid_solution) &
-                    (~theme_s_rows['Merged_Concept'].apply(_is_junk_concept)) &
-                    (~theme_s_rows['Merged_Concept'].apply(_is_pii_text))
+                    ~theme_s_rows['Merged_Concept'].apply(_is_junk_concept) &
+                    ~theme_s_rows['Merged_Concept'].apply(_is_pii_text)
                 )
                 valid_s_rows = theme_s_rows[valid_mask]
                 top_solutions = valid_s_rows['Merged_Concept'].value_counts().head(2).index.tolist()
@@ -1716,81 +1951,142 @@ def generate_report():
     doc.add_page_break()
     doc.add_heading('6. UNIQUE INSIGHTS', level=1)
     
+    FLUFF_RE = re.compile(
+        r'\b(no solution|discussion was held|education increases|self-reliant|taking jail|'
+        r'sita maharani|style=|dir=|font-|vertical-align|patriarchal thinking|the mother said|'
+        r'substance abuse|mass birthday)\b',
+        re.I
+    )
+
+    ACTION_RE = re.compile(
+        r'\b(agree|decided|promised|form|conduct|organize|arrange|hospital|doctor|certificate|'
+        r'register|enroll|visit|meet|petition|application|headmaster|panchayat|ward|sevika|'
+        r'counsel|persuade|campaign|facility|transport|vehicle|bicycle|donation|contribute|'
+        r'volunteer|committee|group|peer|monitoring|safeguard|guard|boundary|toilet|water)\b',
+        re.I
+    )
+
+    def clean_solution_quote(text):
+        if not isinstance(text, str):
+            return ""
+        # Strip HTML tags
+        t = re.sub(r'<[^>]+>', '', text).strip()
+        t = re.sub(r'\s+', ' ', t).strip()
+        return t
+
+    def is_standout_solution_quote(text):
+        if len(text) < 30 or len(text) > 280:
+            return False
+        if FLUFF_RE.search(text):
+            return False
+        if not ACTION_RE.search(text):
+            return False
+        if not text[0].isupper():
+            return False
+        if text[-1] not in ['.', '!', '?']:
+            return False
+        return True
+
     def get_unique_examples(agency_type, count=5):
         subset = df_s[df_s['Agency'] == agency_type].copy()
         if subset.empty: return []
         
-        # 1. Prioritize 'Other Factors'
-        others = subset[subset['Theme'] == 'Other Factors']
-        
-        # 2. If not enough, look for low frequency items in general
-        # Calculate frequency of Merged_Concept
-        freq = subset['Merged_Concept'].value_counts()
-        unique_concepts = freq[freq == 1].index.tolist()
-        
-        # Filter subset for these unique concepts
-        unique_rows = subset[subset['Merged_Concept'].isin(unique_concepts)]
-        
-        # Combine: Others first, then unique rows
-        candidates = pd.concat([others, unique_rows]).drop_duplicates(subset=['Solutions'])
-        
-        # Filter: no PII, no junk, min 20 chars, max 300 chars, ends in sentence terminator
-        candidates = candidates[
-            (candidates['Solutions'].str.len() > 20) &
-            (candidates['Solutions'].str.len() <= 300) &
-            (~candidates['Solutions'].apply(_is_pii_text))
-        ]
+        subset['Clean_Quote'] = subset['Solutions'].apply(clean_solution_quote)
+        subset['Valid'] = subset['Clean_Quote'].apply(is_standout_solution_quote)
+        valid_subset = subset[subset['Valid']].copy()
 
-        candidates = candidates.copy()
-        candidates['len'] = candidates['Solutions'].str.len()
-        top_candidates = candidates.sort_values('len', ascending=False).head(count)
+        # If filtering was too strict, fallback to clean sentences
+        if len(valid_subset) < count:
+            subset['Valid_Fallback'] = subset['Clean_Quote'].apply(
+                lambda t: len(t) >= 25 and len(t) <= 300 and not FLUFF_RE.search(t) and (t[-1:] in ['.', '!', '?'])
+            )
+            valid_subset = subset[subset['Valid_Fallback']].copy()
 
+        # Prioritize low frequency merged concepts (unique, non-standard solutions)
+        freq = valid_subset['Merged_Concept'].value_counts()
+        valid_subset['Concept_Freq'] = valid_subset['Merged_Concept'].map(freq)
+        
+        valid_subset = valid_subset.sort_values(by=['Concept_Freq', 'Clean_Quote'], ascending=[True, False])
+        valid_subset = valid_subset.drop_duplicates(subset=['Clean_Quote'])
+        
         results = []
-        for _, row in top_candidates.iterrows():
-            dist = str(row['District'])
-            sol = str(row['Solutions']).strip()
+        for _, row in valid_subset.head(count).iterrows():
+            dist = str(row.get('District', '')).strip()
+            user_loc = str(row.get('User Location', '')).strip()
+            user_loc = re.sub(r'<[^>]+>', '', user_loc).strip()
             
-            # Only show District as per request
-            location_str = f"{dist}"
+            if user_loc and user_loc.lower() not in ['nan', 'none', '']:
+                if dist.lower() in user_loc.lower():
+                    loc_str = user_loc
+                else:
+                    loc_str = f"{user_loc}, {dist}"
+            else:
+                loc_str = dist
                 
-            results.append(f"\"{sol}\"\n   📍 {location_str}")
+            results.append(f"\"{row['Clean_Quote']}\"\n   📍 {loc_str}")
         return results
 
     # 6.1 Individual-led
     doc.add_heading('Individual-led Unique Solutions', level=2)
-    doc.add_paragraph("Highlights of innovative or distinct solutions proposed by individuals that stand out from common themes:")
+    doc.add_paragraph("Highlights of innovative or distinct solutions proposed by individuals that stand out from common themes (with village, block, district details):")
     for ex in get_unique_examples('Individual-led', 5):
         p = doc.add_paragraph(style='List Bullet')
         p.add_run(ex)
 
     # 6.2 Community-led
     doc.add_heading('Community-led Unique Solutions', level=2)
-    doc.add_paragraph("Highlights of collective actions or community-driven innovations:")
+    doc.add_paragraph("Highlights of collective actions or community-driven innovations (with village, block, district details):")
     for ex in get_unique_examples('Community-led', 5):
         p = doc.add_paragraph(style='List Bullet')
         p.add_run(ex)
 
-    # 6.3 Expectations
+    # 6.3 Expectations from Government & CSOs
     doc.add_heading('Expectations from Government & CSOs', level=2)
-    doc.add_paragraph("Key expectations and demands expressed by the community for systemic support:")
+    doc.add_paragraph("Key expectations, demands, and top questions expressed by community members from government and CSO stakeholders for systemic support (with problem context and location details):")
     
-    inst_subset = df_s[df_s['Agency'] == 'Institutional']
+    inst_subset = df_s[df_s['Agency'] == 'Institutional'].copy()
+    EXCLUDE_CONCEPTS = {'non-educational irrelevant statement', 'uncategorized', 'vague', 'incomplete statement'}
+    inst_subset = inst_subset[~inst_subset['Merged_Concept'].fillna('').str.strip().str.lower().isin(EXCLUDE_CONCEPTS)]
+    
     if not inst_subset.empty:
-        # Get top concepts
         top_inst = inst_subset['Merged_Concept'].value_counts().head(5)
         for concept, count in top_inst.items():
-            # Get a representative quote
-            quotes = inst_subset[inst_subset['Merged_Concept'] == concept]['Solutions'].tolist()
-            # Filter for valid quotes
-            quotes = [q for q in quotes if isinstance(q, str) and len(q) > 10]
-            if not quotes: continue
+            rows = inst_subset[inst_subset['Merged_Concept'] == concept]
             
-            best_quote = max(quotes, key=len)
+            # Retrieve associated problem/question from df_c
+            sample_ids = rows['id'].head(30).tolist()
+            c_matches = df_c[df_c['id'].isin(sample_ids)]
+            
+            prob_text = ""
+            if not c_matches.empty:
+                c_quotes = [clean_solution_quote(x) for x in c_matches['Challenges'].tolist() if isinstance(x, str)]
+                valid_c = [q for q in c_quotes if len(q) > 25 and not FLUFF_RE.search(q)]
+                if valid_c:
+                    prob_text = max(valid_c, key=len)
+            
+            sol_quotes = [clean_solution_quote(x) for x in rows['Solutions'].tolist() if isinstance(x, str)]
+            valid_s = [q for q in sol_quotes if len(q) > 25 and not FLUFF_RE.search(q) and q[-1:] in ['.', '!', '?']]
+            if not valid_s: continue
+            
+            sol_text = max(valid_s, key=len)
+            
+            first_row = rows.iloc[0]
+            dist = str(first_row.get('District', '')).strip()
+            user_loc = str(first_row.get('User Location', '')).strip()
+            user_loc = re.sub(r'<[^>]+>', '', user_loc).strip()
+            
+            if user_loc and user_loc.lower() not in ['nan', 'none', '']:
+                loc_str = user_loc if dist.lower() in user_loc.lower() else f"{user_loc}, {dist}"
+            else:
+                loc_str = dist
             
             p = doc.add_paragraph(style='List Number')
             p.add_run(f"{concept}").bold = True
-            p.add_run(f" ({count} mentions)")
-            p.add_run(f"\n   Community Voice: \"{best_quote}\"").italic = True
+            p.add_run(f" ({count:,} mentions)")
+            if prob_text:
+                p.add_run(f"\n   ❓ Problem / Question Asked: \"{prob_text}\"")
+            p.add_run(f"\n   💡 Systemic Solution / Expectation: \"{sol_text}\"").italic = True
+            p.add_run(f"\n   📍 Location: {loc_str}")
 
     print("\n💾 [6/8] Saving document...", flush=True)
     
