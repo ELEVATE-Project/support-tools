@@ -1,0 +1,2054 @@
+state_externalId,state,district_externalId,district,block_externalId,block
+10,Bihar,1007,Araria,100712,Araria
+10,Bihar,1007,Araria,100720,Bhargama
+10,Bihar,1007,Araria,100718,Forbisganj
+10,Bihar,1007,Araria,100714,Jokihat
+10,Bihar,1007,Araria,100717,Kursakanta
+10,Bihar,1007,Araria,100719,Narpatganj
+10,Bihar,1007,Araria,100716,Palasi
+10,Bihar,1007,Araria,100713,Raniganj
+10,Bihar,1007,Araria,100715,Sikti
+10,Bihar,1038,Arwal,103801,Arwal
+10,Bihar,1038,Arwal,103805,Kaler
+10,Bihar,1038,Arwal,103806,Karpi
+10,Bihar,1038,Arwal,103807,Kurtha
+10,Bihar,1038,Arwal,103810,Sonbhadra Bansi Surajpur
+10,Bihar,1034,Aurangabad (Bihar),103403,Aurangabad
+10,Bihar,1034,Aurangabad (Bihar),103414,Barun
+10,Bihar,1034,Aurangabad (Bihar),103411,Deo
+10,Bihar,1034,Aurangabad (Bihar),103401,Doudnagar
+10,Bihar,1034,Aurangabad (Bihar),103402,Goh
+10,Bihar,1034,Aurangabad (Bihar),103412,Haspura
+10,Bihar,1034,Aurangabad (Bihar),103410,Kutumba
+10,Bihar,1034,Aurangabad (Bihar),103413,Madanpur
+10,Bihar,1034,Aurangabad (Bihar),103409,Nabinagar
+10,Bihar,1034,Aurangabad (Bihar),103407,Obra
+10,Bihar,1034,Aurangabad (Bihar),103406,Rafiganj
+10,Bihar,1023,Banka,102317,Amarpur
+10,Bihar,1023,Banka,102325,Banka
+10,Bihar,1023,Banka,102310,Barahat
+10,Bihar,1023,Banka,102328,Belhar
+10,Bihar,1023,Banka,102306,Bounsi
+10,Bihar,1023,Banka,102308,Chandan
+10,Bihar,1023,Banka,102309,Dhoraiya
+10,Bihar,1023,Banka,102311,Fulli Dumar
+10,Bihar,1023,Banka,102301,Katoriya
+10,Bihar,1023,Banka,102305,Rajoun
+10,Bihar,1023,Banka,102324,Shambhuganj
+10,Bihar,1020,Begusarai,102002,Bachhwara
+10,Bihar,1020,Begusarai,102011,Bakhri
+10,Bihar,1020,Begusarai,102016,Balia
+10,Bihar,1020,Begusarai,102008,Barauni
+10,Bihar,1020,Begusarai,102010,Begusarai
+10,Bihar,1020,Begusarai,102018,Bhagwanpur
+10,Bihar,1020,Begusarai,102007,Birpur
+10,Bihar,1020,Begusarai,102003,Cheriya Bariyarpur
+10,Bihar,1020,Begusarai,102015,Chhaurahi
+10,Bihar,1020,Begusarai,102013,Dandari
+10,Bihar,1020,Begusarai,102019,Garhpura
+10,Bihar,1020,Begusarai,102004,Khodawandpur
+10,Bihar,1020,Begusarai,102001,Mansoorchak
+10,Bihar,1020,Begusarai,102006,Matihani
+10,Bihar,1020,Begusarai,102017,Naokothi
+10,Bihar,1020,Begusarai,102005,Sahebpur Kamal
+10,Bihar,1020,Begusarai,102014,Shamho Akha Kurha
+10,Bihar,1020,Begusarai,102012,Teghra
+10,Bihar,1022,Bhagalpur,102218,Bihpur
+10,Bihar,1022,Bhagalpur,102212,Gopalpur
+10,Bihar,1022,Bhagalpur,102216,Goradih
+10,Bihar,1022,Bhagalpur,102220,Ismailpur
+10,Bihar,1022,Bhagalpur,102203,Jagdishpur
+10,Bihar,1022,Bhagalpur,102213,Kahalgoan
+10,Bihar,1022,Bhagalpur,102222,Kharik
+10,Bihar,1022,Bhagalpur,102207,Nagar Nigam
+10,Bihar,1022,Bhagalpur,102215,Narayanpur
+10,Bihar,1022,Bhagalpur,102223,Nath Nagar
+10,Bihar,1022,Bhagalpur,102221,Naugachhia
+10,Bihar,1022,Bhagalpur,102226,Pirpainti
+10,Bihar,1022,Bhagalpur,102219,Rangra Chowk
+10,Bihar,1022,Bhagalpur,102214,Sabour
+10,Bihar,1022,Bhagalpur,102202,Sanhaula
+10,Bihar,1022,Bhagalpur,102227,Shahkund
+10,Bihar,1022,Bhagalpur,102204,Sulatanganj
+10,Bihar,1029,Bhojpur,102914,Agiaon
+10,Bihar,1029,Bhojpur,102901,Ara
+10,Bihar,1029,Bhojpur,102902,Barahara
+10,Bihar,1029,Bhojpur,102903,Bihiya
+10,Bihar,1029,Bhojpur,102909,Charpokhari
+10,Bihar,1029,Bhojpur,102913,Garhani
+10,Bihar,1029,Bhojpur,102911,Jagdishpur
+10,Bihar,1029,Bhojpur,102904,Koilwar
+10,Bihar,1029,Bhojpur,102907,Piro
+10,Bihar,1029,Bhojpur,102908,Sahar
+10,Bihar,1029,Bhojpur,102912,Sandesh
+10,Bihar,1029,Bhojpur,102906,Shahpur
+10,Bihar,1029,Bhojpur,102910,Tarari
+10,Bihar,1029,Bhojpur,102905,Udwantnagar
+10,Bihar,1030,Buxar,103020,Brahmpur
+10,Bihar,1030,Buxar,103021,Buxar
+10,Bihar,1030,Buxar,103023,Chakki
+10,Bihar,1030,Buxar,103024,Chaugai
+10,Bihar,1030,Buxar,103025,Chousa
+10,Bihar,1030,Buxar,103015,Dumraon
+10,Bihar,1030,Buxar,103016,Itarhi
+10,Bihar,1030,Buxar,103022,Kesath
+10,Bihar,1030,Buxar,103017,Nawanagar
+10,Bihar,1030,Buxar,103018,Rajpur
+10,Bihar,1030,Buxar,103019,Simri
+10,Bihar,1013,Darbhanga,101315,Alinagar
+10,Bihar,1013,Darbhanga,101306,Bahadurpur
+10,Bihar,1013,Darbhanga,101305,Baheri
+10,Bihar,1013,Darbhanga,101309,Benipur
+10,Bihar,1013,Darbhanga,101311,Biraul
+10,Bihar,1013,Darbhanga,101319,Darbhanga Urban
+10,Bihar,1013,Darbhanga,101307,Darbhanga-Rural
+10,Bihar,1013,Darbhanga,101317,Gaura-Bauram
+10,Bihar,1013,Darbhanga,101310,Ghanshyampur
+10,Bihar,1013,Darbhanga,101313,Hanuman Nagar
+10,Bihar,1013,Darbhanga,101304,Hayaghat
+10,Bihar,1013,Darbhanga,101301,Jale
+10,Bihar,1013,Darbhanga,101302,Keoti
+10,Bihar,1013,Darbhanga,101316,Kiratpur
+10,Bihar,1013,Darbhanga,101318,Kusheshwar Asthan East
+10,Bihar,1013,Darbhanga,101312,Kusheshwar Asthan West
+10,Bihar,1013,Darbhanga,101308,Manigachhi
+10,Bihar,1013,Darbhanga,101303,Singhwara
+10,Bihar,1013,Darbhanga,101314,Tardih
+10,Bihar,1002,E. Champaran,100201,Adapur
+10,Bihar,1002,E. Champaran,100202,Areraj
+10,Bihar,1002,E. Champaran,100203,Banjaria
+10,Bihar,1002,E. Champaran,100204,Bankatwa
+10,Bihar,1002,E. Champaran,100205,Chakia
+10,Bihar,1002,E. Champaran,100206,Chauradano
+10,Bihar,1002,E. Champaran,100207,Chiraiya
+10,Bihar,1002,E. Champaran,100208,Dhaka
+10,Bihar,1002,E. Champaran,100209,Ghorasahan
+10,Bihar,1002,E. Champaran,100210,Harsiddhi
+10,Bihar,1002,E. Champaran,100211,Kalyanpur
+10,Bihar,1002,E. Champaran,100212,Kesaria
+10,Bihar,1002,E. Champaran,100213,Kotwa
+10,Bihar,1002,E. Champaran,100214,Madhuban
+10,Bihar,1002,E. Champaran,100215,Mehsi
+10,Bihar,1002,E. Champaran,100216,Motihari
+10,Bihar,1002,E. Champaran,100217,Paharpur
+10,Bihar,1002,E. Champaran,100218,Pakridayal
+10,Bihar,1002,E. Champaran,100219,Patahi
+10,Bihar,1002,E. Champaran,100220,Phenhara
+10,Bihar,1002,E. Champaran,100221,Pipra Kothi
+10,Bihar,1002,E. Champaran,100222,Ramgarhwa
+10,Bihar,1002,E. Champaran,100223,Raxaul
+10,Bihar,1002,E. Champaran,100224,Sangrampur
+10,Bihar,1002,E. Champaran,100225,Sugauli
+10,Bihar,1002,E. Champaran,100226,Tetaria
+10,Bihar,1002,E. Champaran,100227,Turkaulia
+10,Bihar,1035,Gaya,103513,Amas
+10,Bihar,1035,Gaya,103507,Atri
+10,Bihar,1035,Gaya,103514,Bankey Bazar
+10,Bihar,1035,Gaya,103524,Barachatti
+10,Bihar,1035,Gaya,103503,Belaganj
+10,Bihar,1035,Gaya,103519,Bodh Gaya
+10,Bihar,1035,Gaya,103518,Dobhi
+10,Bihar,1035,Gaya,103516,Dumaria
+10,Bihar,1035,Gaya,103522,Fatehpur
+10,Bihar,1035,Gaya,103509,Gaya Town C.D.Block
+10,Bihar,1035,Gaya,103511,Guraru
+10,Bihar,1035,Gaya,103512,Gurua
+10,Bihar,1035,Gaya,103515,Imamganj
+10,Bihar,1035,Gaya,103504,Khizersarai
+10,Bihar,1035,Gaya,103501,Konch
+10,Bihar,1035,Gaya,103508,Manpur
+10,Bihar,1035,Gaya,103523,Mohanpur
+10,Bihar,1035,Gaya,103506,Mohara
+10,Bihar,1035,Gaya,103505,Neem Chak Bathani
+10,Bihar,1035,Gaya,103510,Paraiya
+10,Bihar,1035,Gaya,103517,Sherghati
+10,Bihar,1035,Gaya,103520,Tankuppa
+10,Bihar,1035,Gaya,103502,Tikari
+10,Bihar,1035,Gaya,103521,Wazirganj
+10,Bihar,1015,Gopalganj,101514,Baikunthpur
+10,Bihar,1015,Gopalganj,101512,Barauli
+10,Bihar,1015,Gopalganj,101503,Bhore
+10,Bihar,1015,Gopalganj,101510,Gopalganj
+10,Bihar,1015,Gopalganj,101507,Hathua
+10,Bihar,1015,Gopalganj,101501,Kateya
+10,Bihar,1015,Gopalganj,101505,Kuchaikote
+10,Bihar,1015,Gopalganj,101511,Manjha
+10,Bihar,1015,Gopalganj,101504,Panchdeori
+10,Bihar,1015,Gopalganj,101506,Phulwariya
+10,Bihar,1015,Gopalganj,101513,Sidhwalia
+10,Bihar,1015,Gopalganj,101509,Thawe
+10,Bihar,1015,Gopalganj,101508,Uchakagaon
+10,Bihar,1015,Gopalganj,101502,Vijaipur
+10,Bihar,1037,Jamui,103712,Aliganj
+10,Bihar,1037,Jamui,103709,Barhat
+10,Bihar,1037,Jamui,103715,Chakai
+10,Bihar,1037,Jamui,103718,Gidhaur
+10,Bihar,1037,Jamui,103710,Jamui
+10,Bihar,1037,Jamui,103719,Jhajha
+10,Bihar,1037,Jamui,103713,Khaira
+10,Bihar,1037,Jamui,103726,Laxmipur
+10,Bihar,1037,Jamui,103711,Sikandra
+10,Bihar,1037,Jamui,103717,Sono
+10,Bihar,1033,Jehanabad,103302,Ghosi
+10,Bihar,1033,Jehanabad,103303,Hulasganj
+10,Bihar,1033,Jehanabad,103311,Jehanabad
+10,Bihar,1033,Jehanabad,103304,Kako
+10,Bihar,1033,Jehanabad,103308,Makhdumpur
+10,Bihar,1033,Jehanabad,103312,Modanganj
+10,Bihar,1033,Jehanabad,103309,Ratni Faridpur
+10,Bihar,1031,Kaimur (Bhabua),103103,Adhaura
+10,Bihar,1031,Kaimur (Bhabua),103101,Bhabua
+10,Bihar,1031,Kaimur (Bhabua),103102,Bhagwanpur
+10,Bihar,1031,Kaimur (Bhabua),103105,Chainpur
+10,Bihar,1031,Kaimur (Bhabua),103106,Chand
+10,Bihar,1031,Kaimur (Bhabua),103107,Durgawati
+10,Bihar,1031,Kaimur (Bhabua),103111,Kudra
+10,Bihar,1031,Kaimur (Bhabua),103108,Mohania
+10,Bihar,1031,Kaimur (Bhabua),103110,Nuwaw
+10,Bihar,1031,Kaimur (Bhabua),103109,Ramgarh
+10,Bihar,1031,Kaimur (Bhabua),103104,Rampur
+10,Bihar,1010,Katihar,101015,Amdabad
+10,Bihar,1010,Katihar,101012,Azamnagar
+10,Bihar,1010,Katihar,101009,Balrampur
+10,Bihar,1010,Katihar,101006,Barari
+10,Bihar,1010,Katihar,101011,Barsoi
+10,Bihar,1010,Katihar,101002,Dandkhora
+10,Bihar,1010,Katihar,101008,Falka
+10,Bihar,1010,Katihar,101003,Hasanganj
+10,Bihar,1010,Katihar,101010,Kadwa
+10,Bihar,1010,Katihar,101001,Katihar
+10,Bihar,1010,Katihar,101004,Korha
+10,Bihar,1010,Katihar,101005,Kursela
+10,Bihar,1010,Katihar,101016,Manihari
+10,Bihar,1010,Katihar,101014,Mansahi
+10,Bihar,1010,Katihar,101013,Pranpur
+10,Bihar,1010,Katihar,101007,Sameli
+10,Bihar,1021,Khagaria,102106,Alauli
+10,Bihar,1021,Khagaria,102105,Beldour
+10,Bihar,1021,Khagaria,102104,Chautham
+10,Bihar,1021,Khagaria,102102,Gogri
+10,Bihar,1021,Khagaria,102101,Khagaria
+10,Bihar,1021,Khagaria,102103,Mansi
+10,Bihar,1021,Khagaria,102107,Parbatta
+10,Bihar,1008,Kishanganj,100826,Bahadurganj
+10,Bihar,1008,Kishanganj,100825,Dighal Bank
+10,Bihar,1008,Kishanganj,100821,Kishanganj
+10,Bihar,1008,Kishanganj,100827,Kochadhaman
+10,Bihar,1008,Kishanganj,100823,Pothia
+10,Bihar,1008,Kishanganj,100822,Terha Gachh
+10,Bihar,1008,Kishanganj,100824,Thakurganj
+10,Bihar,1025,Lakhisarai,102514,Barahiya
+10,Bihar,1025,Lakhisarai,102527,Chanan
+10,Bihar,1025,Lakhisarai,102523,Halsi
+10,Bihar,1025,Lakhisarai,102521,Lakhisarai
+10,Bihar,1025,Lakhisarai,102524,Pipariya
+10,Bihar,1025,Lakhisarai,102526,Ramgarh Chowk
+10,Bihar,1025,Lakhisarai,102525,Suryagarha
+10,Bihar,1011,Madhepura,101105,Alamnagar
+10,Bihar,1011,Madhepura,101110,Bihariganj
+10,Bihar,1011,Madhepura,101103,Chousa
+10,Bihar,1011,Madhepura,101106,Gamhariya
+10,Bihar,1011,Madhepura,101109,Ghailadh
+10,Bihar,1011,Madhepura,101102,Gwalpara
+10,Bihar,1011,Madhepura,101111,Kumarkhand
+10,Bihar,1011,Madhepura,101112,Madhepura
+10,Bihar,1011,Madhepura,101104,Murliganj
+10,Bihar,1011,Madhepura,101108,Puraini
+10,Bihar,1011,Madhepura,101101,Shankarpur
+10,Bihar,1011,Madhepura,101107,Singheshwar
+10,Bihar,1011,Madhepura,101113,Udakishunganj
+10,Bihar,1005,Madhubani,100501,Andharathadhi
+10,Bihar,1005,Madhubani,100502,Babubarhi
+10,Bihar,1005,Madhubani,100503,Basopatti
+10,Bihar,1005,Madhubani,100504,Benipatti
+10,Bihar,1005,Madhubani,100505,Bisfi
+10,Bihar,1005,Madhubani,100506,Ghoghardiha
+10,Bihar,1005,Madhubani,100507,Harlakhi
+10,Bihar,1005,Madhubani,100508,Jaynagar
+10,Bihar,1005,Madhubani,100509,Jhanjharpur
+10,Bihar,1005,Madhubani,100510,Kaluahi
+10,Bihar,1005,Madhubani,100511,Khajauli
+10,Bihar,1005,Madhubani,100512,Khutauna
+10,Bihar,1005,Madhubani,100513,Ladania
+10,Bihar,1005,Madhubani,100514,Lakhnaur
+10,Bihar,1005,Madhubani,100515,Laukahi
+10,Bihar,1005,Madhubani,100516,Madhepur
+10,Bihar,1005,Madhubani,100517,Madhwapur
+10,Bihar,1005,Madhubani,100518,Pandaul
+10,Bihar,1005,Madhubani,100519,Phulparas
+10,Bihar,1005,Madhubani,100520,Rahika
+10,Bihar,1005,Madhubani,100521,Rajnagar
+10,Bihar,1024,Munger,102409,Asarganj
+10,Bihar,1024,Munger,102407,Bariarpur
+10,Bihar,1024,Munger,102408,Dharhara
+10,Bihar,1024,Munger,102405,Haveli   Kharagpur
+10,Bihar,1024,Munger,102402,Jamalpur
+10,Bihar,1024,Munger,102401,Munger Sadar
+10,Bihar,1024,Munger,102404,Sangrampur
+10,Bihar,1024,Munger,102403,Tarapur
+10,Bihar,1024,Munger,102406,Tetia Bamber
+10,Bihar,1014,Muzaffarpur,101410,Aurai
+10,Bihar,1014,Muzaffarpur,101416,Bandra
+10,Bihar,1014,Muzaffarpur,101409,Bochaha
+10,Bihar,1014,Muzaffarpur,101412,Gaighat
+10,Bihar,1014,Muzaffarpur,101406,Kanti
+10,Bihar,1014,Muzaffarpur,101411,Katra
+10,Bihar,1014,Muzaffarpur,101405,Kurhani
+10,Bihar,1014,Muzaffarpur,101417,Marwan
+10,Bihar,1014,Muzaffarpur,101407,Minapur
+10,Bihar,1014,Muzaffarpur,101413,Moraul
+10,Bihar,1014,Muzaffarpur,101402,Motipur
+10,Bihar,1014,Muzaffarpur,101408,Mushari
+10,Bihar,1014,Muzaffarpur,101403,Paroo
+10,Bihar,1014,Muzaffarpur,101401,Sahebganj
+10,Bihar,1014,Muzaffarpur,101414,Sakra
+10,Bihar,1014,Muzaffarpur,101404,Saraiya
+10,Bihar,1027,Nalanda,102701,Asthawan
+10,Bihar,1027,Nalanda,102702,Ben
+10,Bihar,1027,Nalanda,102703,Biharsharif
+10,Bihar,1027,Nalanda,102704,Bind
+10,Bihar,1027,Nalanda,102705,Chandi
+10,Bihar,1027,Nalanda,102706,Ekangar Sarai
+10,Bihar,1027,Nalanda,102707,Giriyak
+10,Bihar,1027,Nalanda,102708,Harnaut
+10,Bihar,1027,Nalanda,102709,Hilsa
+10,Bihar,1027,Nalanda,102710,Islampur
+10,Bihar,1027,Nalanda,102711,Karaiparsurai
+10,Bihar,1027,Nalanda,102712,Katrisarai
+10,Bihar,1027,Nalanda,102713,Nagarnausa
+10,Bihar,1027,Nalanda,102714,Noorsarai
+10,Bihar,1027,Nalanda,102715,Parwalpur
+10,Bihar,1027,Nalanda,102716,Rahui
+10,Bihar,1027,Nalanda,102717,Rajgir
+10,Bihar,1027,Nalanda,102718,Sarmera
+10,Bihar,1027,Nalanda,102719,Silao
+10,Bihar,1027,Nalanda,102720,Tharthari
+10,Bihar,1036,Nawada,103601,Akbarpur
+10,Bihar,1036,Nawada,103602,Govindpur
+10,Bihar,1036,Nawada,103603,Hisua
+10,Bihar,1036,Nawada,103604,Kashichak
+10,Bihar,1036,Nawada,103605,Kauakol
+10,Bihar,1036,Nawada,103606,Meskaur
+10,Bihar,1036,Nawada,103608,Nardiganj
+10,Bihar,1036,Nawada,103607,Narhat
+10,Bihar,1036,Nawada,103609,Nawada
+10,Bihar,1036,Nawada,103610,Pakriwaran
+10,Bihar,1036,Nawada,103611,Rajauli
+10,Bihar,1036,Nawada,103612,Roh
+10,Bihar,1036,Nawada,103613,Sirdala
+10,Bihar,1036,Nawada,103614,Warisaliganj
+10,Bihar,1028,Patna,102820,Athmalgola
+10,Bihar,1028,Patna,102817,Bakhtiyarpur
+10,Bihar,1028,Patna,102818,Barh
+10,Bihar,1028,Patna,102821,Belchhi
+10,Bihar,1028,Patna,102805,Bihta
+10,Bihar,1028,Patna,102804,Bikram
+10,Bihar,1028,Patna,102808,Danapur
+10,Bihar,1028,Patna,102815,Daniyawan
+10,Bihar,1028,Patna,102813,Dhanarua
+10,Bihar,1028,Patna,102803,Dulhinbazar
+10,Bihar,1028,Patna,102814,Fatuha
+10,Bihar,1028,Patna,102822,Ghoswari
+10,Bihar,1028,Patna,102816,Khusrupur
+10,Bihar,1028,Patna,102807,Maner
+10,Bihar,1028,Patna,102812,Masaurhi
+10,Bihar,1028,Patna,102819,Mokama
+10,Bihar,1028,Patna,102806,Naubatpur
+10,Bihar,1028,Patna,102802,Paliganj
+10,Bihar,1028,Patna,102823,Pandarak
+10,Bihar,1028,Patna,102824,Patnasadar Rural
+10,Bihar,1028,Patna,102801,Patnasadar Urban
+10,Bihar,1028,Patna,102809,Phulwarisharif
+10,Bihar,1028,Patna,102811,Punpun
+10,Bihar,1028,Patna,102810,Sampatchak
+10,Bihar,1009,Purnia,100903,Amour
+10,Bihar,1009,Purnia,100901,Baisa
+10,Bihar,1009,Purnia,100902,Baisi
+10,Bihar,1009,Purnia,100907,Banmankhi
+10,Bihar,1009,Purnia,100905,Barhara Kothi
+10,Bihar,1009,Purnia,100910,Bhawanipur
+10,Bihar,1009,Purnia,100914,Dagarua
+10,Bihar,1009,Purnia,100911,Dhamdaha
+10,Bihar,1009,Purnia,100912,Jalalgarh
+10,Bihar,1009,Purnia,100909,Kasba
+10,Bihar,1009,Purnia,100906,Krityanand Nagar
+10,Bihar,1009,Purnia,100904,Purnia East
+10,Bihar,1009,Purnia,100908,Rupauli
+10,Bihar,1009,Purnia,100913,Sri Nagar
+10,Bihar,1032,Rohtas,103215,Akodhigola
+10,Bihar,1032,Rohtas,103210,Bikramganj
+10,Bihar,1032,Rohtas,103205,Chenari
+10,Bihar,1032,Rohtas,103213,Dawath
+10,Bihar,1032,Rohtas,103211,Dehri
+10,Bihar,1032,Rohtas,103212,Dinara
+10,Bihar,1032,Rohtas,103209,Karakat
+10,Bihar,1032,Rohtas,103204,Kargahar
+10,Bihar,1032,Rohtas,103218,Kochas
+10,Bihar,1032,Rohtas,103208,Nasriganj
+10,Bihar,1032,Rohtas,103202,Nawhatta
+10,Bihar,1032,Rohtas,103203,Nokha
+10,Bihar,1032,Rohtas,103216,Rajpur
+10,Bihar,1032,Rohtas,103207,Rohtas
+10,Bihar,1032,Rohtas,103219,Sanjhauli
+10,Bihar,1032,Rohtas,103201,Sasaram
+10,Bihar,1032,Rohtas,103206,Shivsagar
+10,Bihar,1032,Rohtas,103217,Suryapura
+10,Bihar,1032,Rohtas,103214,Tilouthu
+10,Bihar,1012,Saharsa,101210,Banma Itahari
+10,Bihar,1012,Saharsa,101204,Kahara
+10,Bihar,1012,Saharsa,101203,Mahishi
+10,Bihar,1012,Saharsa,101201,Nauhatta
+10,Bihar,1012,Saharsa,101206,Patarghat
+10,Bihar,1012,Saharsa,101209,Salkhua
+10,Bihar,1012,Saharsa,101202,Sattar Kattaiya
+10,Bihar,1012,Saharsa,101205,Saur Bazar
+10,Bihar,1012,Saharsa,101208,Simri Bakhtiyarpur
+10,Bihar,1012,Saharsa,101207,Sonbarsa
+10,Bihar,1019,Samastipur,101906,Bibhutipur
+10,Bihar,1019,Samastipur,101910,Bithan
+10,Bihar,1019,Samastipur,101915,Dalsinghsarai
+10,Bihar,1019,Samastipur,101920,Hasanpur
+10,Bihar,1019,Samastipur,101919,Kalyanpur
+10,Bihar,1019,Samastipur,101913,Khanpur
+10,Bihar,1019,Samastipur,101917,Mohanpur
+10,Bihar,1019,Samastipur,101909,Mohiuddin Nagar
+10,Bihar,1019,Samastipur,101918,Morwa
+10,Bihar,1019,Samastipur,101902,Patori
+10,Bihar,1019,Samastipur,101907,Pusa
+10,Bihar,1019,Samastipur,101914,Rosera
+10,Bihar,1019,Samastipur,101901,Samastipur
+10,Bihar,1019,Samastipur,101911,Sarairanjan
+10,Bihar,1019,Samastipur,101916,Shivajinagar
+10,Bihar,1019,Samastipur,101912,Singhia
+10,Bihar,1019,Samastipur,101904,Tajpur
+10,Bihar,1019,Samastipur,101905,Ujiyarpur
+10,Bihar,1019,Samastipur,101908,Vidyapatinagar
+10,Bihar,1019,Samastipur,101903,Warisnagar
+10,Bihar,1017,Saran,101701,Amnour
+10,Bihar,1017,Saran,101702,Baniapur
+10,Bihar,1017,Saran,101703,Chapra Sadar
+10,Bihar,1017,Saran,101704,Dariapur
+10,Bihar,1017,Saran,101705,Dighwara
+10,Bihar,1017,Saran,101706,Ekma
+10,Bihar,1017,Saran,101707,Garkha
+10,Bihar,1017,Saran,101708,Ishuapur
+10,Bihar,1017,Saran,101709,Jalalpur
+10,Bihar,1017,Saran,101710,Lahladpur
+10,Bihar,1017,Saran,101711,Maker
+10,Bihar,1017,Saran,101712,Manjhi
+10,Bihar,1017,Saran,101713,Marhowrah
+10,Bihar,1017,Saran,101714,Masrak
+10,Bihar,1017,Saran,101715,Nagra
+10,Bihar,1017,Saran,101716,Panapur
+10,Bihar,1017,Saran,101717,Parsa
+10,Bihar,1017,Saran,101718,Revelganj
+10,Bihar,1017,Saran,101719,Sonepur
+10,Bihar,1017,Saran,101720,Taraiya
+10,Bihar,1026,Sheikhpura,102622,Ariyari
+10,Bihar,1026,Sheikhpura,102629,Barbigha
+10,Bihar,1026,Sheikhpura,102616,Chewara
+10,Bihar,1026,Sheikhpura,102620,Ghat Kusumbha
+10,Bihar,1026,Sheikhpura,102627,Sheikhpura
+10,Bihar,1026,Sheikhpura,102628,Shekhopur Sarai
+10,Bihar,1003,Sheohar,100317,Dumri Katsari
+10,Bihar,1003,Sheohar,100301,Piprarhi
+10,Bihar,1003,Sheohar,100322,Purnahiya
+10,Bihar,1003,Sheohar,100302,Sheohar
+10,Bihar,1003,Sheohar,100303,Tariyani
+10,Bihar,1004,Sitamarhi,100408,Bairgania
+10,Bihar,1004,Sitamarhi,100414,Bajpatti
+10,Bihar,1004,Sitamarhi,100410,Bathnaha
+10,Bihar,1004,Sitamarhi,100405,Belsand
+10,Bihar,1004,Sitamarhi,100420,Bokhra
+10,Bihar,1004,Sitamarhi,100419,Choraut
+10,Bihar,1004,Sitamarhi,100406,Dumra
+10,Bihar,1004,Sitamarhi,100409,Majorganj
+10,Bihar,1004,Sitamarhi,100416,Nanpur
+10,Bihar,1004,Sitamarhi,100412,Parihar
+10,Bihar,1004,Sitamarhi,100418,Parsauni
+10,Bihar,1004,Sitamarhi,100415,Pupri
+10,Bihar,1004,Sitamarhi,100407,Riga
+10,Bihar,1004,Sitamarhi,100404,Runni Saidpur
+10,Bihar,1004,Sitamarhi,100411,Sonbarsa
+10,Bihar,1004,Sitamarhi,100421,Suppi
+10,Bihar,1004,Sitamarhi,100413,Sursand
+10,Bihar,1016,Siwan,101601,Andar
+10,Bihar,1016,Siwan,101602,Barharia
+10,Bihar,1016,Siwan,101603,Basantpur
+10,Bihar,1016,Siwan,101604,Bhagwanpur Hatt
+10,Bihar,1016,Siwan,101606,Darauli
+10,Bihar,1016,Siwan,101605,Daraunda
+10,Bihar,1016,Siwan,101607,Gorea Kothi
+10,Bihar,1016,Siwan,101608,Guthani
+10,Bihar,1016,Siwan,101617,Hasanpura
+10,Bihar,1016,Siwan,101609,Hussainganj
+10,Bihar,1016,Siwan,101616,Lakari Nabiganj
+10,Bihar,1016,Siwan,101610,Maharajganj
+10,Bihar,1016,Siwan,101611,Mairwa
+10,Bihar,1016,Siwan,101618,Nautan
+10,Bihar,1016,Siwan,101612,Pachrukhi
+10,Bihar,1016,Siwan,101613,Raghunathpur
+10,Bihar,1016,Siwan,101614,Siswan
+10,Bihar,1016,Siwan,101615,Siwan Sadar
+10,Bihar,1016,Siwan,101619,Ziradei
+10,Bihar,1006,Supaul,100601,Basantpur
+10,Bihar,1006,Supaul,100602,Chhatapur
+10,Bihar,1006,Supaul,100603,Kishanpur
+10,Bihar,1006,Supaul,100604,Marauna
+10,Bihar,1006,Supaul,100605,Nirmali
+10,Bihar,1006,Supaul,100606,Pipra
+10,Bihar,1006,Supaul,100607,Pratapganj
+10,Bihar,1006,Supaul,100608,Raghopur
+10,Bihar,1006,Supaul,100609,Saraigarh Bhaptiahi
+10,Bihar,1006,Supaul,100610,Supaul
+10,Bihar,1006,Supaul,100611,Triveniganj
+10,Bihar,1018,Vaishali,101802,Bhagwanpur
+10,Bihar,1018,Vaishali,101814,Bidupur
+10,Bihar,1018,Vaishali,101804,Chehrakalan
+10,Bihar,1018,Vaishali,101803,Desari
+10,Bihar,1018,Vaishali,101805,Goraul
+10,Bihar,1018,Vaishali,101801,Hajipur
+10,Bihar,1018,Vaishali,101811,Jandaha
+10,Bihar,1018,Vaishali,101809,Lalganj
+10,Bihar,1018,Vaishali,101807,Mahnar
+10,Bihar,1018,Vaishali,101806,Mahua
+10,Bihar,1018,Vaishali,101816,Patedhi Belsar
+10,Bihar,1018,Vaishali,101808,Patepur
+10,Bihar,1018,Vaishali,101813,Raghopur
+10,Bihar,1018,Vaishali,101810,Rajapakar
+10,Bihar,1018,Vaishali,101812,Sahdei Buzurg
+10,Bihar,1018,Vaishali,101815,Vaishali
+10,Bihar,1001,W Champaran,100107,Bagaha-I
+10,Bihar,1001,W Champaran,100108,Bagaha-Ii (Sidhaw)
+10,Bihar,1001,W Champaran,100105,Bairia
+10,Bihar,1001,W Champaran,100101,Bettiah
+10,Bihar,1001,W Champaran,100117,Bhitaha
+10,Bihar,1001,W Champaran,100103,Chanpatia
+10,Bihar,1001,W Champaran,100114,Gaunaha
+10,Bihar,1001,W Champaran,100104,Jogapatti
+10,Bihar,1001,W Champaran,100109,Lauriya
+10,Bihar,1001,W Champaran,100111,Madhubani
+10,Bihar,1001,W Champaran,100116,Mainatand
+10,Bihar,1001,W Champaran,100106,Majhaulia
+10,Bihar,1001,W Champaran,100115,Narkatiaganj
+10,Bihar,1001,W Champaran,100102,Nautan
+10,Bihar,1001,W Champaran,100118,Piprasi
+10,Bihar,1001,W Champaran,100112,Ramnagar
+10,Bihar,1001,W Champaran,100113,Sikta
+10,Bihar,1001,W Champaran,100110,Thakarahan
+29,Karnataka,2902,Bagalkot,290201,Badami
+29,Karnataka,2902,Bagalkot,290202,Bagalkot
+29,Karnataka,2902,Bagalkot,290206,Bilagi
+29,Karnataka,2902,Bagalkot,290207,Hunagund
+29,Karnataka,2902,Bagalkot,290209,Jamakhandi
+29,Karnataka,2902,Bagalkot,290211,Mudhol
+29,Karnataka,2912,Ballari,291209,Ballari East
+29,Karnataka,2912,Ballari,291201,Ballari West
+29,Karnataka,2912,Ballari,291202,Hadagali
+29,Karnataka,2912,Ballari,291203,Hagaribommanahalli
+29,Karnataka,2912,Ballari,291205,Hospet
+29,Karnataka,2912,Ballari,291206,Kudligi
+29,Karnataka,2912,Ballari,291207,Sandur
+29,Karnataka,2912,Ballari,291208,Siruguppa
+29,Karnataka,2901,Belagavi,290102,Bailhongal
+29,Karnataka,2901,Belagavi,290103,Belagavi City
+29,Karnataka,2901,Belagavi,290104,Belagavi Rural
+29,Karnataka,2901,Belagavi,290108,Khanapur
+29,Karnataka,2901,Belagavi,290113,Kittur
+29,Karnataka,2901,Belagavi,290111,Ramdurg
+29,Karnataka,2901,Belagavi,290112,Soundatti
+29,Karnataka,2930,Belagavi Chikkodi,293001,Athani
+29,Karnataka,2930,Belagavi Chikkodi,293005,Chikodi
+29,Karnataka,2930,Belagavi Chikkodi,293006,Gokak
+29,Karnataka,2930,Belagavi Chikkodi,293007,Hukkeri
+29,Karnataka,2930,Belagavi Chikkodi,293013,Kagwad
+29,Karnataka,2930,Belagavi Chikkodi,293014,Mudalgi
+29,Karnataka,2930,Belagavi Chikkodi,293009,Nippani
+29,Karnataka,2930,Belagavi Chikkodi,293010,Raibag
+29,Karnataka,2921,Bengaluru Rural,292103,Devanahalli
+29,Karnataka,2921,Bengaluru Rural,292102,Doddaballapura
+29,Karnataka,2921,Bengaluru Rural,292104,Hosakote
+29,Karnataka,2921,Bengaluru Rural,292101,Nelamangala
+29,Karnataka,2928,Bengaluru U North,292802,North1
+29,Karnataka,2928,Bengaluru U North,292805,North2
+29,Karnataka,2928,Bengaluru U North,292806,North3
+29,Karnataka,2928,Bengaluru U North,292807,North4
+29,Karnataka,2920,Bengaluru U South,292004,Anekal
+29,Karnataka,2920,Bengaluru U South,292001,South1
+29,Karnataka,2920,Bengaluru U South,292008,South2
+29,Karnataka,2920,Bengaluru U South,292009,South3
+29,Karnataka,2920,Bengaluru U South,292003,South4
+29,Karnataka,2905,Bidar,290501,Aurad
+29,Karnataka,2905,Bidar,290502,Basavakalyan
+29,Karnataka,2905,Bidar,290503,Bhalki
+29,Karnataka,2905,Bidar,290504,Bidar
+29,Karnataka,2905,Bidar,290505,Humnabad
+29,Karnataka,2927,Chamarajanagara,292701,Chamaraja Nagar
+29,Karnataka,2927,Chamarajanagara,292702,Gundulpet
+29,Karnataka,2927,Chamarajanagara,292713,Hanur
+29,Karnataka,2927,Chamarajanagara,292705,Kollegal
+29,Karnataka,2927,Chamarajanagara,292712,Yelandur
+29,Karnataka,2929,Chikkaballapura,292901,Bagepally
+29,Karnataka,2929,Chikkaballapura,292903,Chikkaballapur
+29,Karnataka,2929,Chikkaballapura,292904,Chintamani
+29,Karnataka,2929,Chikkaballapura,292905,Gowribidanur
+29,Karnataka,2929,Chikkaballapura,292906,Gudibanda
+29,Karnataka,2929,Chikkaballapura,292911,Sidlaghatta
+29,Karnataka,2917,Chikkamangaluru,291708,Biruru
+29,Karnataka,2917,Chikkamangaluru,291706,Chikmagalur
+29,Karnataka,2917,Chikkamangaluru,291705,Kadur
+29,Karnataka,2917,Chikkamangaluru,291702,Koppa
+29,Karnataka,2917,Chikkamangaluru,291707,Moodigere
+29,Karnataka,2917,Chikkamangaluru,291703,Narasimharajapura
+29,Karnataka,2917,Chikkamangaluru,291701,Sringeri
+29,Karnataka,2917,Chikkamangaluru,291704,Tarikere
+29,Karnataka,2913,Chitradurga,291302,Challakere
+29,Karnataka,2913,Chitradurga,291301,Chitradurga
+29,Karnataka,2913,Chitradurga,291303,Hiriyur
+29,Karnataka,2913,Chitradurga,291304,Holalkere
+29,Karnataka,2913,Chitradurga,291305,Hosadurga
+29,Karnataka,2913,Chitradurga,291306,Molakalmur
+29,Karnataka,2924,Dakshina Kannada,292401,Bantwal
+29,Karnataka,2924,Dakshina Kannada,292402,Belthangady
+29,Karnataka,2924,Dakshina Kannada,292403,Mangaluru North
+29,Karnataka,2924,Dakshina Kannada,292406,Mangaluru South
+29,Karnataka,2924,Dakshina Kannada,292407,Moodabidre
+29,Karnataka,2924,Dakshina Kannada,292404,Puttur
+29,Karnataka,2924,Dakshina Kannada,292405,Sullia
+29,Karnataka,2914,Davanagere,291401,Channagiri
+29,Karnataka,2914,Davanagere,291402,Davanagere(N)
+29,Karnataka,2914,Davanagere,291403,Davanagere(S)
+29,Karnataka,2914,Davanagere,291407,Harapanahalli
+29,Karnataka,2914,Davanagere,291404,Harihara
+29,Karnataka,2914,Davanagere,291405,Honnali
+29,Karnataka,2914,Davanagere,291406,Jagalur
+29,Karnataka,2909,Dharwad,290901,Dharwad
+29,Karnataka,2909,Dharwad,290907,Dharwad City
+29,Karnataka,2909,Dharwad,290902,Hubli
+29,Karnataka,2909,Dharwad,290906,Hubli City
+29,Karnataka,2909,Dharwad,290903,Kalghatagi
+29,Karnataka,2909,Dharwad,290904,Kundagol
+29,Karnataka,2909,Dharwad,290905,Navalgund
+29,Karnataka,2908,Gadag,290801,Gadag City
+29,Karnataka,2908,Gadag,290806,Gadag Rural
+29,Karnataka,2908,Gadag,290802,Mundaragi
+29,Karnataka,2908,Gadag,290803,Naragund
+29,Karnataka,2908,Gadag,290804,Ron
+29,Karnataka,2908,Gadag,290805,Shirhatti
+29,Karnataka,2923,Hassan,292301,Alur
+29,Karnataka,2923,Hassan,292302,Arakalagudu
+29,Karnataka,2923,Hassan,292303,Arasikere
+29,Karnataka,2923,Hassan,292304,Belur
+29,Karnataka,2923,Hassan,292305,Channarayapatna
+29,Karnataka,2923,Hassan,292307,Hassan
+29,Karnataka,2923,Hassan,292306,Holenarasipura
+29,Karnataka,2923,Hassan,292308,Sakaleshapura
+29,Karnataka,2911,Haveri,291101,Byadagi
+29,Karnataka,2911,Haveri,291105,Hanagal
+29,Karnataka,2911,Haveri,291106,Haveri
+29,Karnataka,2911,Haveri,291107,Hirekerur
+29,Karnataka,2911,Haveri,291114,Rannebennur
+29,Karnataka,2911,Haveri,291116,Savanur
+29,Karnataka,2911,Haveri,291117,Shiggoan
+29,Karnataka,2904,Kalaburagi,290402,Afzalpur
+29,Karnataka,2904,Kalaburagi,290401,Aland
+29,Karnataka,2904,Kalaburagi,290403,Chincholi
+29,Karnataka,2904,Kalaburagi,290404,Chittapur
+29,Karnataka,2904,Kalaburagi,290406,Jewargi
+29,Karnataka,2904,Kalaburagi,290411,Kalburgi North
+29,Karnataka,2904,Kalaburagi,290405,Kalburgi South
+29,Karnataka,2904,Kalaburagi,290409,Sedam
+29,Karnataka,2925,Kodagu,292501,Madikeri
+29,Karnataka,2925,Kodagu,292502,Somavarpet
+29,Karnataka,2925,Kodagu,292503,Virajpet
+29,Karnataka,2919,Kolar,291902,Bangarapete
+29,Karnataka,2919,Kolar,291913,K G F
+29,Karnataka,2919,Kolar,291907,Kolar
+29,Karnataka,2919,Kolar,291909,Malur
+29,Karnataka,2919,Kolar,291910,Mulbagal
+29,Karnataka,2919,Kolar,291912,Srinivasapur
+29,Karnataka,2907,Koppal,290702,Gangavathi
+29,Karnataka,2907,Koppal,290703,Koppal
+29,Karnataka,2907,Koppal,290704,Kustagi
+29,Karnataka,2907,Koppal,290709,Yelburga
+29,Karnataka,2922,Mandya,292201,Krishnaraja Pet
+29,Karnataka,2922,Mandya,292202,Maddur
+29,Karnataka,2922,Mandya,292203,Malavally
+29,Karnataka,2922,Mandya,292208,Mandya North
+29,Karnataka,2922,Mandya,292204,Mandya South
+29,Karnataka,2922,Mandya,292205,Nagamangala
+29,Karnataka,2922,Mandya,292206,Pandavapura
+29,Karnataka,2922,Mandya,292207,Sriranga Patna
+29,Karnataka,2926,Mysuru,292603,H.D.Kote
+29,Karnataka,2926,Mysuru,292604,Hunsur
+29,Karnataka,2926,Mysuru,292606,K.R.Nagara
+29,Karnataka,2926,Mysuru,292607,Mysore North
+29,Karnataka,2926,Mysuru,292608,Mysore Rural
+29,Karnataka,2926,Mysuru,292612,Mysore South
+29,Karnataka,2926,Mysuru,292609,Nanjanagud
+29,Karnataka,2926,Mysuru,292610,Periya Patna
+29,Karnataka,2926,Mysuru,292611,T.N.Pura
+29,Karnataka,2906,Raichur,290601,Devadurga
+29,Karnataka,2906,Raichur,290605,Lingasugur
+29,Karnataka,2906,Raichur,290606,Manvi
+29,Karnataka,2906,Raichur,290607,Raichur
+29,Karnataka,2906,Raichur,290608,Sindhanur
+29,Karnataka,2932,Ramanagara,293207,Channapatna
+29,Karnataka,2932,Ramanagara,293208,Kanakapura
+29,Karnataka,2932,Ramanagara,293205,Magadi
+29,Karnataka,2932,Ramanagara,293206,Ramanagara
+29,Karnataka,2915,Shivamogga,291501,Bhadravati
+29,Karnataka,2915,Shivamogga,291502,Hosanagar
+29,Karnataka,2915,Shivamogga,291503,Sagar
+29,Karnataka,2915,Shivamogga,291504,Shikaripur
+29,Karnataka,2915,Shivamogga,291505,Shivamogga
+29,Karnataka,2915,Shivamogga,291506,Sorab
+29,Karnataka,2915,Shivamogga,291507,Thirthahalli
+29,Karnataka,2918,Tumakuru,291801,Chikkanayakanahalli
+29,Karnataka,2918,Tumakuru,291802,Gubbi
+29,Karnataka,2918,Tumakuru,291810,Kunigal
+29,Karnataka,2918,Tumakuru,291808,Tiptur
+29,Karnataka,2918,Tumakuru,291809,Tumkur
+29,Karnataka,2918,Tumakuru,291807,Turuvekere
+29,Karnataka,2931,Tumakuru Madhugiri,293103,Koratagere
+29,Karnataka,2931,Tumakuru Madhugiri,293104,Madhugiri
+29,Karnataka,2931,Tumakuru Madhugiri,293105,Pavagada
+29,Karnataka,2931,Tumakuru Madhugiri,293106,Sira
+29,Karnataka,2916,Udupi,291605,Brahamavara
+29,Karnataka,2916,Udupi,291604,Byndoor
+29,Karnataka,2916,Udupi,291601,Karkala
+29,Karnataka,2916,Udupi,291603,Kundapura
+29,Karnataka,2916,Udupi,291602,Udupi
+29,Karnataka,2910,Uttara Kannada,291001,Ankola
+29,Karnataka,2910,Uttara Kannada,291009,Bhatkal
+29,Karnataka,2910,Uttara Kannada,291008,Honnavar
+29,Karnataka,2910,Uttara Kannada,291002,Karwar
+29,Karnataka,2910,Uttara Kannada,291005,Kumta
+29,Karnataka,2934,Uttara Kannada Sirsi,293404,Haliyal
+29,Karnataka,2934,Uttara Kannada Sirsi,293411,Joida
+29,Karnataka,2934,Uttara Kannada Sirsi,293410,Mundagod
+29,Karnataka,2934,Uttara Kannada Sirsi,293406,Siddapur
+29,Karnataka,2934,Uttara Kannada Sirsi,293403,Sirsi
+29,Karnataka,2934,Uttara Kannada Sirsi,293407,Yellapur
+29,Karnataka,2903,Vijayapura,290303,Basavan Bagewadi
+29,Karnataka,2903,Vijayapura,290313,Chadachan
+29,Karnataka,2903,Vijayapura,290308,Indi
+29,Karnataka,2903,Vijayapura,290310,Muddebihal
+29,Karnataka,2903,Vijayapura,290312,Sindagi
+29,Karnataka,2903,Vijayapura,290314,Vijayapura City
+29,Karnataka,2903,Vijayapura,290305,Vijayapura Rural
+29,Karnataka,2933,Yadagiri,293307,Shahapur
+29,Karnataka,2933,Yadagiri,293308,Shorapur
+29,Karnataka,2933,Yadagiri,293310,Yadgir
+21,Odisha,2115,Angul,211501,Angul
+21,Odisha,2115,Angul,211502,Athamallik
+21,Odisha,2115,Angul,211503,Banarpal
+21,Odisha,2115,Angul,211504,Chhendipada
+21,Odisha,2115,Angul,211505,Kaniha
+21,Odisha,2115,Angul,211506,Kishorenagar
+21,Odisha,2115,Angul,211507,Pallahara
+21,Odisha,2115,Angul,211508,Talcher
+21,Odisha,2115,Angul,211511,TALCHER MPL
+21,Odisha,2108,Balasore,210801,Bahanaga
+21,Odisha,2108,Balasore,210802,Baliapal
+21,Odisha,2108,Balasore,210803,Basta
+21,Odisha,2108,Balasore,210804,Bhogarai
+21,Odisha,2108,Balasore,210805,Jaleswar
+21,Odisha,2108,Balasore,210814,JALESWAR NAC
+21,Odisha,2108,Balasore,210806,Khaira
+21,Odisha,2108,Balasore,210807,Nilgiri
+21,Odisha,2108,Balasore,210808,Oupada
+21,Odisha,2108,Balasore,210809,Remuna
+21,Odisha,2108,Balasore,210810,Sadar
+21,Odisha,2108,Balasore,210811,Simulia
+21,Odisha,2108,Balasore,210812,Soro
+21,Odisha,2101,Baragarh,210101,Ambabhona
+21,Odisha,2101,Baragarh,210102,Attabira
+21,Odisha,2101,Baragarh,210103,Bargarh
+21,Odisha,2101,Baragarh,210104,Barpali
+21,Odisha,2101,Baragarh,210105,Bhatali
+21,Odisha,2101,Baragarh,210106,Bheden
+21,Odisha,2101,Baragarh,210107,Bijepur
+21,Odisha,2101,Baragarh,210108,Gaisilet
+21,Odisha,2101,Baragarh,210109,Jharbandh
+21,Odisha,2101,Baragarh,210110,Paikmal
+21,Odisha,2101,Baragarh,210111,Rajborasambar
+21,Odisha,2101,Baragarh,210112,Sohella
+21,Odisha,2109,Bhadrak,210901,Basudevpur
+21,Odisha,2109,Bhadrak,210902,Bhadrak
+21,Odisha,2109,Bhadrak,210903,Bhandaripokhari
+21,Odisha,2109,Bhadrak,210904,Bonth
+21,Odisha,2109,Bhadrak,210905,Chandabali
+21,Odisha,2109,Bhadrak,210906,Dhamnagar
+21,Odisha,2109,Bhadrak,210907,Tihidi
+21,Odisha,2124,Bolangir,212401,Agalpur
+21,Odisha,2124,Bolangir,212402,Balangir
+21,Odisha,2124,Bolangir,212415,BALANGIR MPL
+21,Odisha,2124,Bolangir,212403,Bangomunda
+21,Odisha,2124,Bolangir,212404,Belpada
+21,Odisha,2124,Bolangir,212405,Deogaon
+21,Odisha,2124,Bolangir,212406,Gudvela
+21,Odisha,2124,Bolangir,212407,Khaprakhol
+21,Odisha,2124,Bolangir,212408,Loisingha
+21,Odisha,2124,Bolangir,212409,Muribahal
+21,Odisha,2124,Bolangir,212410,Patnagarh
+21,Odisha,2124,Bolangir,212411,Puintala
+21,Odisha,2124,Bolangir,212412,Saintala
+21,Odisha,2124,Bolangir,212413,Titilagarh
+21,Odisha,2124,Bolangir,212414,Turekela
+21,Odisha,2122,Boudh,212201,Boudh
+21,Odisha,2122,Boudh,212202,Harabhanga
+21,Odisha,2122,Boudh,212203,Kantamal
+21,Odisha,2112,Cuttack,211219,ARC CHARBATIA
+21,Odisha,2112,Cuttack,211215,ATHAGARH NAC
+21,Odisha,2112,Cuttack,211201,Athgarh
+21,Odisha,2112,Cuttack,211202,Banki
+21,Odisha,2112,Cuttack,211216,BANKI NAC
+21,Odisha,2112,Cuttack,211203,Baramba
+21,Odisha,2112,Cuttack,211204,Baranga
+21,Odisha,2112,Cuttack,211217,CHOUDWAR MPL
+21,Odisha,2112,Cuttack,211218,Cuttack Mc
+21,Odisha,2112,Cuttack,211205,Cuttack Sadar
+21,Odisha,2112,Cuttack,211206,Dompara
+21,Odisha,2112,Cuttack,211207,Kantapara
+21,Odisha,2112,Cuttack,211208,Mahanga
+21,Odisha,2112,Cuttack,211209,Narsinghpur
+21,Odisha,2112,Cuttack,211210,Niali
+21,Odisha,2112,Cuttack,211211,Nischintakoili
+21,Odisha,2112,Cuttack,211212,Salipur
+21,Odisha,2112,Cuttack,211213,Tangi
+21,Odisha,2112,Cuttack,211214,Tigiria
+21,Odisha,2104,Deogarh,210401,Barkote
+21,Odisha,2104,Deogarh,210404,DEOGARH MPL
+21,Odisha,2104,Deogarh,210402,Reamal
+21,Odisha,2104,Deogarh,210403,Tileibani
+21,Odisha,2114,Dhenkanal,211401,Bhuban
+21,Odisha,2114,Dhenkanal,211402,Dhenkanal Sadar
+21,Odisha,2114,Dhenkanal,211403,Gondia
+21,Odisha,2114,Dhenkanal,211404,Hindol
+21,Odisha,2114,Dhenkanal,211405,Kamakhyanagar
+21,Odisha,2114,Dhenkanal,211411,KAMAKHYANAGAR NAC
+21,Odisha,2114,Dhenkanal,211406,Kankadahad
+21,Odisha,2114,Dhenkanal,211407,Odapada
+21,Odisha,2114,Dhenkanal,211408,Parjang
+21,Odisha,2120,Gajapati,212001,Gosani
+21,Odisha,2120,Gajapati,212002,Gumma
+21,Odisha,2120,Gajapati,212003,Kashinagar
+21,Odisha,2120,Gajapati,212004,Mohana
+21,Odisha,2120,Gajapati,212005,Nuagada
+21,Odisha,2120,Gajapati,212007,R.Udayagiri
+21,Odisha,2120,Gajapati,212006,Rayagada
+21,Odisha,2119,Ganjam,211901,Aska
+21,Odisha,2119,Ganjam,211923,ASKA NAC
+21,Odisha,2119,Ganjam,211902,Beguniapada
+21,Odisha,2119,Ganjam,211903,Bellaguntha
+21,Odisha,2119,Ganjam,211924,BELLAGUNTHA NAC
+21,Odisha,2119,Ganjam,211904,Bhanjanagar
+21,Odisha,2119,Ganjam,211926,BHANJANAGAR NAC
+21,Odisha,2119,Ganjam,211905,Buguda
+21,Odisha,2119,Ganjam,211906,Chatrapur
+21,Odisha,2119,Ganjam,211907,Chikiti
+21,Odisha,2119,Ganjam,211929,CHIKITI NAC
+21,Odisha,2119,Ganjam,211908,Dharakote
+21,Odisha,2119,Ganjam,211909,Digapahandi
+21,Odisha,2119,Ganjam,211910,Ganjam
+21,Odisha,2119,Ganjam,211931,GANJAM NAC
+21,Odisha,2119,Ganjam,211932,GOPALAPUR NAC
+21,Odisha,2119,Ganjam,211911,Hinjilicut
+21,Odisha,2119,Ganjam,211912,Jaganathprasad
+21,Odisha,2119,Ganjam,211913,Kabisuryanagar
+21,Odisha,2119,Ganjam,211914,Khallikote
+21,Odisha,2119,Ganjam,211936,KODALA NAC
+21,Odisha,2119,Ganjam,211915,Kukudakhandi
+21,Odisha,2119,Ganjam,211916,Patrapur
+21,Odisha,2119,Ganjam,211917,Polasara
+21,Odisha,2119,Ganjam,211918,Purusotampur
+21,Odisha,2119,Ganjam,211938,PURUSOTAMPUR NAC
+21,Odisha,2119,Ganjam,211919,Rangeilunda
+21,Odisha,2119,Ganjam,211920,Sanakhemundi
+21,Odisha,2119,Ganjam,211921,Sheragada
+21,Odisha,2119,Ganjam,211922,Surada
+21,Odisha,2111,Jagatsinghpur,211101,Balikuda
+21,Odisha,2111,Jagatsinghpur,211102,Biridi
+21,Odisha,2111,Jagatsinghpur,211111,CUTTACK PART (EXTRA BLOCK)
+21,Odisha,2111,Jagatsinghpur,211103,Erasama
+21,Odisha,2111,Jagatsinghpur,211104,Jagatsinghpur
+21,Odisha,2111,Jagatsinghpur,211105,Kujang
+21,Odisha,2111,Jagatsinghpur,211106,Naugaon
+21,Odisha,2111,Jagatsinghpur,211107,Raghunathpur
+21,Odisha,2111,Jagatsinghpur,211108,Tirtol
+21,Odisha,2113,Jajpur,211301,Barchana
+21,Odisha,2113,Jajpur,211302,Bari
+21,Odisha,2113,Jajpur,211303,Binjharpur
+21,Odisha,2113,Jajpur,211304,Danagadi
+21,Odisha,2113,Jajpur,211305,Dasarathpur
+21,Odisha,2113,Jajpur,211306,Dharmasala
+21,Odisha,2113,Jajpur,211307,Jajpur
+21,Odisha,2113,Jajpur,211308,Korai
+21,Odisha,2113,Jajpur,211309,Rasulpur
+21,Odisha,2113,Jajpur,211310,Sukinda
+21,Odisha,2102,Jharsuguda,210201,Jharsuguda
+21,Odisha,2102,Jharsuguda,210202,Kirmira
+21,Odisha,2102,Jharsuguda,210203,Kolabira
+21,Odisha,2102,Jharsuguda,210204,Laikera
+21,Odisha,2102,Jharsuguda,210205,Lakhanpur
+21,Odisha,2126,Kalahandi,212601,Bhawanipatna
+21,Odisha,2126,Kalahandi,212602,Dharamgarh
+21,Odisha,2126,Kalahandi,212617,DHARAMGARH NAC
+21,Odisha,2126,Kalahandi,212603,Golamunda
+21,Odisha,2126,Kalahandi,212604,Jaipatna
+21,Odisha,2126,Kalahandi,212605,Junagarh
+21,Odisha,2126,Kalahandi,212606,Kalampur
+21,Odisha,2126,Kalahandi,212607,Karlamunda
+21,Odisha,2126,Kalahandi,212608,Kesinga
+21,Odisha,2126,Kalahandi,212609,Koksara
+21,Odisha,2126,Kalahandi,212610,Lanjigarh
+21,Odisha,2126,Kalahandi,212611,M.Rampur
+21,Odisha,2126,Kalahandi,212612,Narla
+21,Odisha,2126,Kalahandi,212613,Th Rampur
+21,Odisha,2121,Kandhamal,212101,Balliguda
+21,Odisha,2121,Kandhamal,212102,Chakapad
+21,Odisha,2121,Kandhamal,212103,Daringbadi
+21,Odisha,2121,Kandhamal,212104,G.Udayagiri
+21,Odisha,2121,Kandhamal,212105,K.Nuagam
+21,Odisha,2121,Kandhamal,212106,Khajuripada
+21,Odisha,2121,Kandhamal,212107,Kotaghar
+21,Odisha,2121,Kandhamal,212108,Phiringia
+21,Odisha,2121,Kandhamal,212109,Phulbani
+21,Odisha,2121,Kandhamal,212110,Raikia
+21,Odisha,2121,Kandhamal,212111,Tikabali
+21,Odisha,2121,Kandhamal,212112,Tumudibandha
+21,Odisha,2110,Kendrapara,211001,Aul
+21,Odisha,2110,Kendrapara,211002,Derabish
+21,Odisha,2110,Kendrapara,211003,Garadapur
+21,Odisha,2110,Kendrapara,211004,Kendrapara
+21,Odisha,2110,Kendrapara,211010,KENDRAPARA MPL
+21,Odisha,2110,Kendrapara,211005,Mahakalpara
+21,Odisha,2110,Kendrapara,211006,Marshaghai
+21,Odisha,2110,Kendrapara,211007,Pattamundai
+21,Odisha,2110,Kendrapara,211008,Rajkanika
+21,Odisha,2110,Kendrapara,211009,Rajnagar
+21,Odisha,2106,Keonjhar,210601,Anandapur
+21,Odisha,2106,Keonjhar,210602,Banspal
+21,Odisha,2106,Keonjhar,210603,Champua
+21,Odisha,2106,Keonjhar,210604,Ghasipura
+21,Odisha,2106,Keonjhar,210605,Ghatagaon
+21,Odisha,2106,Keonjhar,210606,Harichandanpur
+21,Odisha,2106,Keonjhar,210607,Hatadihi
+21,Odisha,2106,Keonjhar,210608,Jhumpura
+21,Odisha,2106,Keonjhar,210609,Joda
+21,Odisha,2106,Keonjhar,210610,Keonjhar
+21,Odisha,2106,Keonjhar,210611,Patna
+21,Odisha,2106,Keonjhar,210612,Saharapada
+21,Odisha,2106,Keonjhar,210613,Telkoi
+21,Odisha,2117,Khurdha,211701,Balianta
+21,Odisha,2117,Khurdha,211702,Balipatna
+21,Odisha,2117,Khurdha,211711,BALUGAON NAC
+21,Odisha,2117,Khurdha,211703,Banapur
+21,Odisha,2117,Khurdha,211704,Begunia
+21,Odisha,2117,Khurdha,211705,Bhubaneswar
+21,Odisha,2117,Khurdha,211713,Bhubaneswar Mc
+21,Odisha,2117,Khurdha,211706,Bolgarh
+21,Odisha,2117,Khurdha,211707,Chilika
+21,Odisha,2117,Khurdha,211708,Jatni
+21,Odisha,2117,Khurdha,211709,Khordha
+21,Odisha,2117,Khurdha,211710,Tangi
+21,Odisha,2129,Koraput,212901,Bandhugam
+21,Odisha,2129,Koraput,212902,Boipariguda
+21,Odisha,2129,Koraput,212903,Borigumma
+21,Odisha,2129,Koraput,212904,Dasmantpur
+21,Odisha,2129,Koraput,212905,Jeypore
+21,Odisha,2129,Koraput,212915,JEYPORE MPL
+21,Odisha,2129,Koraput,212906,Koraput
+21,Odisha,2129,Koraput,212916,KORAPUT NAC
+21,Odisha,2129,Koraput,212907,Kotpad
+21,Odisha,2129,Koraput,212908,Kundra
+21,Odisha,2129,Koraput,212909,Lamtaput
+21,Odisha,2129,Koraput,212910,Laxmipur
+21,Odisha,2129,Koraput,212911,Nandapur
+21,Odisha,2129,Koraput,212912,Narayanapatna
+21,Odisha,2129,Koraput,212913,Pottangi
+21,Odisha,2129,Koraput,212914,Semiliguda
+21,Odisha,2129,Koraput,212918,SUNABEDA NAC
+21,Odisha,2130,Malkangiri,213010,Chitrakonda
+21,Odisha,2130,Malkangiri,213001,Kalimela
+21,Odisha,2130,Malkangiri,213002,Khairput
+21,Odisha,2130,Malkangiri,213003,Korukonda
+21,Odisha,2130,Malkangiri,213005,Malkangiri
+21,Odisha,2130,Malkangiri,213006,Mathili
+21,Odisha,2130,Malkangiri,213007,Podia
+21,Odisha,2107,Mayurbhanj,210701,Bahalda
+21,Odisha,2107,Mayurbhanj,210702,Bangriposi
+21,Odisha,2107,Mayurbhanj,210703,Barasahi
+21,Odisha,2107,Mayurbhanj,210704,Baripada
+21,Odisha,2107,Mayurbhanj,210705,Betnoti
+21,Odisha,2107,Mayurbhanj,210706,Bijatola
+21,Odisha,2107,Mayurbhanj,210707,Bisoi
+21,Odisha,2107,Mayurbhanj,210708,G B Nagar
+21,Odisha,2107,Mayurbhanj,210709,Jamda
+21,Odisha,2107,Mayurbhanj,210710,Jashipur
+21,Odisha,2107,Mayurbhanj,210711,Kaptipada
+21,Odisha,2107,Mayurbhanj,210712,Karanjia
+21,Odisha,2107,Mayurbhanj,210713,Khunta
+21,Odisha,2107,Mayurbhanj,210714,Kuliana
+21,Odisha,2107,Mayurbhanj,210715,Kusumi
+21,Odisha,2107,Mayurbhanj,210716,Morada
+21,Odisha,2107,Mayurbhanj,210717,Rairangpur
+21,Odisha,2107,Mayurbhanj,210718,Raruan
+21,Odisha,2107,Mayurbhanj,210719,Rasgovindpur
+21,Odisha,2107,Mayurbhanj,210721,Saraskana
+21,Odisha,2107,Mayurbhanj,210720,Shamakhunta
+21,Odisha,2107,Mayurbhanj,210722,Sukruli
+21,Odisha,2107,Mayurbhanj,210723,Suliapada
+21,Odisha,2107,Mayurbhanj,210724,Thakurmunda
+21,Odisha,2107,Mayurbhanj,210725,Tiring
+21,Odisha,2107,Mayurbhanj,210726,Udala
+21,Odisha,2128,Nabarangpur,212801,Chandahandi
+21,Odisha,2128,Nabarangpur,212802,Dabugam
+21,Odisha,2128,Nabarangpur,212803,Jharigam
+21,Odisha,2128,Nabarangpur,212804,Kosagumuda
+21,Odisha,2128,Nabarangpur,212805,Nabarangpur
+21,Odisha,2128,Nabarangpur,212806,Nandahandi
+21,Odisha,2128,Nabarangpur,212807,Papadahandi
+21,Odisha,2128,Nabarangpur,212808,Raighar
+21,Odisha,2128,Nabarangpur,212809,Tentulikhunti
+21,Odisha,2128,Nabarangpur,212810,Umerkote
+21,Odisha,2116,Nayagarh,211601,Bhapur
+21,Odisha,2116,Nayagarh,211602,Daspalla
+21,Odisha,2116,Nayagarh,211603,Gania
+21,Odisha,2116,Nayagarh,211604,Khandapada
+21,Odisha,2116,Nayagarh,211605,Nayagarh
+21,Odisha,2116,Nayagarh,211606,Nuagaon
+21,Odisha,2116,Nayagarh,211607,Odagaon
+21,Odisha,2116,Nayagarh,211613,ODAGAON NAC
+21,Odisha,2116,Nayagarh,211608,Ranpur
+21,Odisha,2125,Nuapada,212501,Boden
+21,Odisha,2125,Nuapada,212502,Khariar
+21,Odisha,2125,Nuapada,212507,KHARIAR ROAD NAC
+21,Odisha,2125,Nuapada,212503,Komna
+21,Odisha,2125,Nuapada,212504,Nuapada
+21,Odisha,2125,Nuapada,212505,Sinapali
+21,Odisha,2118,Puri,211801,Astarang
+21,Odisha,2118,Puri,211802,Brahmagiri
+21,Odisha,2118,Puri,211803,Delang
+21,Odisha,2118,Puri,211804,Gop
+21,Odisha,2118,Puri,211805,Kakatpur
+21,Odisha,2118,Puri,211806,Kanas
+21,Odisha,2118,Puri,211812,KONARK NAC
+21,Odisha,2118,Puri,211807,Krushnaprasad
+21,Odisha,2118,Puri,211808,Nimapara
+21,Odisha,2118,Puri,211813,NIMAPARA NAC
+21,Odisha,2118,Puri,211809,Pipili
+21,Odisha,2118,Puri,211814,PIPLI NAC
+21,Odisha,2118,Puri,211810,Puri Sadar
+21,Odisha,2118,Puri,211811,Satyabadi
+21,Odisha,2127,Rayagada,212701,Bissamcuttack
+21,Odisha,2127,Rayagada,212702,Chandrapur
+21,Odisha,2127,Rayagada,212703,Gudari
+21,Odisha,2127,Rayagada,212712,GUDARI NAC
+21,Odisha,2127,Rayagada,212704,Gunupur
+21,Odisha,2127,Rayagada,212705,K.Singpur
+21,Odisha,2127,Rayagada,212706,Kasipur
+21,Odisha,2127,Rayagada,212707,Kolnara
+21,Odisha,2127,Rayagada,212708,Muniguda
+21,Odisha,2127,Rayagada,212709,Padampur
+21,Odisha,2127,Rayagada,212710,Ramanaguda
+21,Odisha,2127,Rayagada,212711,Rayagada
+21,Odisha,2103,Sambalpur,210301,Bamra
+21,Odisha,2103,Sambalpur,210302,Dhankauda
+21,Odisha,2103,Sambalpur,210303,Jamankira
+21,Odisha,2103,Sambalpur,210304,Jujumura
+21,Odisha,2103,Sambalpur,210305,Kuchinda
+21,Odisha,2103,Sambalpur,210306,Maneswar
+21,Odisha,2103,Sambalpur,210307,Naktideul
+21,Odisha,2103,Sambalpur,210308,Rairakhol
+21,Odisha,2103,Sambalpur,210309,Rengali
+21,Odisha,2123,Sonepur,212301,Binka
+21,Odisha,2123,Sonepur,212302,Birmaharajpur
+21,Odisha,2123,Sonepur,212303,Dunguripali
+21,Odisha,2123,Sonepur,212304,Sonepur
+21,Odisha,2123,Sonepur,212305,Tarva
+21,Odisha,2123,Sonepur,212306,Ullunda
+21,Odisha,2105,Sundergarh,210501,Balisankara
+21,Odisha,2105,Sundergarh,210502,Bargaon
+21,Odisha,2105,Sundergarh,210503,Bisra
+21,Odisha,2105,Sundergarh,210504,Bonai
+21,Odisha,2105,Sundergarh,210505,Gurundia
+21,Odisha,2105,Sundergarh,210506,Hemgiri
+21,Odisha,2105,Sundergarh,210507,Koira
+21,Odisha,2105,Sundergarh,210508,Kuarmunda
+21,Odisha,2105,Sundergarh,210509,Kutra
+21,Odisha,2105,Sundergarh,210510,Lahunipara
+21,Odisha,2105,Sundergarh,210511,Lathikata
+21,Odisha,2105,Sundergarh,210512,Lephripara
+21,Odisha,2105,Sundergarh,210513,Nuagaon
+21,Odisha,2105,Sundergarh,210514,Rajgangpur
+21,Odisha,2105,Sundergarh,210515,Subdega
+21,Odisha,2105,Sundergarh,210516,Sundargarh
+21,Odisha,2105,Sundergarh,210517,Tangarpali
+9,Uttar Pradesh,9146,Agra,UP1754,ACHHNERA
+9,Uttar Pradesh,9146,Agra,UP1751,AKOLA
+9,Uttar Pradesh,9146,Agra,UP1760,BAH
+9,Uttar Pradesh,9146,Agra,UP1752,BARAULI AHIR
+9,Uttar Pradesh,9146,Agra,UP1750,BICHPURI
+9,Uttar Pradesh,9146,Agra,UP1749,ETTMADPUR
+9,Uttar Pradesh,9146,Agra,UP1758,FATEHABAD
+9,Uttar Pradesh,9146,Agra,UP1753,FATEHPUR SIKRI
+9,Uttar Pradesh,9146,Agra,UP1755,JAGNER
+9,Uttar Pradesh,9146,Agra,UP1761,JAITPUR KALAN
+9,Uttar Pradesh,9146,Agra,UP1748,KHANDAULI
+9,Uttar Pradesh,9146,Agra,UP1756,KHERAGARH
+9,Uttar Pradesh,9146,Agra,UP2389,NAGAR NIGAM AGRA
+9,Uttar Pradesh,9146,Agra,UP1759,PINAHAT
+9,Uttar Pradesh,9146,Agra,UP2078,SAIYAN
+9,Uttar Pradesh,9146,Agra,UP1757,SHAMSABAD
+9,Uttar Pradesh,9143,Aligarh,UP1087,AKRABAD
+9,Uttar Pradesh,9143,Aligarh,UP1083,ATRAULI
+9,Uttar Pradesh,9143,Aligarh,UP1084,BIJAULI
+9,Uttar Pradesh,9143,Aligarh,UP1984,CHANDAUS
+9,Uttar Pradesh,9143,Aligarh,UP1086,DHANIPUR
+9,Uttar Pradesh,9143,Aligarh,UP1085,GANGIRI
+9,Uttar Pradesh,9143,Aligarh,UP1088,GONDA
+9,Uttar Pradesh,9143,Aligarh,UP1089,IGLAS
+9,Uttar Pradesh,9143,Aligarh,UP1985,JAWAN
+9,Uttar Pradesh,9143,Aligarh,UP1081,KHAIR
+9,Uttar Pradesh,9143,Aligarh,UP1082,LODHA
+9,Uttar Pradesh,9143,Aligarh,UP2390,NAGAR KSHETRA ALIGARH
+9,Uttar Pradesh,9143,Aligarh,UP1080,TAPPAL
+9,Uttar Pradesh,9178,Ambedkar Nagar,UP1833,AKBARPUR
+9,Uttar Pradesh,9178,Ambedkar Nagar,UP2040,BASKHARI
+9,Uttar Pradesh,9178,Ambedkar Nagar,UP2042,BHITI
+9,Uttar Pradesh,9178,Ambedkar Nagar,UP2041,BHIYAON
+9,Uttar Pradesh,9178,Ambedkar Nagar,UP2039,JAHANGIRGANJ
+9,Uttar Pradesh,9178,Ambedkar Nagar,UP2038,JALAPUR
+9,Uttar Pradesh,9178,Ambedkar Nagar,UP2037,KATEHARI
+9,Uttar Pradesh,9178,Ambedkar Nagar,UP2043,RAMNAGAR
+9,Uttar Pradesh,9178,Ambedkar Nagar,UP1834,TANDA
+9,Uttar Pradesh,9203,Amethi,UP1325,AMETHI
+9,Uttar Pradesh,9203,Amethi,UP1203,BAHADURPUR
+9,Uttar Pradesh,9203,Amethi,UP1328,BHADAR
+9,Uttar Pradesh,9203,Amethi,UP1327,BHETAU
+9,Uttar Pradesh,9203,Amethi,UP1324,GAURIGANJ
+9,Uttar Pradesh,9203,Amethi,UP1319,JAGDISHPUR
+9,Uttar Pradesh,9203,Amethi,UP1322,JAMO
+9,Uttar Pradesh,9203,Amethi,UP1321,MUSAFIRKHANA
+9,Uttar Pradesh,9203,Amethi,UP1326,SANGRAMPUR
+9,Uttar Pradesh,9203,Amethi,UP1323,SHAHGARH
+9,Uttar Pradesh,9203,Amethi,UP1318,SHUKUL BAZAR
+9,Uttar Pradesh,9203,Amethi,UP1201,SINGHPUR
+9,Uttar Pradesh,9203,Amethi,UP1202,TILOI
+9,Uttar Pradesh,9137,Amroha,UP1734,AMROHA
+9,Uttar Pradesh,9137,Amroha,UP1977,DHANAURA
+9,Uttar Pradesh,9137,Amroha,UP1978,GAJRAULA
+9,Uttar Pradesh,9137,Amroha,UP1980,GANGESHWARI
+9,Uttar Pradesh,9137,Amroha,UP1979,HASANPUR
+9,Uttar Pradesh,9137,Amroha,UP1733,JOYA
+9,Uttar Pradesh,9137,Amroha,UP2391,NAGAR KSHETRA AMROHA
+9,Uttar Pradesh,9162,Auraiya,UP1234,ACHHALDA
+9,Uttar Pradesh,9162,Auraiya,UP1236,AJITMAL
+9,Uttar Pradesh,9162,Auraiya,UP1238,AURAIYA
+9,Uttar Pradesh,9162,Auraiya,UP1237,BHAGYANAGAR
+9,Uttar Pradesh,9162,Auraiya,UP1233,BIDHUNA
+9,Uttar Pradesh,9162,Auraiya,UP1232,ERWA KATRA
+9,Uttar Pradesh,9162,Auraiya,UP2392,NAGAR KSHETRA AURAIYA
+9,Uttar Pradesh,9162,Auraiya,UP1235,SAHAR
+9,Uttar Pradesh,9177,Ayodhya(Faizabad),UP1825,AMANIGANJ
+9,Uttar Pradesh,9177,Ayodhya(Faizabad),UP2036,BIKAPUR
+9,Uttar Pradesh,9177,Ayodhya(Faizabad),UP94714,GOSAINGANJ TOWN AREA
+9,Uttar Pradesh,9177,Ayodhya(Faizabad),UP1827,HARINGTANGANJ
+9,Uttar Pradesh,9177,Ayodhya(Faizabad),UP1829,MASODHA
+9,Uttar Pradesh,9177,Ayodhya(Faizabad),UP2035,MAWAI
+9,Uttar Pradesh,9177,Ayodhya(Faizabad),UP1831,MAYA BAZAR
+9,Uttar Pradesh,9177,Ayodhya(Faizabad),UP1826,MILKIPUR
+9,Uttar Pradesh,9177,Ayodhya(Faizabad),UP2393,NAGAR KSHETRA FAIZABAD
+9,Uttar Pradesh,9177,Ayodhya(Faizabad),UP1830,PURA BAZAR
+9,Uttar Pradesh,9177,Ayodhya(Faizabad),UP1824,RUDAULI
+9,Uttar Pradesh,9177,Ayodhya(Faizabad),UP1828,SOHAWAL
+9,Uttar Pradesh,9177,Ayodhya(Faizabad),UP1832,TARUN
+9,Uttar Pradesh,9191,Azamgarh,UP1415,AHIRAULA
+9,Uttar Pradesh,9191,Azamgarh,UP1413,ATRAULIYA
+9,Uttar Pradesh,9191,Azamgarh,UP1419,AZAMAT GARH
+9,Uttar Pradesh,9191,Azamgarh,UP1418,BILARIAGANJ
+9,Uttar Pradesh,9191,Azamgarh,UP1417,HARAIYA
+9,Uttar Pradesh,9191,Azamgarh,UP1424,JAHANAGANJ
+9,Uttar Pradesh,9191,Azamgarh,UP1414,KOLSA
+9,Uttar Pradesh,9191,Azamgarh,UP1880,LALGANJ AJHARA
+9,Uttar Pradesh,9191,Azamgarh,UP96101,MAHARAJ GANJ
+9,Uttar Pradesh,9191,Azamgarh,UP1416,MAHRAJGANJ
+9,Uttar Pradesh,9191,Azamgarh,UP1878,MATINGANJ
+9,Uttar Pradesh,9191,Azamgarh,UP1428,MEH NAGAR
+9,Uttar Pradesh,9191,Azamgarh,UP1425,MIRZAPUR
+9,Uttar Pradesh,9191,Azamgarh,UP1426,MOHAMMADPUR
+9,Uttar Pradesh,9191,Azamgarh,UP2394,NAGAR KSHETRA AZAMGARH
+9,Uttar Pradesh,9191,Azamgarh,UP1429,PALHANA
+9,Uttar Pradesh,9191,Azamgarh,UP1422,PALHANI
+9,Uttar Pradesh,9191,Azamgarh,UP1876,PAWAI
+9,Uttar Pradesh,9191,Azamgarh,UP1877,PHULPUR
+9,Uttar Pradesh,9191,Azamgarh,UP1421,RANI KA SARAI
+9,Uttar Pradesh,9191,Azamgarh,UP1423,SATHIYAON
+9,Uttar Pradesh,9191,Azamgarh,UP1420,TAHBARPUR
+9,Uttar Pradesh,9191,Azamgarh,UP1427,TARWAN
+9,Uttar Pradesh,9191,Azamgarh,UP1879,TEKMA
+9,Uttar Pradesh,9149,Badaun,UP1994,AMBIAPUR
+9,Uttar Pradesh,9149,Badaun,UP1989,ASAFPUR
+9,Uttar Pradesh,9149,Badaun,UP2395,BILSI CITY
+9,Uttar Pradesh,9149,Badaun,UP1991,Bisauli Bilsi
+9,Uttar Pradesh,9149,Badaun,UP2399,BUDAUN NAGAR
+9,Uttar Pradesh,9149,Badaun,UP1995,DAHGAVAN
+9,Uttar Pradesh,9149,Badaun,UP1122,DATAGANJ
+9,Uttar Pradesh,9149,Badaun,UP1990,ISLAMNAGAR
+9,Uttar Pradesh,9149,Badaun,UP1118,JAGAT
+9,Uttar Pradesh,9149,Badaun,UP2396,KAKRALA NAGAR
+9,Uttar Pradesh,9149,Badaun,UP1123,MION
+9,Uttar Pradesh,9149,Badaun,UP1120,QADAR CHOWK
+9,Uttar Pradesh,9149,Badaun,UP1117,SALARPUR
+9,Uttar Pradesh,9149,Badaun,UP1121,SAMRER
+9,Uttar Pradesh,9149,Badaun,UP1993,SHAHSWAN
+9,Uttar Pradesh,9149,Badaun,UP2398,SHASHWAN NAGAR
+9,Uttar Pradesh,9149,Badaun,UP1119,UJHANI
+9,Uttar Pradesh,9149,Badaun,UP2397,UJHANI CITY
+9,Uttar Pradesh,9149,Badaun,UP1124,USAWAN
+9,Uttar Pradesh,9149,Badaun,UP91912,WAZEERGANJ
+9,Uttar Pradesh,9149,Badaun,UP1992,WAZIRGANJ
+9,Uttar Pradesh,9139,Baghpat,UP2086,BAGHPAT-11 [R]
+9,Uttar Pradesh,9139,Baghpat,UP2084,BARAUT-13 [R]
+9,Uttar Pradesh,9139,Baghpat,UP2085,BINAULI-16 [R]
+9,Uttar Pradesh,9139,Baghpat,UP2083,CHHAPRAULI-15 [R]
+9,Uttar Pradesh,9139,Baghpat,UP2088,KHEKRA-19 [R]
+9,Uttar Pradesh,9139,Baghpat,UP2087,PILANA-20 [R]
+9,Uttar Pradesh,9193,Ballia,UP1446,BAIRIYA
+9,Uttar Pradesh,9193,Ballia,UP1448,BANSDIH
+9,Uttar Pradesh,9193,Ballia,UP1445,BELHARI
+9,Uttar Pradesh,9193,Ballia,UP1447,BERUARWARI
+9,Uttar Pradesh,9193,Ballia,UP1885,CHILKAHAR
+9,Uttar Pradesh,9193,Ballia,UP1444,DUBHAD
+9,Uttar Pradesh,9193,Ballia,UP1441,GAHWAR
+9,Uttar Pradesh,9193,Ballia,UP1443,HAMUMANGANJ
+9,Uttar Pradesh,9193,Ballia,UP1883,MANIYAR
+9,Uttar Pradesh,9193,Ballia,UP1450,MURLI CHHAPRA
+9,Uttar Pradesh,9193,Ballia,UP2400,NAGAR KSHETRA BALLIA
+9,Uttar Pradesh,9193,Ballia,UP1440,NAGRA
+9,Uttar Pradesh,9193,Ballia,UP1881,NAVANAGAR
+9,Uttar Pradesh,9193,Ballia,UP1882,PANDAH
+9,Uttar Pradesh,9193,Ballia,UP1884,RASRA
+9,Uttar Pradesh,9193,Ballia,UP1449,REVATI
+9,Uttar Pradesh,9193,Ballia,UP1439,SIAR
+9,Uttar Pradesh,9193,Ballia,UP1442,SOHAON
+9,Uttar Pradesh,9182,Balrampur,UP1350,BALRAMPUR
+9,Uttar Pradesh,9182,Balrampur,UP95229,BALRAMPUR(MUN. CORP.)
+9,Uttar Pradesh,9182,Balrampur,UP1353,GAINDAS BUZURG
+9,Uttar Pradesh,9182,Balrampur,UP1836,GASARI
+9,Uttar Pradesh,9182,Balrampur,UP1349,HARYA SATGHARWA
+9,Uttar Pradesh,9182,Balrampur,UP2401,NAGAR KSHETRA BALRAMPUR
+9,Uttar Pradesh,9182,Balrampur,UP1837,PACHPERWA
+9,Uttar Pradesh,9182,Balrampur,UP1354,RAHERA BAZAR
+9,Uttar Pradesh,9182,Balrampur,UP1351,SHRI DUTT GANJ
+9,Uttar Pradesh,9182,Balrampur,UP1835,TULSIPUR
+9,Uttar Pradesh,9182,Balrampur,UP1352,UTRAULA
+9,Uttar Pradesh,9170,Banda,UP1272,BABERU
+9,Uttar Pradesh,9170,Banda,UP1271,BADOKHAR KHURD
+9,Uttar Pradesh,9170,Banda,UP1274,BISANDA
+9,Uttar Pradesh,9170,Banda,UP1269,JASPURA
+9,Uttar Pradesh,9170,Banda,UP1273,KAMASIN
+9,Uttar Pradesh,9170,Banda,UP1275,MAHUA
+9,Uttar Pradesh,9170,Banda,UP2402,NAGAR KSHETRA BANDA
+9,Uttar Pradesh,9170,Banda,UP1276,NARAINI
+9,Uttar Pradesh,9170,Banda,UP1270,TINDWARI
+9,Uttar Pradesh,9176,Barabanki,UP1314,BANIKODAR
+9,Uttar Pradesh,9176,Barabanki,UP1821,BANKI
+9,Uttar Pradesh,9176,Barabanki,UP94616,BARABANKI CITY
+9,Uttar Pradesh,9176,Barabanki,UP1312,DARIYABAD
+9,Uttar Pradesh,9176,Barabanki,UP1820,DEWA
+9,Uttar Pradesh,9176,Barabanki,UP1819,FATEHPUR
+9,Uttar Pradesh,9176,Barabanki,UP1315,HAIDERGARH
+9,Uttar Pradesh,9176,Barabanki,UP1822,HARAKH
+9,Uttar Pradesh,9176,Barabanki,UP1823,MASAULI
+9,Uttar Pradesh,9176,Barabanki,UP2403,NAGAR KSHETRA BARABANKI
+9,Uttar Pradesh,9176,Barabanki,UP1818,NINDAURA
+9,Uttar Pradesh,9176,Barabanki,UP1313,PUREDALAL
+9,Uttar Pradesh,9176,Barabanki,UP1310,RAMNAGAR
+9,Uttar Pradesh,9176,Barabanki,UP1316,SIDDHAUR
+9,Uttar Pradesh,9176,Barabanki,UP1311,SIRAULI GAUSPUR
+9,Uttar Pradesh,9176,Barabanki,UP1309,SURATGANJ
+9,Uttar Pradesh,9176,Barabanki,UP1317,TRIVENIGANJ
+9,Uttar Pradesh,9150,Bareilly,UP1133,ALAMPUR JAFRABAD
+9,Uttar Pradesh,9150,Bareilly,UP92804,BACHHRAWAN
+9,Uttar Pradesh,9150,Bareilly,UP1125,BAHERI
+9,Uttar Pradesh,9150,Bareilly,UP2095,BHADPURA
+9,Uttar Pradesh,9150,Bareilly,UP1128,BHOJIPURA
+9,Uttar Pradesh,9150,Bareilly,UP1135,BHUTA
+9,Uttar Pradesh,9150,Bareilly,UP1134,BITHIRI CHAINPUR
+9,Uttar Pradesh,9150,Bareilly,UP92823,DEEH
+9,Uttar Pradesh,9150,Bareilly,UP1136,FARIDPUR
+9,Uttar Pradesh,9150,Bareilly,UP1129,Fatehganj West
+9,Uttar Pradesh,9150,Bareilly,UP1130,KYARA
+9,Uttar Pradesh,9150,Bareilly,UP1132,MAJHGAWAN
+9,Uttar Pradesh,9150,Bareilly,UP2093,MIRGANJ
+9,Uttar Pradesh,9150,Bareilly,UP2404,NAGAR KSHETRA AONLA
+9,Uttar Pradesh,9150,Bareilly,UP2405,NAGAR KSHETRA BAREILLY
+9,Uttar Pradesh,9150,Bareilly,UP2094,NAWABGANJ
+9,Uttar Pradesh,9150,Bareilly,UP1131,RAM NAGAR
+9,Uttar Pradesh,9150,Bareilly,UP1127,RICHHA
+9,Uttar Pradesh,9150,Bareilly,UP92812,ROHANIYA
+9,Uttar Pradesh,9150,Bareilly,UP1126,Shergarh
+9,Uttar Pradesh,9185,Basti,UP1857,BAHADURPUR
+9,Uttar Pradesh,9185,Basti,UP1856,BANKATI
+9,Uttar Pradesh,9185,Basti,UP1855,BASTI
+9,Uttar Pradesh,9185,Basti,UP95507,BASTI SADAR
+9,Uttar Pradesh,9185,Basti,UP1362,DUBAULIYA
+9,Uttar Pradesh,9185,Basti,UP1358,GAUR
+9,Uttar Pradesh,9185,Basti,UP1359,HARRAIYA
+9,Uttar Pradesh,9185,Basti,UP1361,KAPTANGANJ
+9,Uttar Pradesh,9185,Basti,UP1858,KUDARAHA
+9,Uttar Pradesh,9185,Basti,UP2406,NAGAR KSHETRA BASTI
+9,Uttar Pradesh,9185,Basti,UP1357,PARASRAMPUR
+9,Uttar Pradesh,9185,Basti,UP1355,RAMNAGAR
+9,Uttar Pradesh,9185,Basti,UP2068,RUDHAULI
+9,Uttar Pradesh,9185,Basti,UP1356,SALTAUA GOPALPUR
+9,Uttar Pradesh,9185,Basti,UP1854,SAU GHAT
+9,Uttar Pradesh,9185,Basti,UP95514,TOWN AREA
+9,Uttar Pradesh,9185,Basti,UP1360,VIKRAMJOT
+9,Uttar Pradesh,9180,Behraich,UP1334,BALHA
+9,Uttar Pradesh,9180,Behraich,UP1337,CHITTAURA
+9,Uttar Pradesh,9180,Behraich,UP1341,HUZURPUR
+9,Uttar Pradesh,9180,Behraich,UP1343,JARWAL
+9,Uttar Pradesh,9180,Behraich,UP1342,KAISARGANJ
+9,Uttar Pradesh,9180,Behraich,UP1338,MAHASI
+9,Uttar Pradesh,9180,Behraich,UP1332,MIHINPURWA
+9,Uttar Pradesh,9180,Behraich,UP2407,NAGAR KSHETRA BAHRAICH
+9,Uttar Pradesh,9180,Behraich,UP95012,NAWAB GANJ
+9,Uttar Pradesh,9180,Behraich,UP1333,NAWABGANJ
+9,Uttar Pradesh,9180,Behraich,UP2053,PAYAGPUR
+9,Uttar Pradesh,9180,Behraich,UP1340,PHAKHARPUR
+9,Uttar Pradesh,9180,Behraich,UP1336,RISIA
+9,Uttar Pradesh,9180,Behraich,UP1335,SHIVPUR
+9,Uttar Pradesh,9180,Behraich,UP1339,TEJWAPUR
+9,Uttar Pradesh,9180,Behraich,UP2079,VISHESHWARGANJ
+9,Uttar Pradesh,9134,Bijnor,UP1963,AFZALGARH-6 [R]
+9,Uttar Pradesh,9134,Bijnor,UP1965,ALLEHPUR-12 [R]
+9,Uttar Pradesh,9134,Bijnor,UP1966,BUDHANPUR_SEOHARA-9 [R]
+9,Uttar Pradesh,9134,Bijnor,UP90313,CHANDPUR(NAGAR)
+9,Uttar Pradesh,9134,Bijnor,UP90314,DHAMPUR(NAGAR)
+9,Uttar Pradesh,9134,Bijnor,UP1961,HALDAUR-4 [R]
+9,Uttar Pradesh,9134,Bijnor,UP1967,JALILPUR-10 [R]
+9,Uttar Pradesh,9134,Bijnor,UP1729,KIRATPUR-2 [R]
+9,Uttar Pradesh,9134,Bijnor,UP1962,KOTWALI-5 [R]
+9,Uttar Pradesh,9134,Bijnor,UP1960,MOHAMMEDPUR_DEOMAL-3 [R]
+9,Uttar Pradesh,9134,Bijnor,UP2408,NAGAR KSHETRA BIJNOR
+9,Uttar Pradesh,9134,Bijnor,UP90315,NAGINA(NAGAR)
+9,Uttar Pradesh,9134,Bijnor,UP90316,NAJIBABAD(NAGAR)
+9,Uttar Pradesh,9134,Bijnor,UP1728,NAJIBABAD-1 [R]
+9,Uttar Pradesh,9134,Bijnor,UP1964,NEHTAUR-7 [R]
+9,Uttar Pradesh,9134,Bijnor,UP1968,NOORPUR-11 [R]
+9,Uttar Pradesh,9142,Bulandshahar,UP1079,AGAUTA
+9,Uttar Pradesh,9142,Bulandshahar,UP1072,ANUPSHAHR
+9,Uttar Pradesh,9142,Bulandshahar,UP1078,ARANIYA
+9,Uttar Pradesh,9142,Bulandshahar,UP1068,BHAWAN BAHADUR NAGAR
+9,Uttar Pradesh,9142,Bulandshahar,UP1071,BULANDSHAHR
+9,Uttar Pradesh,9142,Bulandshahar,UP1073,DANPUR
+9,Uttar Pradesh,9142,Bulandshahar,UP1074,DIBAI
+9,Uttar Pradesh,9142,Bulandshahar,UP1069,GULAOTHI
+9,Uttar Pradesh,9142,Bulandshahar,UP2091,JAHANGIRABAD
+9,Uttar Pradesh,9142,Bulandshahar,UP1077,KHURJA
+9,Uttar Pradesh,9142,Bulandshahar,UP1070,LAKHAOTI
+9,Uttar Pradesh,9142,Bulandshahar,UP2409,NAGAR ANOOPSHAHAR
+9,Uttar Pradesh,9142,Bulandshahar,UP2411,NAGAR BULANDSHAHAR
+9,Uttar Pradesh,9142,Bulandshahar,UP2414,NAGAR JAHANGIRABAD
+9,Uttar Pradesh,9142,Bulandshahar,UP2413,NAGAR KSHETRA DIBAI
+9,Uttar Pradesh,9142,Bulandshahar,UP2410,NAGAR KSHETRA KHURJA
+9,Uttar Pradesh,9142,Bulandshahar,UP2412,NAGAR SIKANDRABAD
+9,Uttar Pradesh,9142,Bulandshahar,UP1076,PAHASU
+9,Uttar Pradesh,9142,Bulandshahar,UP1075,SHIKARPUR
+9,Uttar Pradesh,9142,Bulandshahar,UP2092,Sikandrabad
+9,Uttar Pradesh,9142,Bulandshahar,UP2089,SYANA
+9,Uttar Pradesh,9142,Bulandshahar,UP2090,UNCHAGAON
+9,Uttar Pradesh,9196,Chandauli,UP1456,BARHANI
+9,Uttar Pradesh,9196,Chandauli,UP1451,CHAHANIYA
+9,Uttar Pradesh,9196,Chandauli,UP1457,CHAKIYA
+9,Uttar Pradesh,9196,Chandauli,UP1455,CHANDAULI
+9,Uttar Pradesh,9196,Chandauli,UP2415,NAGAR KSHETRA CHANDAULI
+9,Uttar Pradesh,9196,Chandauli,UP1459,NAUGARH
+9,Uttar Pradesh,9196,Chandauli,UP1454,NIYAMATABAD
+9,Uttar Pradesh,9196,Chandauli,UP1453,SAKALDIHA
+9,Uttar Pradesh,9196,Chandauli,UP1458,SHAHABGANJ
+9,Uttar Pradesh,9196,Chandauli,UP1452,THANAPUR
+9,Uttar Pradesh,9171,Chitrakoot,UP2416,CHITRAKOOT RURAL
+9,Uttar Pradesh,9171,Chitrakoot,UP2023,KARWI
+9,Uttar Pradesh,9171,Chitrakoot,UP2024,MANIKPUR
+9,Uttar Pradesh,9171,Chitrakoot,UP2026,MAU
+9,Uttar Pradesh,9171,Chitrakoot,UP2417,NAGAR KSHETRA KARWI
+9,Uttar Pradesh,9171,Chitrakoot,UP2022,PAHARI
+9,Uttar Pradesh,9171,Chitrakoot,UP2025,RAMNAGAR
+9,Uttar Pradesh,9190,Deoria,UP1405,BAITALPUR
+9,Uttar Pradesh,9190,Deoria,UP1875,BANKATA
+9,Uttar Pradesh,9190,Deoria,UP1410,BARHAJ
+9,Uttar Pradesh,9190,Deoria,UP1411,BHAGALPUR
+9,Uttar Pradesh,9190,Deoria,UP1409,BHALAUNI
+9,Uttar Pradesh,9190,Deoria,UP1871,BHATNI
+9,Uttar Pradesh,9190,Deoria,UP1874,BHATPAR RANI
+9,Uttar Pradesh,9190,Deoria,UP1407,DEORIA
+9,Uttar Pradesh,9190,Deoria,UP96003,DEORIA SADAR
+9,Uttar Pradesh,9190,Deoria,UP1403,DESAI DEORIA
+9,Uttar Pradesh,9190,Deoria,UP1404,GAURI BAZARA
+9,Uttar Pradesh,9190,Deoria,UP1873,LAR
+9,Uttar Pradesh,9190,Deoria,UP2418,NAGAR KSHETRA DEORIA
+9,Uttar Pradesh,9190,Deoria,UP1402,PATHARDEWA
+9,Uttar Pradesh,9190,Deoria,UP1406,RAMPUR KARKHANA
+9,Uttar Pradesh,9190,Deoria,UP1408,RUDRAPUR
+9,Uttar Pradesh,9190,Deoria,UP1872,SALEMPUR
+9,Uttar Pradesh,9190,Deoria,UP1412,TARKULWA
+9,Uttar Pradesh,9201,Etah,UP1100,ALIGANJ
+9,Uttar Pradesh,9201,Etah,UP1943,AWAGARH
+9,Uttar Pradesh,9201,Etah,UP91716,ETAH (URBAN)
+9,Uttar Pradesh,9201,Etah,UP1099,JAITHARA
+9,Uttar Pradesh,9201,Etah,UP1942,JALESAR
+9,Uttar Pradesh,9201,Etah,UP1101,MAREHRA
+9,Uttar Pradesh,9201,Etah,UP2420,NAGAR KSHETRA ETAH NAGAR
+9,Uttar Pradesh,9201,Etah,UP2419,NAGAR KSHETRA JALESAR
+9,Uttar Pradesh,9201,Etah,UP2421,NAGAR KSHETRA MAREHRA
+9,Uttar Pradesh,9201,Etah,UP1102,NIDHAULI KALAN
+9,Uttar Pradesh,9201,Etah,UP1104,SAKIT
+9,Uttar Pradesh,9201,Etah,UP1103,SHITALPUR
+9,Uttar Pradesh,9161,Etawah,UP1226,BADPURA
+9,Uttar Pradesh,9161,Etawah,UP1224,BASREHAR
+9,Uttar Pradesh,9161,Etawah,UP1229,BHARTHANA
+9,Uttar Pradesh,9161,Etawah,UP1231,CHAKKARNAGAR
+9,Uttar Pradesh,9161,Etawah,UP1227,JASWANTNGAR
+9,Uttar Pradesh,9161,Etawah,UP1230,MAHEWA
+9,Uttar Pradesh,9161,Etawah,UP2422,NAGAR KSHETRA ETAWAH
+9,Uttar Pradesh,9161,Etawah,UP1225,SAIFAI
+9,Uttar Pradesh,9161,Etawah,UP1228,TAKHA
+9,Uttar Pradesh,9159,Farrukhabad,UP2017,BARHPUR
+9,Uttar Pradesh,9159,Farrukhabad,UP1787,KAIMGANJ
+9,Uttar Pradesh,9159,Farrukhabad,UP2018,KAMALGANJ
+9,Uttar Pradesh,9159,Farrukhabad,UP1790,MOHAMMADABAD
+9,Uttar Pradesh,9159,Farrukhabad,UP2423,NAGAR KSHETRA FARRUKHABAD
+9,Uttar Pradesh,9159,Farrukhabad,UP1788,NAWABGAJ
+9,Uttar Pradesh,9159,Farrukhabad,UP2016,RAJEPUR
+9,Uttar Pradesh,9159,Farrukhabad,UP1789,SHAMSHABAD
+9,Uttar Pradesh,9172,Fatehpur,UP1282,AIRAYAN
+9,Uttar Pradesh,9172,Fatehpur,UP1279,AMAULI
+9,Uttar Pradesh,9172,Fatehpur,UP2112,ASHOTHAR
+9,Uttar Pradesh,9172,Fatehpur,UP2111,BAHUA
+9,Uttar Pradesh,9172,Fatehpur,UP2109,BHITAURA
+9,Uttar Pradesh,9172,Fatehpur,UP1277,DEVMAI
+9,Uttar Pradesh,9172,Fatehpur,UP1284,DHATA
+9,Uttar Pradesh,9172,Fatehpur,UP2110,HASWA
+9,Uttar Pradesh,9172,Fatehpur,UP1281,HATHGAON
+9,Uttar Pradesh,9172,Fatehpur,UP1280,KHAJUHA
+9,Uttar Pradesh,9172,Fatehpur,UP1278,MALWAN
+9,Uttar Pradesh,9172,Fatehpur,UP94215,NAGAR BINDKI
+9,Uttar Pradesh,9172,Fatehpur,UP2424,NAGAR KSHETRA FATEHPUR
+9,Uttar Pradesh,9172,Fatehpur,UP2108,TELIYANI
+9,Uttar Pradesh,9172,Fatehpur,UP1283,VIJAIPUR
+9,Uttar Pradesh,9147,Firozabad,UP1768,ARAON
+9,Uttar Pradesh,9147,Firozabad,UP1764,EKA
+9,Uttar Pradesh,9147,Firozabad,UP1763,FIROZABAD
+9,Uttar Pradesh,9147,Firozabad,UP1766,JASRANA
+9,Uttar Pradesh,9147,Firozabad,UP1765,KHAIRGARH
+9,Uttar Pradesh,9147,Firozabad,UP1769,MADANPUR
+9,Uttar Pradesh,9147,Firozabad,UP2425,NAGAR KSHETRA FIROZABAD
+9,Uttar Pradesh,9147,Firozabad,UP1762,NARKHI
+9,Uttar Pradesh,9147,Firozabad,UP1767,SHIKOHABAD
+9,Uttar Pradesh,9147,Firozabad,UP91610,T.A. FIROZABAD
+9,Uttar Pradesh,9147,Firozabad,UP91611,T.A. SHIKOHABAD
+9,Uttar Pradesh,9147,Firozabad,UP1098,TUNDLIA
+9,Uttar Pradesh,9141,Gautam Budh Nagar,UP1066,BISRAKH
+9,Uttar Pradesh,9141,Gautam Budh Nagar,UP1067,DADARI
+9,Uttar Pradesh,9141,Gautam Budh Nagar,UP1740,DANKAUR
+9,Uttar Pradesh,9141,Gautam Budh Nagar,UP1741,JEWAR
+9,Uttar Pradesh,9140,Ghaziabad,UP1060,BHOJPUR-1 [R]
+9,Uttar Pradesh,9140,Ghaziabad,UP1061,LONI-4 [R]
+9,Uttar Pradesh,9140,Ghaziabad,UP1058,MURADNAGAR-2 [R]
+9,Uttar Pradesh,9140,Ghaziabad,UP2426,NAGAR KSHETRA GHAZIABAD
+9,Uttar Pradesh,9140,Ghaziabad,UP1059,RAJAPUR-3 [R]
+9,Uttar Pradesh,9195,Ghazipur,UP1921,BHADAURA
+9,Uttar Pradesh,9195,Ghazipur,UP1919,BHANWARKOL
+9,Uttar Pradesh,9195,Ghazipur,UP1911,DEOKALI
+9,Uttar Pradesh,9195,Ghazipur,UP1914,GHAZIPUR
+9,Uttar Pradesh,9195,Ghazipur,UP96503,GHAZIPUR SADAR
+9,Uttar Pradesh,9195,Ghazipur,UP1907,JAKHANIA
+9,Uttar Pradesh,9195,Ghazipur,UP1915,KARANDA
+9,Uttar Pradesh,9195,Ghazipur,UP1916,KASIMABAD
+9,Uttar Pradesh,9195,Ghazipur,UP1908,MANIHARI
+9,Uttar Pradesh,9195,Ghazipur,UP1913,MARDAH
+9,Uttar Pradesh,9195,Ghazipur,UP1918,MOHAMMADABAD
+9,Uttar Pradesh,9195,Ghazipur,UP2427,NAGAR KSHETRA GHAZIPUR
+9,Uttar Pradesh,9195,Ghazipur,UP2069,REVATIPUR
+9,Uttar Pradesh,9195,Ghazipur,UP1909,SADAT
+9,Uttar Pradesh,9195,Ghazipur,UP1910,SAIDPUR
+9,Uttar Pradesh,9195,Ghazipur,UP1917,VARACHAVAR
+9,Uttar Pradesh,9195,Ghazipur,UP1912,VIRNO
+9,Uttar Pradesh,9195,Ghazipur,UP1920,ZAMANIA
+9,Uttar Pradesh,9183,Gonda,UP2065,BABHANJOT
+9,Uttar Pradesh,9183,Gonda,UP2060,BELSAR
+9,Uttar Pradesh,9183,Gonda,UP2066,CHHAPIA
+9,Uttar Pradesh,9183,Gonda,UP2058,COLONELGANJ
+9,Uttar Pradesh,9183,Gonda,UP2057,HALDHARMAU
+9,Uttar Pradesh,9183,Gonda,UP2055,ITIA THOK
+9,Uttar Pradesh,9183,Gonda,UP1838,JHANJHARI
+9,Uttar Pradesh,9183,Gonda,UP1840,KATRA BAZAR
+9,Uttar Pradesh,9183,Gonda,UP2064,MANKAPUR
+9,Uttar Pradesh,9183,Gonda,UP1839,MUJEHANA
+9,Uttar Pradesh,9183,Gonda,UP2428,NAGAR KSHETRA GONDA
+9,Uttar Pradesh,9183,Gonda,UP95327,NAWAB GANJ
+9,Uttar Pradesh,9183,Gonda,UP2063,NAWABGANJ
+9,Uttar Pradesh,9183,Gonda,UP95301,NAWABGANJ(MUN.CORP.)
+9,Uttar Pradesh,9183,Gonda,UP2056,PANDRI KRIPAL
+9,Uttar Pradesh,9183,Gonda,UP2059,PARASPUR
+9,Uttar Pradesh,9183,Gonda,UP2054,RUPAIDIH
+9,Uttar Pradesh,9183,Gonda,UP2061,TARABGANJ
+9,Uttar Pradesh,9183,Gonda,UP2062,WAZIRGANJ
+9,Uttar Pradesh,9188,Gorakhpur,UP1385,BANSGAON
+9,Uttar Pradesh,9188,Gorakhpur,UP1870,BARHALGANJ
+9,Uttar Pradesh,9188,Gorakhpur,UP1389,BELGHAT
+9,Uttar Pradesh,9188,Gorakhpur,UP95821,Bharohia
+9,Uttar Pradesh,9188,Gorakhpur,UP1379,BHATHAT
+9,Uttar Pradesh,9188,Gorakhpur,UP1383,BRAHAMPUR
+9,Uttar Pradesh,9188,Gorakhpur,UP1390,CAMPEARGANJ
+9,Uttar Pradesh,9188,Gorakhpur,UP1378,CHARGAWAN
+9,Uttar Pradesh,9188,Gorakhpur,UP1387,GAGHA
+9,Uttar Pradesh,9188,Gorakhpur,UP1869,GOLA
+9,Uttar Pradesh,9188,Gorakhpur,UP1374,JANGAL KAUDIA
+9,Uttar Pradesh,9188,Gorakhpur,UP1386,KAURIRAM
+9,Uttar Pradesh,9188,Gorakhpur,UP1388,KHAJNI
+9,Uttar Pradesh,9188,Gorakhpur,UP1382,KHORABAR
+9,Uttar Pradesh,9188,Gorakhpur,UP2429,NAGAR KSHETRA GORAKHPUR
+9,Uttar Pradesh,9188,Gorakhpur,UP1375,PALI
+9,Uttar Pradesh,9188,Gorakhpur,UP1380,PIPRAICH
+9,Uttar Pradesh,9188,Gorakhpur,UP1377,PIPRAULI
+9,Uttar Pradesh,9188,Gorakhpur,UP1381,SADARNAGAR
+9,Uttar Pradesh,9188,Gorakhpur,UP1376,SAHJANWA
+9,Uttar Pradesh,9188,Gorakhpur,UP1384,URUWA
+9,Uttar Pradesh,9168,Hamirpur,UP2104,GOHAND
+9,Uttar Pradesh,9168,Hamirpur,UP2101,KUKARA
+9,Uttar Pradesh,9168,Hamirpur,UP2107,MAUDAHA
+9,Uttar Pradesh,9168,Hamirpur,UP2106,MUSKRA
+9,Uttar Pradesh,9168,Hamirpur,UP93808,NP HAMIRPUR
+9,Uttar Pradesh,9168,Hamirpur,UP2105,RATH
+9,Uttar Pradesh,9168,Hamirpur,UP2103,SARILA
+9,Uttar Pradesh,9168,Hamirpur,UP2102,SUMERPUR
+9,Uttar Pradesh,9204,Hapur,UP1062,DHAULANA-5 [R]
+9,Uttar Pradesh,9204,Hapur,UP1065,GARH_MUKTESHWAR-10
+9,Uttar Pradesh,9204,Hapur,UP97510,HAPUR (MUN.AREA)
+9,Uttar Pradesh,9204,Hapur,UP1063,HAPUR-8 [R]
+9,Uttar Pradesh,9204,Hapur,UP2431,NAGAR KHETRA PILAKHUA
+9,Uttar Pradesh,9204,Hapur,UP2430,NAGAR KSHETRA HAPUR
+9,Uttar Pradesh,9204,Hapur,UP1064,SIMBHAWALI-9 [R]
+9,Uttar Pradesh,9155,Hardoi,UP1189,AHIRORI
+9,Uttar Pradesh,9155,Hardoi,UP1184,BAWAN
+9,Uttar Pradesh,9155,Hardoi,UP1194,BEHANDER
+9,Uttar Pradesh,9155,Hardoi,UP1196,BHARAWAN
+9,Uttar Pradesh,9155,Hardoi,UP2000,BHARKHANI
+9,Uttar Pradesh,9155,Hardoi,UP1185,BILGRAM
+9,Uttar Pradesh,9155,Hardoi,UP1186,HARIYAWAN
+9,Uttar Pradesh,9155,Hardoi,UP1774,HARPALPUR
+9,Uttar Pradesh,9155,Hardoi,UP1193,KACHAUNA
+9,Uttar Pradesh,9155,Hardoi,UP1192,KOTHAWAN
+9,Uttar Pradesh,9155,Hardoi,UP1190,MADHOGANJ
+9,Uttar Pradesh,9155,Hardoi,UP1191,MALLAWAN
+9,Uttar Pradesh,9155,Hardoi,UP2432,NAGAR KHETRA HARDOI
+9,Uttar Pradesh,9155,Hardoi,UP1999,PIHANI
+9,Uttar Pradesh,9155,Hardoi,UP2001,SANDI
+9,Uttar Pradesh,9155,Hardoi,UP1195,SANDILA
+9,Uttar Pradesh,9155,Hardoi,UP1997,SHAHABAD
+9,Uttar Pradesh,9155,Hardoi,UP1188,SURSA
+9,Uttar Pradesh,9155,Hardoi,UP1187,TANDIYAWAN
+9,Uttar Pradesh,9155,Hardoi,UP92525,TN.AR. HARDOI
+9,Uttar Pradesh,9155,Hardoi,UP1998,TONDERPUR
+9,Uttar Pradesh,9144,Hathras,UP1743,HASAYAN
+9,Uttar Pradesh,9144,Hathras,UP1091,HATHRAS
+9,Uttar Pradesh,9144,Hathras,UP1092,MURSAN
+9,Uttar Pradesh,9144,Hathras,UP91308,N.P. HATHRAS
+9,Uttar Pradesh,9144,Hathras,UP2433,NAGAR KHETRA HATHRAS
+9,Uttar Pradesh,9144,Hathras,UP1093,SADABAD
+9,Uttar Pradesh,9144,Hathras,UP1094,SAHPAU
+9,Uttar Pradesh,9144,Hathras,UP1090,SASNI
+9,Uttar Pradesh,9144,Hathras,UP1742,SIKANDRA RAO
+9,Uttar Pradesh,9165,Jalaun,UP1257,Dakore
+9,Uttar Pradesh,9165,Jalaun,UP1254,Jalaun
+9,Uttar Pradesh,9165,Jalaun,UP1256,Kadaura
+9,Uttar Pradesh,9165,Jalaun,UP1258,Konch
+9,Uttar Pradesh,9165,Jalaun,UP1252,Kuthond
+9,Uttar Pradesh,9165,Jalaun,UP1799,Madhaugarh
+9,Uttar Pradesh,9165,Jalaun,UP1255,Mahewa
+9,Uttar Pradesh,9165,Jalaun,UP1253,Nadigaon
+9,Uttar Pradesh,9165,Jalaun,UP2435,NAGAR KONCH
+9,Uttar Pradesh,9165,Jalaun,UP2437,NAGAR KSHETRA JALAUN
+9,Uttar Pradesh,9165,Jalaun,UP2434,NAGAR KSHETRA KALPI
+9,Uttar Pradesh,9165,Jalaun,UP2436,NAGAR KSHETRA URAI 1
+9,Uttar Pradesh,9165,Jalaun,UP1798,Rampura
+9,Uttar Pradesh,9194,Jaunpur,UP1889,BADLAPUR
+9,Uttar Pradesh,9194,Jaunpur,UP1891,BAKSHA
+9,Uttar Pradesh,9194,Jaunpur,UP1896,BARSATHI
+9,Uttar Pradesh,9194,Jaunpur,UP1899,DHARMAPUR
+9,Uttar Pradesh,9194,Jaunpur,UP1906,DOBHI
+9,Uttar Pradesh,9194,Jaunpur,UP1904,JALALPUR
+9,Uttar Pradesh,9194,Jaunpur,UP1898,KARANJAKALA
+9,Uttar Pradesh,9194,Jaunpur,UP1905,KERAKAT
+9,Uttar Pradesh,9194,Jaunpur,UP1888,KHUTHAN
+9,Uttar Pradesh,9194,Jaunpur,UP1894,MACHHLISHAHR
+9,Uttar Pradesh,9194,Jaunpur,UP1890,MAHRAJGANJ
+9,Uttar Pradesh,9194,Jaunpur,UP1895,MARIYAHUN
+9,Uttar Pradesh,9194,Jaunpur,UP1903,MUFTIGANJ
+9,Uttar Pradesh,9194,Jaunpur,UP1893,MUGRA BADSHAHPUR
+9,Uttar Pradesh,9194,Jaunpur,UP2438,NAGAR KSHETRA JAUNPUR
+9,Uttar Pradesh,9194,Jaunpur,UP1901,RAMNAGAR
+9,Uttar Pradesh,9194,Jaunpur,UP1902,RAMPUR
+9,Uttar Pradesh,9194,Jaunpur,UP1887,SHAHGANJ
+9,Uttar Pradesh,9194,Jaunpur,UP1897,SIKRARA
+9,Uttar Pradesh,9194,Jaunpur,UP1900,SIRKONI
+9,Uttar Pradesh,9194,Jaunpur,UP1886,SUITHKALA
+9,Uttar Pradesh,9194,Jaunpur,UP1892,SUJANGANJ
+9,Uttar Pradesh,9166,Jhansi,UP1263,BABINA-7 [R]
+9,Uttar Pradesh,9166,Jhansi,UP1264,BADAGAON-8 [R]
+9,Uttar Pradesh,9166,Jhansi,UP1261,BAMAUR-3 [R]
+9,Uttar Pradesh,9166,Jhansi,UP2019,BANGRA-5 [R]
+9,Uttar Pradesh,9166,Jhansi,UP1260,CHIRGAON-2 [R]
+9,Uttar Pradesh,9166,Jhansi,UP1262,GURSARAI-4 [R]
+9,Uttar Pradesh,9166,Jhansi,UP1800,MAURANIPUR-6 [R]
+9,Uttar Pradesh,9166,Jhansi,UP1259,MOTH-1 [R]
+9,Uttar Pradesh,9166,Jhansi,UP2439,NAGAR KSHETRA JHANSI
+9,Uttar Pradesh,9160,Kannauj,UP1216,CHHIBRAMAU
+9,Uttar Pradesh,9160,Kannauj,UP1223,GUGRAPUR
+9,Uttar Pradesh,9160,Kannauj,UP1221,HASERAN
+9,Uttar Pradesh,9160,Kannauj,UP1219,JALALABAD
+9,Uttar Pradesh,9160,Kannauj,UP1220,KANNAUJ
+9,Uttar Pradesh,9160,Kannauj,UP93008,KANNAUJ CITY
+9,Uttar Pradesh,9160,Kannauj,UP1218,SAURIKH
+9,Uttar Pradesh,9160,Kannauj,UP1217,TALGRAM
+9,Uttar Pradesh,9160,Kannauj,UP1222,UMARDA
+9,Uttar Pradesh,9163,Kanpur Dehat,UP1792,AKBARPUR
+9,Uttar Pradesh,9163,Kanpur Dehat,UP1795,AMRODHA
+9,Uttar Pradesh,9163,Kanpur Dehat,UP1241,DERAPUR
+9,Uttar Pradesh,9163,Kanpur Dehat,UP1240,JHINJHAK
+9,Uttar Pradesh,9163,Kanpur Dehat,UP1794,MALASA
+9,Uttar Pradesh,9163,Kanpur Dehat,UP1791,MIAITHA
+9,Uttar Pradesh,9163,Kanpur Dehat,UP1797,RAJPUR
+9,Uttar Pradesh,9163,Kanpur Dehat,UP1239,RASULABAD
+9,Uttar Pradesh,9163,Kanpur Dehat,UP1796,SANDALPUR
+9,Uttar Pradesh,9163,Kanpur Dehat,UP1793,SARVANKHEDA
+9,Uttar Pradesh,9164,Kanpur Nagar,UP1249,BHITARGAON
+9,Uttar Pradesh,9164,Kanpur Nagar,UP1246,BIDHAUN
+9,Uttar Pradesh,9164,Kanpur Nagar,UP1242,BILHAUR
+9,Uttar Pradesh,9164,Kanpur Nagar,UP1244,CHAUBEYPUR
+9,Uttar Pradesh,9164,Kanpur Nagar,UP1250,GHATAMPUR
+9,Uttar Pradesh,9164,Kanpur Nagar,UP1251,Kakwan
+9,Uttar Pradesh,9164,Kanpur Nagar,UP1245,KALAYANPUR
+9,Uttar Pradesh,9164,Kanpur Nagar,UP2442,NAGAR KHETRA KIDWAINAGAR
+9,Uttar Pradesh,9164,Kanpur Nagar,UP2440,NAGAR KHETRA PREMNAGAR
+9,Uttar Pradesh,9164,Kanpur Nagar,UP2441,NAGAR KHETRA SHASTRINAGAR
+9,Uttar Pradesh,9164,Kanpur Nagar,UP1248,PATARA
+9,Uttar Pradesh,9164,Kanpur Nagar,UP2443,SADAR BAZAR KANPUR
+9,Uttar Pradesh,9164,Kanpur Nagar,UP1247,SARSAUL
+9,Uttar Pradesh,9164,Kanpur Nagar,UP1243,SHIVRAJPUR
+9,Uttar Pradesh,9202,Kasganj,UP2383,AMANPUR
+9,Uttar Pradesh,9202,Kasganj,UP2385,GANJDUNDWARA
+9,Uttar Pradesh,9202,Kasganj,UP97217,GANJDUNDWARA(URBAN)
+9,Uttar Pradesh,9202,Kasganj,UP2384,KASGANJ
+9,Uttar Pradesh,9202,Kasganj,UP2444,NAGAR KSHETRA KASGANJ
+9,Uttar Pradesh,9202,Kasganj,UP2113,PATIYALI
+9,Uttar Pradesh,9202,Kasganj,UP2386,SAHAWAR
+9,Uttar Pradesh,9202,Kasganj,UP2387,SIDHPURA
+9,Uttar Pradesh,9202,Kasganj,UP2388,SORON
+9,Uttar Pradesh,9174,Kaushambi,UP1816,CHAIL
+9,Uttar Pradesh,9174,Kaushambi,UP1289,KARA
+9,Uttar Pradesh,9174,Kaushambi,UP1293,KAUSHAMBI
+9,Uttar Pradesh,9174,Kaushambi,UP1292,MANJHANPUR
+9,Uttar Pradesh,9174,Kaushambi,UP1815,MURATGANJ
+9,Uttar Pradesh,9174,Kaushambi,UP1817,NEWADA
+9,Uttar Pradesh,9174,Kaushambi,UP1291,SARSAWAN
+9,Uttar Pradesh,9174,Kaushambi,UP1290,SIRATHU
+9,Uttar Pradesh,9189,Kushinagar,UP1400,DUDHAHI
+9,Uttar Pradesh,9189,Kushinagar,UP1398,FAJILNAGAR
+9,Uttar Pradesh,9189,Kushinagar,UP1396,HATA
+9,Uttar Pradesh,9189,Kushinagar,UP2080,KAPTANGANJ
+9,Uttar Pradesh,9189,Kushinagar,UP1397,KASYA
+9,Uttar Pradesh,9189,Kushinagar,UP1391,KHADDA
+9,Uttar Pradesh,9189,Kushinagar,UP2081,MOTICHAK
+9,Uttar Pradesh,9189,Kushinagar,UP1392,NEBUA NAURANGIYA
+9,Uttar Pradesh,9189,Kushinagar,UP1394,PADRAUNA
+9,Uttar Pradesh,9189,Kushinagar,UP95915,PADRAUNA (URBAN)
+9,Uttar Pradesh,9189,Kushinagar,UP1395,RAMKOLA
+9,Uttar Pradesh,9189,Kushinagar,UP1401,SEVARHI
+9,Uttar Pradesh,9189,Kushinagar,UP2082,SUKRAULI
+9,Uttar Pradesh,9189,Kushinagar,UP1399,TAMKUHIGAR RAJ
+9,Uttar Pradesh,9189,Kushinagar,UP1393,VISHUNPURA
+9,Uttar Pradesh,9153,Lakhimpur Kheri,UP2099,BANKEGANJ
+9,Uttar Pradesh,9153,Lakhimpur Kheri,UP1159,BEHJAM
+9,Uttar Pradesh,9153,Lakhimpur Kheri,UP2100,BIJUA
+9,Uttar Pradesh,9153,Lakhimpur Kheri,UP1163,DAURAHARA
+9,Uttar Pradesh,9153,Lakhimpur Kheri,UP1164,ISANAGAR
+9,Uttar Pradesh,9153,Lakhimpur Kheri,UP2098,KUMBHIGOLA
+9,Uttar Pradesh,9153,Lakhimpur Kheri,UP1160,LAKHIMPUR
+9,Uttar Pradesh,9153,Lakhimpur Kheri,UP92316,LMP
+9,Uttar Pradesh,9153,Lakhimpur Kheri,UP1157,MITOLI
+9,Uttar Pradesh,9153,Lakhimpur Kheri,UP1156,MOHAMMADI
+9,Uttar Pradesh,9153,Lakhimpur Kheri,UP92318,MOM
+9,Uttar Pradesh,9153,Lakhimpur Kheri,UP2445,NAGAR KHETRA GOLA
+9,Uttar Pradesh,9153,Lakhimpur Kheri,UP2446,NAGAR KHETRA LAKHIMPUR
+9,Uttar Pradesh,9153,Lakhimpur Kheri,UP2447,NAGAR KHETRA MOHAMMADI
+9,Uttar Pradesh,9153,Lakhimpur Kheri,UP1162,NAKAHA
+9,Uttar Pradesh,9153,Lakhimpur Kheri,UP2097,NIGHASAN
+9,Uttar Pradesh,9153,Lakhimpur Kheri,UP92319,PAL
+9,Uttar Pradesh,9153,Lakhimpur Kheri,UP2096,PALIA
+9,Uttar Pradesh,9153,Lakhimpur Kheri,UP1158,PASGAWAN
+9,Uttar Pradesh,9153,Lakhimpur Kheri,UP1161,PHOOLBEHAR
+9,Uttar Pradesh,9153,Lakhimpur Kheri,UP1155,RAMIA BEHAR
+9,Uttar Pradesh,9167,Lalitpur,UP1802,BAR
+9,Uttar Pradesh,9167,Lalitpur,UP1803,BIRDHA
+9,Uttar Pradesh,9167,Lalitpur,UP1801,JAKHAURA
+9,Uttar Pradesh,9167,Lalitpur,UP2021,MADAWRA
+9,Uttar Pradesh,9167,Lalitpur,UP1804,MEHRONI
+9,Uttar Pradesh,9167,Lalitpur,UP2448,NAGAR KHETRA LALITPUR
+9,Uttar Pradesh,9167,Lalitpur,UP2020,TALBEHAT
+9,Uttar Pradesh,9157,Lucknow,UP1199,BAKSHI KA TALAB
+9,Uttar Pradesh,9157,Lucknow,UP1200,CHINHAT
+9,Uttar Pradesh,9157,Lucknow,UP1779,GOSAIGANJ
+9,Uttar Pradesh,9157,Lucknow,UP1777,KAKORI
+9,Uttar Pradesh,9157,Lucknow,UP1198,MALIHABAD
+9,Uttar Pradesh,9157,Lucknow,UP1197,MALL
+9,Uttar Pradesh,9157,Lucknow,UP1780,MOHANLAL GANJ
+9,Uttar Pradesh,9157,Lucknow,UP2450,NAGAR CHHETRA ZONE 1
+9,Uttar Pradesh,9157,Lucknow,UP2449,NAGAR CHHETRA ZONE 2
+9,Uttar Pradesh,9157,Lucknow,UP2451,NAGAR CHHETRA ZONE 3
+9,Uttar Pradesh,9157,Lucknow,UP2452,NAGAR CHHETRA ZONE 4
+9,Uttar Pradesh,9157,Lucknow,UP92709,"NAGAR SHAITRA, LUCKNOW"
+9,Uttar Pradesh,9157,Lucknow,UP1778,SAROJINI NAGAR
+9,Uttar Pradesh,9187,Maharajganj,UP95713,ANAND NAGAR
+9,Uttar Pradesh,9187,Maharajganj,UP1371,BRIDGEMANGANJ
+9,Uttar Pradesh,9187,Maharajganj,UP1372,DHANI
+9,Uttar Pradesh,9187,Maharajganj,UP1866,GHUGHULI
+9,Uttar Pradesh,9187,Maharajganj,UP1863,LAKSHMIPUR
+9,Uttar Pradesh,9187,Maharajganj,UP1865,MAHARAJGANJ
+9,Uttar Pradesh,9187,Maharajganj,UP1864,MITHAURA
+9,Uttar Pradesh,9187,Maharajganj,UP1862,NAUTANWA
+9,Uttar Pradesh,9187,Maharajganj,UP1369,NICHLAUL
+9,Uttar Pradesh,9187,Maharajganj,UP1867,PANIYARA
+9,Uttar Pradesh,9187,Maharajganj,UP1868,PARTAWAL
+9,Uttar Pradesh,9187,Maharajganj,UP1373,PHARENDA
+9,Uttar Pradesh,9187,Maharajganj,UP1370,SISWA
+9,Uttar Pradesh,9169,Mahoba,UP1267,CHARKHARI
+9,Uttar Pradesh,9169,Mahoba,UP1266,JAITPUR
+9,Uttar Pradesh,9169,Mahoba,UP1268,KABRAI
+9,Uttar Pradesh,9169,Mahoba,UP2454,NAGAR KSHETRA MAHOBA
+9,Uttar Pradesh,9169,Mahoba,UP93905,NAGAR PALIKA MAHOBA
+9,Uttar Pradesh,9169,Mahoba,UP1265,PANWARI
+9,Uttar Pradesh,9148,Mainpuri,UP1113,BARNAHAL
+9,Uttar Pradesh,9148,Mainpuri,UP1109,BEWAR
+9,Uttar Pradesh,9148,Mainpuri,UP1107,GHIROR
+9,Uttar Pradesh,9148,Mainpuri,UP1111,JAGIR
+9,Uttar Pradesh,9148,Mainpuri,UP1112,KARHAL
+9,Uttar Pradesh,9148,Mainpuri,UP1110,KISHNI
+9,Uttar Pradesh,9148,Mainpuri,UP1106,KURAOLI
+9,Uttar Pradesh,9148,Mainpuri,UP1105,MAINPURI
+9,Uttar Pradesh,9148,Mainpuri,UP2455,NAGAR KSHETRA MAINPURI
+9,Uttar Pradesh,9148,Mainpuri,UP1108,SULTANGAJ
+9,Uttar Pradesh,9145,Mathura,UP1988,BALDEO
+9,Uttar Pradesh,9145,Mathura,UP1096,CHHATA
+9,Uttar Pradesh,9145,Mathura,UP1097,CHOUMUNHA
+9,Uttar Pradesh,9145,Mathura,UP1745,GOVARDHAN
+9,Uttar Pradesh,9145,Mathura,UP1987,MAT
+9,Uttar Pradesh,9145,Mathura,UP1746,MATHURA
+9,Uttar Pradesh,9145,Mathura,UP2458,NAGAR KOSIKALA
+9,Uttar Pradesh,9145,Mathura,UP2456,NAGAR MATHURA
+9,Uttar Pradesh,9145,Mathura,UP2457,NAGAR VRINDAVAN
+9,Uttar Pradesh,9145,Mathura,UP1095,NANDGAON
+9,Uttar Pradesh,9145,Mathura,UP1986,NAUJHIL
+9,Uttar Pradesh,9145,Mathura,UP1747,PHARAH
+9,Uttar Pradesh,9145,Mathura,UP1744,RAYA
+9,Uttar Pradesh,9192,Mau,UP1432,BADRAON
+9,Uttar Pradesh,9192,Mau,UP1430,DOHRI GHAT
+9,Uttar Pradesh,9192,Mau,UP1433,FATEHPUR MADRAUN
+9,Uttar Pradesh,9192,Mau,UP1431,GHOSI
+9,Uttar Pradesh,9192,Mau,UP1434,KOPAGANJ
+9,Uttar Pradesh,9192,Mau,UP1437,MUHAMMADABAD GOHAN
+9,Uttar Pradesh,9192,Mau,UP2459,NAGAR KSHETRA MAU
+9,Uttar Pradesh,9192,Mau,UP1435,PARDAHA
+9,Uttar Pradesh,9192,Mau,UP1438,RANIPUR
+9,Uttar Pradesh,9192,Mau,UP1436,RATANPURA
+9,Uttar Pradesh,9138,Meerut,UP1053,DAURALA
+9,Uttar Pradesh,9138,Meerut,UP1055,HASTINAPUR
+9,Uttar Pradesh,9138,Meerut,UP1736,JANI
+9,Uttar Pradesh,9138,Meerut,UP1739,KHARKHODA
+9,Uttar Pradesh,9138,Meerut,UP1057,MACHHARA
+9,Uttar Pradesh,9138,Meerut,UP1054,MAWANA KALA
+9,Uttar Pradesh,9138,Meerut,UP1737,MEERUT
+9,Uttar Pradesh,9138,Meerut,UP2460,NAGAR KSHETRA MAWANA
+9,Uttar Pradesh,9138,Meerut,UP2461,NAGAR KSHETRA MEERUT
+9,Uttar Pradesh,9138,Meerut,UP1056,PARIKSHITGARH
+9,Uttar Pradesh,9138,Meerut,UP1738,RAJPURA
+9,Uttar Pradesh,9138,Meerut,UP1735,ROHATA
+9,Uttar Pradesh,9138,Meerut,UP1052,SARDHANA
+9,Uttar Pradesh,9138,Meerut,UP1051,SARURPUR
+9,Uttar Pradesh,9199,Mirzapur,UP1464,CHHANVEY
+9,Uttar Pradesh,9199,Mirzapur,UP1930,HALIYA
+9,Uttar Pradesh,9199,Mirzapur,UP1933,JAMALPUR
+9,Uttar Pradesh,9199,Mirzapur,UP1465,KON
+9,Uttar Pradesh,9199,Mirzapur,UP1929,LALGANJ
+9,Uttar Pradesh,9199,Mirzapur,UP2073,MAHIHAON
+9,Uttar Pradesh,9199,Mirzapur,UP1466,MAJHAWAN
+9,Uttar Pradesh,9199,Mirzapur,UP2462,NAGAR MIRZAPUR
+9,Uttar Pradesh,9199,Mirzapur,UP2463,NAGAR PALIKA MIRZAPUR
+9,Uttar Pradesh,9199,Mirzapur,UP1932,NARAINPUR
+9,Uttar Pradesh,9199,Mirzapur,UP1468,PAHARI
+9,Uttar Pradesh,9199,Mirzapur,UP1469,RAJGARH
+9,Uttar Pradesh,9199,Mirzapur,UP96901,SEEKHAR
+9,Uttar Pradesh,9199,Mirzapur,UP1931,SIKHDI
+9,Uttar Pradesh,9135,Moradabad,UP1972,BHAGATPURTANDA
+9,Uttar Pradesh,9135,Moradabad,UP1041,BILARI
+9,Uttar Pradesh,9135,Moradabad,UP1971,CHHAJLET
+9,Uttar Pradesh,9135,Moradabad,UP1970,DILARI
+9,Uttar Pradesh,9135,Moradabad,UP1975,DILARI (Kanth)
+9,Uttar Pradesh,9135,Moradabad,UP1040,KUNDARKI
+9,Uttar Pradesh,9135,Moradabad,UP1973,MORADABAD
+9,Uttar Pradesh,9135,Moradabad,UP1974,MUNDAPANDEY
+9,Uttar Pradesh,9135,Moradabad,UP2464,NAGAR KSHETRA MORADABAD SAHAR
+9,Uttar Pradesh,9135,Moradabad,UP1969,THAKURDWARA
+9,Uttar Pradesh,9133,Muzaffarnagar,UP1038,BAGHARA-8 [R]
+9,Uttar Pradesh,9133,Muzaffarnagar,UP1724,BUDHANA-10 [R]
+9,Uttar Pradesh,9133,Muzaffarnagar,UP1035,CHARTHAWAL-5 [R]
+9,Uttar Pradesh,9133,Muzaffarnagar,UP1727,JANSATH-13 [R]
+9,Uttar Pradesh,9133,Muzaffarnagar,UP1959,KHATAULI-14 [R]
+9,Uttar Pradesh,9133,Muzaffarnagar,UP1726,MORNA-12 [R]
+9,Uttar Pradesh,9133,Muzaffarnagar,UP1037,MZR_NAGAR-7 [R]
+9,Uttar Pradesh,9133,Muzaffarnagar,UP2465,NAGAR KSHETRA MUZAFFARNAGAR
+9,Uttar Pradesh,9133,Muzaffarnagar,UP1036,PURKAJI-6 [R]
+9,Uttar Pradesh,9133,Muzaffarnagar,UP1725,SHAHPUR-11 [R]
+9,Uttar Pradesh,9151,Pilibhit,UP1137,AMARIA
+9,Uttar Pradesh,9151,Pilibhit,UP1140,BARKHERA
+9,Uttar Pradesh,9151,Pilibhit,UP1141,BILSANDA
+9,Uttar Pradesh,9151,Pilibhit,UP1142,BISALPUR
+9,Uttar Pradesh,9151,Pilibhit,UP1139,LALAURIKHERA
+9,Uttar Pradesh,9151,Pilibhit,UP1138,MARAURI
+9,Uttar Pradesh,9151,Pilibhit,UP2467,NAGAR KSHETRA PILIBHIT
+9,Uttar Pradesh,9151,Pilibhit,UP1143,PURANPUR
+9,Uttar Pradesh,9173,Pratapgarh,UP1814,AASPUR DEVSARA
+9,Uttar Pradesh,9173,Pratapgarh,UP2029,BABABELKHAR NATH DHAM
+9,Uttar Pradesh,9173,Pratapgarh,UP1285,BABAGANJ
+9,Uttar Pradesh,9173,Pratapgarh,UP2028,GAURA
+9,Uttar Pradesh,9173,Pratapgarh,UP1286,KALAKANKAR
+9,Uttar Pradesh,9173,Pratapgarh,UP1287,KUNDA
+9,Uttar Pradesh,9173,Pratapgarh,UP1808,LAKSHMANPUR
+9,Uttar Pradesh,9173,Pratapgarh,UP1806,LALGANJ AJHARA
+9,Uttar Pradesh,9173,Pratapgarh,UP1811,MANDHATA
+9,Uttar Pradesh,9173,Pratapgarh,UP1812,MANGRAURA
+9,Uttar Pradesh,9173,Pratapgarh,UP2468,NAGAR KSHETRA PRATAPGARH
+9,Uttar Pradesh,9173,Pratapgarh,UP1813,PATTI
+9,Uttar Pradesh,9173,Pratapgarh,UP1807,RAMPUR SANGRAMGARH
+9,Uttar Pradesh,9173,Pratapgarh,UP1810,SADAR
+9,Uttar Pradesh,9173,Pratapgarh,UP1809,SANDWA CHANDRIKA
+9,Uttar Pradesh,9173,Pratapgarh,UP1805,SANGHIPUR
+9,Uttar Pradesh,9173,Pratapgarh,UP2027,SHIVGARH
+9,Uttar Pradesh,9173,Pratapgarh,UP1288,VIHAR
+9,Uttar Pradesh,9175,Prayagraj(Allahabad),UP2032,BAHADURPUR
+9,Uttar Pradesh,9175,Prayagraj(Allahabad),UP2030,BAHARIYA
+9,Uttar Pradesh,9175,Prayagraj(Allahabad),UP1298,CHAKA
+9,Uttar Pradesh,9175,Prayagraj(Allahabad),UP1302,DHANOOPUR
+9,Uttar Pradesh,9175,Prayagraj(Allahabad),UP1304,HANDIYA
+9,Uttar Pradesh,9175,Prayagraj(Allahabad),UP1295,HOLAGARH
+9,Uttar Pradesh,9175,Prayagraj(Allahabad),UP2033,JASRA
+9,Uttar Pradesh,9175,Prayagraj(Allahabad),UP1300,KARCHANA
+9,Uttar Pradesh,9175,Prayagraj(Allahabad),UP1294,KAUDIHAAR
+9,Uttar Pradesh,9175,Prayagraj(Allahabad),UP94514,KAUDIHAR II
+9,Uttar Pradesh,9175,Prayagraj(Allahabad),UP94512,KAURIHAR- I
+9,Uttar Pradesh,9175,Prayagraj(Allahabad),UP1299,KONDHIYARA
+9,Uttar Pradesh,9175,Prayagraj(Allahabad),UP1306,KORAON
+9,Uttar Pradesh,9175,Prayagraj(Allahabad),UP1308,MANDA
+9,Uttar Pradesh,9175,Prayagraj(Allahabad),UP1296,MAU AIMA
+9,Uttar Pradesh,9175,Prayagraj(Allahabad),UP1305,MEJA
+9,Uttar Pradesh,9175,Prayagraj(Allahabad),UP94522,NAGAR CHHETRA
+9,Uttar Pradesh,9175,Prayagraj(Allahabad),UP94506,PHOOLPUR
+9,Uttar Pradesh,9175,Prayagraj(Allahabad),UP2031,PHULPUR
+9,Uttar Pradesh,9175,Prayagraj(Allahabad),UP1301,PRATAPPUR
+9,Uttar Pradesh,9175,Prayagraj(Allahabad),UP1303,SAIDABAD
+9,Uttar Pradesh,9175,Prayagraj(Allahabad),UP1297,SARAON
+9,Uttar Pradesh,9175,Prayagraj(Allahabad),UP2034,SHANKARGARH
+9,Uttar Pradesh,9175,Prayagraj(Allahabad),UP2469,URBAN ALLAHABAD
+9,Uttar Pradesh,9175,Prayagraj(Allahabad),UP1307,URUWA
+9,Uttar Pradesh,9158,Raebareli,UP1205,AMAWAN
+9,Uttar Pradesh,9158,Raebareli,UP1781,BACHRAWAN
+9,Uttar Pradesh,9158,Raebareli,UP1214,CHHATOH
+9,Uttar Pradesh,9158,Raebareli,UP1208,DALMAU
+9,Uttar Pradesh,9158,Raebareli,UP1209,DEENSHAH GAURA
+9,Uttar Pradesh,9158,Raebareli,UP1213,DIHA
+9,Uttar Pradesh,9158,Raebareli,UP1204,HARCHANDPUR
+9,Uttar Pradesh,9158,Raebareli,UP1210,JAGATPUR
+9,Uttar Pradesh,9158,Raebareli,UP1784,KHIRO
+9,Uttar Pradesh,9158,Raebareli,UP1786,LALGANJ
+9,Uttar Pradesh,9158,Raebareli,UP1783,MAHARAJGANJ
+9,Uttar Pradesh,9158,Raebareli,UP2471,NAGAR KSHETRA RAEBARELI
+9,Uttar Pradesh,9158,Raebareli,UP1207,RAHI
+9,Uttar Pradesh,9158,Raebareli,UP1211,ROHINIYAN
+9,Uttar Pradesh,9158,Raebareli,UP1215,SALON
+9,Uttar Pradesh,9158,Raebareli,UP1785,SARENI
+9,Uttar Pradesh,9158,Raebareli,UP2470,SATAON
+9,Uttar Pradesh,9158,Raebareli,UP1782,SHIVGARH
+9,Uttar Pradesh,9158,Raebareli,UP1212,UNCHAHAR
+9,Uttar Pradesh,9136,Rampur,UP1049,BILASPUR
+9,Uttar Pradesh,9136,Rampur,UP1731,CHAMRAUA
+9,Uttar Pradesh,9136,Rampur,UP1050,MILAK
+9,Uttar Pradesh,9136,Rampur,UP2472,NAGAR KSHETRA RAMPUR TOWN
+9,Uttar Pradesh,9136,Rampur,UP1730,SAIDNAGAR
+9,Uttar Pradesh,9136,Rampur,UP2076,SAIDNAGAR (Tanda)
+9,Uttar Pradesh,9136,Rampur,UP1732,SHAHABAD
+9,Uttar Pradesh,9136,Rampur,UP90501,SHAHBAD
+9,Uttar Pradesh,9136,Rampur,UP2074,SUAR
+9,Uttar Pradesh,9132,Saharanpur,UP1720,BALLIA_KHERI [R]
+9,Uttar Pradesh,9132,Saharanpur,UP1956,DEOBAND [R]
+9,Uttar Pradesh,9132,Saharanpur,UP1722,GANGOH [R]
+9,Uttar Pradesh,9132,Saharanpur,UP1718,MUZAFFARABAD [R]
+9,Uttar Pradesh,9132,Saharanpur,UP1723,NAGAL [R]
+9,Uttar Pradesh,9132,Saharanpur,UP2473,NAGAR KSHETRA SHAHARANPUR
+9,Uttar Pradesh,9132,Saharanpur,UP1721,NAKUR [R]
+9,Uttar Pradesh,9132,Saharanpur,UP1955,NANAUTA [R]
+9,Uttar Pradesh,9132,Saharanpur,UP1719,PUWARKA [R]
+9,Uttar Pradesh,9132,Saharanpur,UP1954,RAMPUR [R]
+9,Uttar Pradesh,9132,Saharanpur,UP1952,SADAULI_QADEEM [R]
+9,Uttar Pradesh,9132,Saharanpur,UP1953,SARSAWAN [R]
+9,Uttar Pradesh,9132,Saharanpur,UP90114,T.A. DEOBAND
+9,Uttar Pradesh,9132,Saharanpur,UP90113,T.A. GANGOH
+9,Uttar Pradesh,9132,Saharanpur,UP90106,T.A. SAHAHRANPUR
+9,Uttar Pradesh,9205,Sambhal,UP1043,ASMOLI
+9,Uttar Pradesh,9205,Sambhal,UP1042,BANIAKHERA
+9,Uttar Pradesh,9205,Sambhal,UP1039,BEHJOI
+9,Uttar Pradesh,9205,Sambhal,UP2475,CHANDAUSI CITY
+9,Uttar Pradesh,9205,Sambhal,UP1115,GUNNAUR
+9,Uttar Pradesh,9205,Sambhal,UP1116,JUNAWAI
+9,Uttar Pradesh,9205,Sambhal,UP2474,NAGAR KSHETRA SAMBHAL
+9,Uttar Pradesh,9205,Sambhal,UP1044,PAWASA
+9,Uttar Pradesh,9205,Sambhal,UP1114,RAJPURA
+9,Uttar Pradesh,9205,Sambhal,UP1045,SAMBHAL
+9,Uttar Pradesh,9186,Sant Kabir Nagar,UP1363,BAGHAULI
+9,Uttar Pradesh,9186,Sant Kabir Nagar,UP1861,BELAHAR KALA
+9,Uttar Pradesh,9186,Sant Kabir Nagar,UP1367,HAISAR BAZAR
+9,Uttar Pradesh,9186,Sant Kabir Nagar,UP1365,KHALILABAD
+9,Uttar Pradesh,9186,Sant Kabir Nagar,UP1860,MEHDAWAL
+9,Uttar Pradesh,9186,Sant Kabir Nagar,UP1366,NATHNAGAR
+9,Uttar Pradesh,9186,Sant Kabir Nagar,UP1368,PAULI
+9,Uttar Pradesh,9186,Sant Kabir Nagar,UP1859,SANTHAHA
+9,Uttar Pradesh,9186,Sant Kabir Nagar,UP1364,SEMARIYAWAN
+9,Uttar Pradesh,9198,Sant Ravidas Nagar,UP1928,Abholi
+9,Uttar Pradesh,9198,Sant Ravidas Nagar,UP2072,AURAI
+9,Uttar Pradesh,9198,Sant Ravidas Nagar,UP1925,BHADOHI
+9,Uttar Pradesh,9198,Sant Ravidas Nagar,UP1927,DIGH
+9,Uttar Pradesh,9198,Sant Ravidas Nagar,UP1926,GYANPUR
+9,Uttar Pradesh,9198,Sant Ravidas Nagar,UP1924,SURIYAWAN
+9,Uttar Pradesh,9152,Shahjahanpur,UP1770,BANDA
+9,Uttar Pradesh,9152,Shahjahanpur,UP1150,BHAWALKHERA
+9,Uttar Pradesh,9152,Shahjahanpur,UP1149,DADROL
+9,Uttar Pradesh,9152,Shahjahanpur,UP1145,JAITIPUR
+9,Uttar Pradesh,9152,Shahjahanpur,UP1153,JALALABAD
+9,Uttar Pradesh,9152,Shahjahanpur,UP1151,KALAN
+9,Uttar Pradesh,9152,Shahjahanpur,UP1148,KANTH
+9,Uttar Pradesh,9152,Shahjahanpur,UP1144,KATRA
+9,Uttar Pradesh,9152,Shahjahanpur,UP1771,KHUTAR
+9,Uttar Pradesh,9152,Shahjahanpur,UP1154,MADNAPUR
+9,Uttar Pradesh,9152,Shahjahanpur,UP1152,MIRZAPUR
+9,Uttar Pradesh,9152,Shahjahanpur,UP2476,NAGAR KSHETRA SHAHJAHANPUR
+9,Uttar Pradesh,9152,Shahjahanpur,UP1147,NIGHOI
+9,Uttar Pradesh,9152,Shahjahanpur,UP1772,POWAYAN
+9,Uttar Pradesh,9152,Shahjahanpur,UP1773,SIDNDHAULI
+9,Uttar Pradesh,9152,Shahjahanpur,UP92216,T.A.TILHAR
+9,Uttar Pradesh,9152,Shahjahanpur,UP1146,TIHAR
+9,Uttar Pradesh,9206,Shamli,UP1033,KAIRANA-4 [R]
+9,Uttar Pradesh,9206,Shamli,UP1034,KANDHLA-9 [R]
+9,Uttar Pradesh,9206,Shamli,UP2477,NAGAR KSHETRA KAIRANA
+9,Uttar Pradesh,9206,Shamli,UP1958,SHAMLI-3 [R]
+9,Uttar Pradesh,9206,Shamli,UP1957,THANA_BHAWAN-2 [R]
+9,Uttar Pradesh,9206,Shamli,UP1032,UN-1 [R]
+9,Uttar Pradesh,9181,Shravasti,UP1347,GILAULA
+9,Uttar Pradesh,9181,Shravasti,UP1345,HARIHARPUR RANI
+9,Uttar Pradesh,9181,Shravasti,UP1348,IKONA
+9,Uttar Pradesh,9181,Shravasti,UP1344,JAMUNAHA
+9,Uttar Pradesh,9181,Shravasti,UP1346,SIRSIYA
+9,Uttar Pradesh,9184,Sidharthnagar,UP1847,BANSI
+9,Uttar Pradesh,9184,Sidharthnagar,UP1841,BARHNI BAZAR
+9,Uttar Pradesh,9184,Sidharthnagar,UP1850,BHANWAPUR
+9,Uttar Pradesh,9184,Sidharthnagar,UP1843,BIRDPUR
+9,Uttar Pradesh,9184,Sidharthnagar,UP1853,DOMARIYAGANJ
+9,Uttar Pradesh,9184,Sidharthnagar,UP1851,ITWA
+9,Uttar Pradesh,9184,Sidharthnagar,UP1845,JOGIA
+9,Uttar Pradesh,9184,Sidharthnagar,UP1849,KHESRAHA
+9,Uttar Pradesh,9184,Sidharthnagar,UP1852,KHUNIYAON
+9,Uttar Pradesh,9184,Sidharthnagar,UP2067,LOTAN
+9,Uttar Pradesh,9184,Sidharthnagar,UP1848,MITHWAL
+9,Uttar Pradesh,9184,Sidharthnagar,UP1844,NAUGARH
+9,Uttar Pradesh,9184,Sidharthnagar,UP1842,SHOHRANGARHR
+9,Uttar Pradesh,9184,Sidharthnagar,UP1846,USKA BAZAR
+9,Uttar Pradesh,9154,Sitapur,UP1175,BEHTA
+9,Uttar Pradesh,9154,Sitapur,UP1178,BISWAN
+9,Uttar Pradesh,9154,Sitapur,UP2485,BISWAN NAGAR
+9,Uttar Pradesh,9154,Sitapur,UP1170,EALLIYA
+9,Uttar Pradesh,9154,Sitapur,UP1169,GONDLAMAU
+9,Uttar Pradesh,9154,Sitapur,UP1171,HARGAON
+9,Uttar Pradesh,9154,Sitapur,UP1182,KASMANDA
+9,Uttar Pradesh,9154,Sitapur,UP1173,KHAIRABAD
+9,Uttar Pradesh,9154,Sitapur,UP2484,KHAIRABAD NAGAR
+9,Uttar Pradesh,9154,Sitapur,UP1174,LAHARPUR
+9,Uttar Pradesh,9154,Sitapur,UP1168,MACHHREHTA
+9,Uttar Pradesh,9154,Sitapur,UP1180,MAHMUDABAD
+9,Uttar Pradesh,9154,Sitapur,UP1166,MAHOLI
+9,Uttar Pradesh,9154,Sitapur,UP1167,MISHRIKH
+9,Uttar Pradesh,9154,Sitapur,UP2486,MISHRIKH NAGAR
+9,Uttar Pradesh,9154,Sitapur,UP2478,NAGAR KSHETRA SITAPUR
+9,Uttar Pradesh,9154,Sitapur,UP1179,PAHALA
+9,Uttar Pradesh,9154,Sitapur,UP1172,PARSENDI
+9,Uttar Pradesh,9154,Sitapur,UP1165,PISAWAN
+9,Uttar Pradesh,9154,Sitapur,UP1181,RAMPUR MATHURA
+9,Uttar Pradesh,9154,Sitapur,UP1176,REUSA
+9,Uttar Pradesh,9154,Sitapur,UP1177,SAKARAN
+9,Uttar Pradesh,9154,Sitapur,UP1183,SIDHAULI
+9,Uttar Pradesh,9200,Sonbhadra,UP1941,BABHANI
+9,Uttar Pradesh,9200,Sonbhadra,UP1937,CHATRA
+9,Uttar Pradesh,9200,Sonbhadra,UP1935,CHOPAN
+9,Uttar Pradesh,9200,Sonbhadra,UP1940,DUDHI
+9,Uttar Pradesh,9200,Sonbhadra,UP1934,GHORAWAL
+9,Uttar Pradesh,9200,Sonbhadra,UP1939,MYOREPUR
+9,Uttar Pradesh,9200,Sonbhadra,UP1938,NAGAWA
+9,Uttar Pradesh,9200,Sonbhadra,UP1936,ROBERTSGANJ
+9,Uttar Pradesh,9179,Sultanpur,UP2052,AKHAND NAGAR
+9,Uttar Pradesh,9179,Sultanpur,UP1329,BHADAYEENA
+9,Uttar Pradesh,9179,Sultanpur,UP2044,DHANPATGANJ
+9,Uttar Pradesh,9179,Sultanpur,UP2049,DOSTPUR
+9,Uttar Pradesh,9179,Sultanpur,UP2047,DUBEPUR
+9,Uttar Pradesh,9179,Sultanpur,UP2048,JAISINGHPUR
+9,Uttar Pradesh,9179,Sultanpur,UP2051,KADIPUR
+9,Uttar Pradesh,9179,Sultanpur,UP2480,KARAUNDI KALAN
+9,Uttar Pradesh,9179,Sultanpur,UP2045,KUREBHAR
+9,Uttar Pradesh,9179,Sultanpur,UP2046,KURWAR
+9,Uttar Pradesh,9179,Sultanpur,UP1330,LAMBHUA
+9,Uttar Pradesh,9179,Sultanpur,UP2050,MOTIGAR PUR
+9,Uttar Pradesh,9179,Sultanpur,UP2479,NAGAR KSHETRA SULTANPUR
+9,Uttar Pradesh,9179,Sultanpur,UP1331,PRATAP PURKAMAICHA
+9,Uttar Pradesh,9179,Sultanpur,UP1320,WALDIRAI
+9,Uttar Pradesh,9156,Unnao,UP2011,ASHOHA
+9,Uttar Pradesh,9156,Unnao,UP2006,AURAAS
+9,Uttar Pradesh,9156,Unnao,UP2003,BANGARMAU
+9,Uttar Pradesh,9156,Unnao,UP2010,BICHHIYA
+9,Uttar Pradesh,9156,Unnao,UP2014,BIGHAPUR
+9,Uttar Pradesh,9156,Unnao,UP92617,CITI AREA
+9,Uttar Pradesh,9156,Unnao,UP2004,FATEHPUR CHAURASI
+9,Uttar Pradesh,9156,Unnao,UP2002,GANJMORADABD
+9,Uttar Pradesh,9156,Unnao,UP2008,HASANGANJ
+9,Uttar Pradesh,9156,Unnao,UP2012,HILAULI
+9,Uttar Pradesh,9156,Unnao,UP2007,MIAGANJ
+9,Uttar Pradesh,9156,Unnao,UP2481,NAGAR KSHETRA UNNAO
+9,Uttar Pradesh,9156,Unnao,UP92608,NAVABGANJ
+9,Uttar Pradesh,9156,Unnao,UP2009,NAWABGANJ
+9,Uttar Pradesh,9156,Unnao,UP2013,PURWA
+9,Uttar Pradesh,9156,Unnao,UP2005,SAFIPUR
+9,Uttar Pradesh,9156,Unnao,UP1776,SIKANDERPUR KARAN
+9,Uttar Pradesh,9156,Unnao,UP1775,SIKANDERPUR SAROSI
+9,Uttar Pradesh,9156,Unnao,UP2015,SUMERPUR
+9,Uttar Pradesh,9197,Varanasi,UP1461,ARAJILINE
+9,Uttar Pradesh,9197,Varanasi,UP2070,BARAGAON
+9,Uttar Pradesh,9197,Varanasi,UP1463,CHIRAI GAON
+9,Uttar Pradesh,9197,Varanasi,UP2071,CHOLAPUR
+9,Uttar Pradesh,9197,Varanasi,UP1923,HARHUA
+9,Uttar Pradesh,9197,Varanasi,UP1462,KASHI VIDYA PITH
+9,Uttar Pradesh,9197,Varanasi,UP2482,NAGAR KSHETRA VARANASI
+9,Uttar Pradesh,9197,Varanasi,UP96709,NAGAR NIGAM
+9,Uttar Pradesh,9197,Varanasi,UP96710,NAGAR PALIKA RAMNAGAR
+9,Uttar Pradesh,9197,Varanasi,UP1922,PINDARA
+9,Uttar Pradesh,9197,Varanasi,UP1460,SEWAPURI
