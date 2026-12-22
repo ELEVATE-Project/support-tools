@@ -1,75 +1,90 @@
-# Mitra user upload – how to create the bulk-upload CSVs
+# Mitra user upload – bulk-upload CSVs for any state
 
-Takes user details (name, phone, state, district, block) from the Google Sheet and
-the entity externalIds from the Shiksha Graha API, and produces upload-ready CSVs.
+Reads a source sheet (name, phone, organisation, state, district, block), looks every name up in the
+Shiksha Graha API data and writes upload-ready CSVs with **externalIds**. The **state is read from each row**,
+so Karnataka today, Uttar Pradesh tomorrow (or several states in one sheet) – no code change needed.
 
-## Quick start (new users added to the sheet)
+## Run it
 
 ```bash
 cd /home/thippeswamy/Documents/Mitra_user_upload
-pip install requests openpyxl          # first time only
-python3 build_bihar_bulk_upload.py     # builds everything
+pip install requests openpyxl                 # first time only
+python3 build_bulk_upload.py <SOURCE>
 ```
 
-Then, in the new `outputs/run_.../` folder:
-1. Open `Bulk_upload_bihar_review.xlsx`. Yellow rows need a check; hover the name cell for the reason.
-2. Fix the cause (see "Fixing review rows" below), re-run step 1, repeat until the review list is acceptable.
-3. Upload the files in that run's `district_wise_csv/` (one CSV per district).
+`<SOURCE>` can be:
+- a Google Sheet link or id (sheet must be viewable by anyone with the link), or
+- an Excel file `.xlsx` (every sheet/tab is read), or
+- a `.csv` file, or a folder of csv files.
 
-## Where the output goes
+Examples
+```bash
+python3 build_bulk_upload.py "https://docs.google.com/spreadsheets/d/<ID>/edit"
+python3 build_bulk_upload.py ~/Downloads/karnataka_users.xlsx
+```
 
-Every run creates a **new folder** `outputs/run_<date>_<time>/` containing everything (upload CSVs, review files and a copy of the downloaded sheet tabs). Old runs are never overwritten. Upload from the latest folder's `district_wise_csv/`. At the end of each run the script checks every upload row (columns, valid ids that belong together, unique 10-digit phones, `+91`, defaults, organisation) and prints `SELF-CHECK PASSED`; if anything is wrong it prints the problems and stops with an error.
+## What you get – a NEW folder on every run
 
-## Files
+`outputs/run_<date>_<time>_<States>/`
 
-| File | What it is |
+| File | Use |
 |---|---|
-| `build_bihar_bulk_upload.py` | **The one to run.** Downloads all sheet tabs, maps names to externalIds, writes all outputs. |
-| `fetch_entities.py` | Refreshes the API data (state → district → block). Run only if the API entities changed or you work with a new state. Writes `state_district_block.csv` and `state_district_block_externalId.csv`. |
-| `state_district_block_externalId.csv` | Lookup used by the build script. |
-| `state_district_block.csv` | Same, plus the internal `_id` values. |
-| `outputs/run_*/Bulk_upload_bihar.csv` | Output: all rows in one file. |
-| `outputs/run_*/Bulk_upload_bihar_review.xlsx` / `.csv` | Output: rows to review (highlighted / listed with a `review_comment`). |
-| `outputs/run_*/district_wise_csv/` | Output: **upload these.** `Bulk_upload_<District>_<districtExternalId>.csv`. |
-| `outputs/run_*/sheet_tabs/` | Copy of the sheet tabs downloaded for that run. |
+| `district_wise_csv/` | **Upload these.** One CSV per state+district: `Bulk_upload_<State>_<District>_<districtId>.csv` |
+| `Bulk_upload_ALL.csv` | The same upload rows in one file |
+| `Bulk_upload_review.xlsx` | Open this to check. Every source row, yellow = needs a look (hover the name for the reason). Sheet names and API names are shown next to the numeric ids. |
+| `Bulk_upload_review.csv` | Only the rows that need a look, with `review_comment` |
+| `Bulk_upload_EXCLUDED_users.csv` | Users NOT in the upload (see rules) – send to the sheet owner |
+| `sheet_tabs/` | Copy of the source exactly as read |
 
-## Output format
+At the end of every run the script re-checks every upload row (columns, valid ids that belong together, unique
+10-digit phones, `+91`, defaults, organisation) and prints `SELF-CHECK PASSED`. If anything is wrong it lists the
+problems and stops with an error.
+
+## Output columns
 
 `name, phone, phone_code, email, username, password, roles, professional_role, state, district, block, organisation`
 
-- `organisation` holds the organisation externalId (e.g. `org06`), fetched live from the API on every run. Sheet spellings are matched through `ORG_ALIAS` in the script.
-- `state`, `district`, `block` hold **externalIds** (e.g. Bihar `10`, Muzaffarpur `1014`, block `101414`).
-- Fixed values on every row: `password=Password@123`, `roles=mentee`, `professional_role=womenLeader`
-  (change `DEFAULTS` at the top of the script).
-- `email` and `username` are left blank.
-- `phone_code` is always `+91`.
+- `state`, `district`, `block`, `organisation` = **externalIds** from the API (e.g. Bihar `10`, Karnataka `29`, `org06`).
+- `phone_code` is always `+91`; `password`, `roles`, `professional_role` are fixed defaults; `email`, `username` blank.
+  Change these in `config/aliases.json` (`defaults`, `phone_code`).
 
-## Rules the script follows
+## Rules
 
-- Each sheet tab has a Hindi section on top and an English section below. **Only the English section is used.**
-- Tabs are found automatically. The sheet must be viewable by anyone with the link. For another sheet:
-  `python3 build_bihar_bulk_upload.py <SHEET_ID>`
-- Phones are cleaned: `91` prefix, spaces and commas removed. Anything that is still not a 10-digit mobile number is left blank and flagged.
-- Rows with a blank/invalid phone, or a phone that appears on more than one row, are **left out of the upload files** (`Bulk_upload_bihar.csv`, `district_wise_csv/`). They are still listed in the review files with `EXCLUDED from upload files until fixed`. Fix the phone in the sheet and re-run to include them.
-- If a tab's English section has no Block column (Muzaffarpur tab), the block is read from the Hindi row with the same Sr. No **and** the same phone number. If they differ, the block is left blank and flagged.
+- The source needs a header row with columns for name, phone, state, district (block and organisation as available).
+  Columns are found by header words (`Name`, `Phone`, `Organization`, `State`, `District`, `Block`), in any order.
+- Sheets with a Hindi section on top and an English section below (the Bihar format) are supported: **only the English
+  section is used**. If its Block column is empty/missing, the block is taken from the Hindi row with the same
+  Sr. No. **and the same phone**; otherwise it is left blank and flagged.
+- Tabs that look like our own upload/review files (columns like `password`, `roles`, `review_comment`) are skipped.
+- Names are matched ignoring case, spaces, punctuation and bracketed text. **Nothing is guessed**: if a name is not
+  recognised the review file says `unknown block 'Badamy' (did you mean: Badami?)`, and you add it to the config.
+- Phones are cleaned (removes `91` prefix, spaces, commas). A row is **left out of the upload files** (but kept in the
+  review files) if: the phone is missing/invalid, the phone appears on more than one row, or the state, district
+  or organisation could not be matched. Rows whose **block** is unknown are still uploaded with an empty block and flagged.
+- Fix the problem in the source and re-run – the users then join the upload automatically.
 
-## Fixing review rows
+## Fixing review comments
 
-Comment in the review file → what to do:
+Edit `config/aliases.json` (sheet spelling → exact API name; names are in `state_district_block_externalId.csv`):
 
-| Comment | Fix |
+| Comment | Add to `config/aliases.json` |
 |---|---|
-| `unknown district '<x>'` | Add `"<x>": "<API district name>"` to `DIST_ALIAS` in the script. Find the API name in `state_district_block_externalId.csv`. |
-| `unknown block '<x>' in <district>` | Add `"<x>": "<API block name>"` to `BLK_ALIAS`. |
-| `unknown Hindi block '<x>'` | Add `"<x>": "<API block name>"` to `HI_BLK`. |
-| `block unknown - Hindi row missing...` | Get the block from the sheet owner, then type its externalId into the CSV (or fix the sheet and re-run). |
-| `unknown organisation '<x>'` | Add `"<x lower-case, no punctuation>": "<API organisation name>"` to `ORG_ALIAS`. |
-| `invalid phone` | Correct the phone in the sheet (or in the CSV) and re-run. |
-| `duplicate phone` | Decide whether it is the same person (remove one row in the sheet) or a wrong number (correct it). Both rows stay excluded until the duplicate is gone. |
+| `unknown district 'X'` | `states → <State> → districts`: `"X": "<API district>"` |
+| `unknown block 'X' in <district>` | `states → <State> → blocks`: `"X": "<API block>"` |
+| `unknown Hindi block 'X'` | `states → <State> → hindi_blocks`: `"X": "<API block>"` |
+| `unknown organisation 'X'` | `organisations`: `"X": "<API organisation name>"` |
+| `unknown state 'X'` | `state_aliases`: `"X": "<API state name>"` |
+| `block ... used Hindi row ... check` | the English spelling was not recognised; add it under `blocks` (then the Hindi fallback is not needed) |
+| duplicate / invalid phone | fix the phone in the source |
 
-Always edit the **sheet** (or the alias tables) and re-run rather than hand-editing the CSVs, because the outputs are regenerated on every run.
+`no_hindi_pairing` (per state) lists `"<tab>:<Sr. No>"` rows whose Hindi row is a different person.
 
-## Notes
+## Files
 
-- Currently Bihar only (`state == "Bihar"` filter in the script). For another state, change that filter and the alias tables.
-- The API calls need no login, only the `tenantid: shikshagraha` header (already set in `fetch_entities.py`).
+| File | What |
+|---|---|
+| `build_bulk_upload.py` | **The script to run.** |
+| `config/aliases.json` | Defaults and spelling fixes per state / organisation. |
+| `fetch_entities.py` | Refreshes the API data for **all states** (Bihar, Karnataka, Odisha, Uttar Pradesh). Run it only if districts/blocks change; it writes `state_district_block_externalId.csv` and `state_district_block.csv`. |
+| `state_district_block_externalId.csv` | Lookup used by the script (all states). |
+| `outputs/` | One folder per run. Always use the newest one. |
